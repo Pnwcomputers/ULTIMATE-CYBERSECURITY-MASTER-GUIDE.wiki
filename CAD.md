@@ -6,7 +6,7 @@ Every guide in **CAD**, one page each.
 
 ## 📑 All Pages in CAD
 
-- [Open SCAD](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Open-SCAD)
+- [OpenSCAD Functional Design &amp; Prototyping Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenSCAD-Functional-Design-and-Prototyping-Guide)
 
 * * *
 
