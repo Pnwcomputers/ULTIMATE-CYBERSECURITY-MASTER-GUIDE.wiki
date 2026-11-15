@@ -294,6 +294,7 @@ These are scoped coverage gaps, not nonexistent documents or promises of complet
 - [../Checklists/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Checklists) - Security assessment checklists
 - [../Scripts/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Scripts) - Scripts that implement many documented techniques
 - [../HardwareHacking/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hardware-Hacking) - Hardware hacking tools and techniques
+- [../CAD/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CAD) - CAD & 3D printing: OpenSCAD guides for printed cases, mounts, adapters and replacement parts
 
 ---
 

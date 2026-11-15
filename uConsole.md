@@ -194,10 +194,10 @@ aiov2_ctl --sync-rtc                # Write system time to hardware RTC
 
 The [CM4 safety and migration review](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/uConsole-CM4-CM5-Safety-Currency-and-Navigation-Review) explains why the old CM4 installer was retired. For an existing CM4, start with:
 
-~~~bash
+```bash
 bash uConsole/scripts/uconsole-cm4-setup.sh --help
 bash uConsole/scripts/uconsole-cm4-setup.sh --status
-~~~
+```
 
 These actions do not change package sources, the display manager, EEPROM, storage or radio power. When adding actual AIO hardware, follow the [CM4 setup guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/uConsole-Setup-Guide-CM4-Configuration) and confirm with the [vendor's AIO v2 documentation](https://hackergadgets.com/pages/hackergadgets-uconsole-rtl-sdr-lora-gps-rtc-usb-hub-all-in-one-extension-board-setup-guide).
 
@@ -376,6 +376,7 @@ To contribute to the uConsole section:
 - [scripts/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/uConsole-Setup-Scripts) - Automated post-flash setup scripts for CM4 and CM5
 - [../SDR/sdr.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Software-Defined-Radio-SDR) - SDR fundamentals for the RTL-SDR built into the uConsole
 - [../Documentation/blackarch.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/BlackArch-Linux-Reference) - BlackArch repo for additional pentesting tools on the uConsole
+- [../CAD/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CAD) - CAD & 3D printing: design printed mounts, antenna brackets, port covers and carry accessories for the uConsole
 
 ---
 

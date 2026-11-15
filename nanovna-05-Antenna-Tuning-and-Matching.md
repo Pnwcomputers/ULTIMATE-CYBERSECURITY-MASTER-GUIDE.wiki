@@ -532,6 +532,10 @@ making it look like 1.1:1, you're heating coax.
 5. Re-measure in the final enclosure. Plastic enclosures shift resonance
    downward — often by several percent.
 
+> Designing that enclosure yourself? The [CAD & 3D Printing guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Design-for-3D-Printing-Tolerances-Orientation-and-Snap-Fits#materials-for-field-gear)
+> covers RF-friendly filament choices and [antenna keep-out volumes](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Mocking-Up-Hardware-and-Proving-It-Fits#keep-out-volumes);
+> re-tune with the printed part fitted, as above.
+
 ### Magnetic loop
 
 1. Extremely high Q — SWR bandwidth may be only a few kHz.

@@ -443,7 +443,7 @@ exit 0
 
 ## Suggested Documentation Layout
 
-```text
+~~~text
 Wardriving/
 ├── README.md
 ├── field-workflow.md
@@ -454,7 +454,7 @@ Wardriving/
 ├── awok-dual-c5-biscuit.md
 ├── wardrive-go.md
 └── kismet.md
-```
+~~~
 
 ## Related Repository Areas
 
@@ -467,6 +467,7 @@ Wardriving/
 - [SDR and RF](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Software-Defined-Radio): radio fundamentals, spectrum measurements and antenna diagnostics—not a substitute for Wi-Fi MAC-layer logging.
 - [Flipper Zero](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Flipper-Zero-Ultimate-Field-Guide) and [hardware hacking](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hardware-Hacking): UART, GPIO, power and device compatibility.
 - [OPSEC](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Operations-Security-OPSEC): identity, access controls and location-data minimization.
+- [CAD & 3D Printing](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CAD): design printed holders, mounts and antenna brackets for survey gear; the [GPS cradle tutorial](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tutorial-T-Embed-CC1101-Sleeve-With-GT-U7-GPS-Pod) adds a GNSS module and SMA antenna bulkhead to a handheld.
 - [Network Audit Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/WIRELESS-and-NETWORK-SECURITY-AUDIT-PLAYBOOK): define assessment scope and reporting.
 - [Incident response](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Incident-Response): contextualize rogue AP findings; a new SSID is not by itself proof of maliciousness.
 

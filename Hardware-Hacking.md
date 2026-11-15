@@ -478,6 +478,7 @@ To contribute to the Hardware Hacking section:
 - [../Cryptography/phantomdrive-guide.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/PhantomDrive-Experimental-Hidden-Encrypted-USB-Research-Guide) - experimental CH569W hidden encrypted USB firmware research; not audited for client data
 - [../Cryptography/solokeys-guide.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SoloKeys-and-Solo-2-FIDO2-Passkeys-and-Multi-Protocol-Keys) - Solo 2 Secure/Hacker firmware-security boundary and authentication use
 - [../Mobile/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Mobile) - Mobile security section (HID/BadUSB via NetHunter is a mobile hardware attack vector)
+- [../CAD/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CAD) - CAD & 3D printing: design printed probe holders, test fixtures, PCB carriers and device enclosures; [mock up boards and connectors](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Mocking-Up-Hardware-and-Proving-It-Fits) before printing
 - [../Mobile/mobile_pentest_sop.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SOP-Mobile-Platform-Penetration-Testing) - Mobile pentest SOP (HID and BadUSB attack procedures)
 
 ---

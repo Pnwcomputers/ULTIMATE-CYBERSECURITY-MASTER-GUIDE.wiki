@@ -262,6 +262,7 @@ To contribute to the Mobile section:
 - [../OPSEC/press-freedom/device-network-protection.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Journalist-Device-Mobile-Account-and-Network-Protection) - protective mobile and laptop settings for journalists and confidential sources
 - [../OPSEC/press-freedom/duress-seizure-response.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Duress-Detention-Device-Seizure-and-Emergency-Digital-Safety-Plan) - safe preparation for detention, device seizure and loss
 - [../HardwareHacking/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hardware-Hacking) - Hardware hacking (overlaps with mobile hardware attacks)
+- [../CAD/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CAD) - CAD & 3D printing: design printed phone cases, adapter and USB-hub holders, and antenna mounts for mobile field kits
 - [../Documentation/wireshark.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireshark-Advanced-Capture-and-Protocol-Reference) - Wireshark for Bluetooth/WiFi capture used in mobile testing
 - [../Scripts/Bash/BashBunny/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bash-Bunny-Payload-Setup-Guide) - Bash Bunny / DuckyScript payloads (DuckHunter-compatible)
 

@@ -662,6 +662,8 @@ The same pattern (2D plan → offset ladder → slabs → cutters → mockups �
 - [Design for Printing](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Design-for-3D-Printing-Tolerances-Orientation-and-Snap-Fits)
 - [Example source: `examples/gps-cradle/`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Example-T-Embed-CC1101-Sleeve-With-GT-U7-GPS-Pod)
 - [SDR & RF guides](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Software-Defined-Radio) · [Wardriving & GNSS-tagged surveys](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wardriving) · [M5StickC Plus2 + CC1101 lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/M5StickC-Plus2-HackStarterPack-lab-integration)
+- [Bruce firmware](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bruce-Firmware-A-Multi-Radio-Offensive-Platform-for-ESP32-Hardware): the firmware this handset commonly runs
+- [NanoVNA antenna tuning](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/nanovna-05-Antenna-Tuning-and-Matching): check the GPS antenna after the printed pod is fitted
 - [LILYGO T-Embed CC1101 wiki](https://wiki.lilygo.cc/products/t-embed-series/t-embed-cc1101/)
 
 ---
