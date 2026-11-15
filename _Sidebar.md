@@ -54,3 +54,7 @@
 
 - [PDF Reference Library](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/PDF-Reference-Library)
 - [Illustrations &amp; Visual Resources](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Illustrations-and-Visual-Resources)
+
+**🗂️ Additional Topics**
+
+- [CAD](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CAD)
