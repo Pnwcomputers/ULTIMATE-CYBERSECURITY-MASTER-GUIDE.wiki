@@ -14,7 +14,7 @@ Welcome to the official wiki of the **Ultimate Cybersecurity Master Guide** by P
 
 ## Introduction
 
-This wiki turns the repository into a browsable reference: **368 guides** across **30 topics**, each on its own page. Pages are rebuilt automatically from the `main` branch, so the wiki always matches the repository.
+This wiki turns the repository into a browsable reference: **376 guides** across **30 topics**, each on its own page. Pages are rebuilt automatically from the `main` branch, so the wiki always matches the repository.
 
 ---
 
@@ -95,7 +95,7 @@ This wiki turns the repository into a browsable reference: **368 guides** across
 
 | Topic | Pages |
 | --- | ---: |
-| [CAD](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CAD) | 1 |
+| [CAD](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CAD) | 9 |
 
 ---
 
