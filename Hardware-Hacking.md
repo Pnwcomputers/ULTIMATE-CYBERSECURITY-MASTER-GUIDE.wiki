@@ -21,6 +21,7 @@
 | Resource | Description / Boundary |
 |---|---|
 | [Device Firmware List](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Device-First-Firmware-List) | Board-first choices and target limitations. |
+| [The Black Wire Maker's Technical Reference Guide](https://valleytech-black-wire-guide.pages.dev/) | Board pinouts, GPIO diagrams, wiring references and manufacturer documentation for Raspberry Pi, ESP32, Arduino and related embedded boards. |
 | [ESP Terminator](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ESP-Terminator-Multi-Device-Flasher-and-Firmware-Selection) | General catalog/uploader selection and recovery checks. |
 
 ## Dedicated Firmware Labs
