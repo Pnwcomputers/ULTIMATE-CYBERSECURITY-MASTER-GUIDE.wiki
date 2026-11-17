@@ -65,6 +65,17 @@ For an auditable record of the visual coverage review and remaining improvements
 | [CPA correlation](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/CPACorrelationProcess.jpg) | [Hardware Hacking — Chapter 5](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Chapter-5-Power-Analysis-Practical-Techniques) |
 | [Master guide banner](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/cybersecurityguide.png) | [Master README](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) and [START HERE](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Start-Here-Your-Complete-Cybersecurity-Guide-Collection) |
 
+## Xerox DocuColor Case Study Visuals
+
+Embedded in the [Xerox DocuColor case study](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Xerox-DocuColor-Machine-Identification-Code-Decoding).
+
+| Asset | Purpose and provenance |
+|---|---|
+| [Printer dots](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/printerdots.jpg) | Owner-supplied illustrative introduction; not authenticated as a physical capture. |
+| [MIC overview](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/printerdotsbasic%20breakdown.jpg) | Owner-supplied conceptual breakdown; caption explains layout and lighting limitations. |
+| [DocuColor grid](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/xerox-docucolor-grid.svg) | Original synthetic grid and minute-decoding example based on EFF's format. |
+| [Evidence workflow](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/xerox-docucolor-evidence-flow.svg) | Original conceptual preservation, observation, decoding, and corroboration workflow. |
+
 ## Additional Asset Awaiting Placement
 
 - [advnacedflows.jpg](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/advnacedflows.jpg) — a large image with an ambiguous filename. **Not embedded automatically** because its intended subject has not been visually verified; avoid mismatched or misleading placement. Review the image and rename or document its subject before assigning it.
