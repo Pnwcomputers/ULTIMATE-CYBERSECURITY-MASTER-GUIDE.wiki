@@ -210,6 +210,16 @@ provenance appear in its embedding caption.
 | [NotPetya Ransomware](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/notpetya-parallel-propagation-paths.svg) | [Enhanced Master Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ENHANCED-CYBERSECURITY-MASTER-GUIDE#notpetya-ransomware) |
 | [Edward Snowden Revelations](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/snowden-prism-vs-upstream.svg) | [Enhanced Master Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ENHANCED-CYBERSECURITY-MASTER-GUIDE#edward-snowden-revelations) |
 
+## Network Intrusion Response Visuals
+
+Original conceptual figures; source links and evidence limits appear in the guide captions.
+
+| Diagram | Embedded guide |
+|---|---|
+| [network intrusion evidence correlation](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/network-intrusion-evidence-correlation.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireless-Intrusion-and-Unauthorized-Network-Access) |
+| [network intrusion containment recovery](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/network-intrusion-containment-recovery.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireless-Intrusion-and-Unauthorized-Network-Access) |
+| [network intrusion filter vs aggregation](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/network-intrusion-filter-vs-aggregation.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireless-Intrusion-and-Unauthorized-Network-Access) |
+
 ## Azure And Entra Security Visuals
 
 Original conceptual figures; source links and evidence limits appear in the guide captions.
