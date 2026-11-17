@@ -76,6 +76,17 @@ Original conceptual figures; source links and evidence limits appear in the guid
 
 For an auditable record of the visual coverage review and remaining improvements, see [Visual Audit — 2026-11-02](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/assets/VISUAL-AUDIT-2026-11-02.md).
 
+## Advanced SDR Research Visuals
+
+Original conceptual figures; source links and evidence limits appear in the guide captions.
+
+| Diagram | Embedded guide |
+|---|---|
+| [advanced sdr lorawan security roles](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/advanced-sdr-lorawan-security-roles.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SDR-Hacking-Advanced-Reversing-and-Exploiting-Wireless-Communications) |
+| [advanced sdr dsp branching](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/advanced-sdr-dsp-branching.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SDR-Hacking-Advanced-Reversing-and-Exploiting-Wireless-Communications) |
+| [advanced sdr em inference](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/advanced-sdr-em-inference.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SDR-Hacking-Advanced-Reversing-and-Exploiting-Wireless-Communications) |
+| [advanced sdr evidence ladder](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/advanced-sdr-evidence-ladder.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SDR-Hacking-Advanced-Reversing-and-Exploiting-Wireless-Communications) |
+
 ## Already Embedded In Hardware Chapters
 
 | Asset | Chapter |
