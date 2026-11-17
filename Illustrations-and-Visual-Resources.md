@@ -158,6 +158,15 @@ Original conceptual figures; source links and evidence limits appear in the guid
 | [aws s3 independent controls](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/aws-s3-independent-controls.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AWS-Security) |
 | [aws imdsv2 token boundary](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/aws-imdsv2-token-boundary.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AWS-Security) |
 
+## YARA-X Rule Lab Visuals
+
+Original conceptual figures; source links and evidence limits appear in the guide captions.
+
+| Diagram | Embedded guide |
+|---|---|
+| [yara rule lifecycle](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/yara-rule-lifecycle.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/YARA-X-Rule-Authoring-and-Malware-Triage-Lab) |
+| [yara rule detection interpretation](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/yara-rule-detection-interpretation.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/YARA-X-Rule-Authoring-and-Malware-Triage-Lab) |
+
 ## Xerox DocuColor Case Study Visuals
 
 Embedded in the [Xerox DocuColor case study](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Xerox-DocuColor-Machine-Identification-Code-Decoding).
