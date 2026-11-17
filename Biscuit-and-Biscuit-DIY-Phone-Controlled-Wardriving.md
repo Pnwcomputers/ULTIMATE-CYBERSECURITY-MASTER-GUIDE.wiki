@@ -144,7 +144,7 @@ ESP32-C5 can scan supported 2.4/5 GHz channels across time, but a **single radio
 ### Deployment 8 — WIDS/SIEM Regression & Client Reporting
 
 1. Create a unique synthetic training SSID on an owned AP and document BSSID, band and on/off window.
-2. Observe it in Biscuit Manager, while an independent [Kismet/Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/IDS%2526IPS/kismet-wazuh-wireless-lab.md) or [nzyme/Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/IDS%2526IPS/nzyme-wazuh-integration.md) sensor monitors.
+2. Observe it in Biscuit Manager, while an independent [Kismet/Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kismet-Wazuh-Hands-on-Wireless-Intrusion-Detection-Lab) or [nzyme/Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/nzyme-Wazuh-Wireless-Detection-and-Alert-Integration) sensor monitors.
 3. Correlate the **real** alert IDs, scan timestamps, AP controller config and owner asset list. Biscuit is not assumed to provide native Wazuh telemetry.
 4. Stop the test AP, verify the event closes/ages out and check a normal authorized AP as a negative control.
 5. Export only in-scope redacted evidence and document any false positives or missing sensors.

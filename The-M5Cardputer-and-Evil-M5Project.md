@@ -740,7 +740,7 @@ ENTER
 ### Deployment E8 — WIDS Alert Regression With Synthetic SSID
 
 1. Configure a **unique, independently controlled lab AP** with a training SSID and record its BSSID, channel, time and controller owner.
-2. Observe its appearance and disappearance with Evil-M5's scan capability, plus a stationary [Kismet/Wazuh lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/IDS%2526IPS/kismet-wazuh-wireless-lab.md).
+2. Observe its appearance and disappearance with Evil-M5's scan capability, plus a stationary [Kismet/Wazuh lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kismet-Wazuh-Hands-on-Wireless-Intrusion-Detection-Lab).
 3. Compare real controller inventory and WIDS events. Do **not** activate Evil Twin, KARMA, deauth, beacon flooding or credential portals to produce the baseline alert.
 4. Turn off the training AP and confirm the sensor's record ages out. Check whether a normal authorized AP is not misclassified as rogue.
 5. Record missing detections, event timestamps, false positives, sensor coverage and changes required to reach the client's control requirements.
@@ -759,7 +759,7 @@ ENTER
 
 Capture **authorization ID, scope, exact device/firmware and SD revision, operator, approved mode, observed vs expected results, negative controls, logs/UTC times, actual file hashes, retention decision, recovery and customer remediation**. Resist translating “scan found a device” into an unsupported vulnerability claim.
 
-**Adjacent projects:** [Bruce firmware](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bruce-Firmware-A-Multi-Radio-Offensive-Platform-for-ESP32-Hardware), [Standalone Marauder](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/WiFi-Marauder-Guide), [Flipper add-ons](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Flipper-Zero-Ultimate-Field-Guide), [LAB5 C5 Monster / JanOS](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Microcontroller-Assisted-Wireless-Assessment-Workflow#lab5-c5-monster--projectzero-janos-field-assessment), [Biscuit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Biscuit-and-Biscuit-DIY-Phone-Controlled-Wardriving), [Wi-Fi IDS](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/IDS%2526IPS/kismet-wazuh-wireless-lab.md).
+**Adjacent projects:** [Bruce firmware](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bruce-Firmware-A-Multi-Radio-Offensive-Platform-for-ESP32-Hardware), [Standalone Marauder](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/WiFi-Marauder-Guide), [Flipper add-ons](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Flipper-Zero-Ultimate-Field-Guide), [LAB5 C5 Monster / JanOS](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Microcontroller-Assisted-Wireless-Assessment-Workflow#lab5-c5-monster--projectzero-janos-field-assessment), [Biscuit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Biscuit-and-Biscuit-DIY-Phone-Controlled-Wardriving), [Wi-Fi IDS](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kismet-Wazuh-Hands-on-Wireless-Intrusion-Detection-Lab).
 
 ## 10. Blue team; defenses that actually work
 

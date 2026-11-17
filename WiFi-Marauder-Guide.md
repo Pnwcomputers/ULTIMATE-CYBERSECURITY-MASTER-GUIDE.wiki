@@ -413,7 +413,7 @@ file /path/to/approved/scan-export.csv
 
 1. Obtain approval for a separate **unique** training SSID such as `PNWC-MARAUDER-LAB-01`, broadcast by an independently controlled test AP. Do **not** clone the customer's SSID.
 2. Record time, BSSID, band, channel and owner. Turn on the test AP without involving production clients.
-3. Observe it with Marauder; cross-check with [Kismet + Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/IDS%2526IPS/kismet-wazuh-wireless-lab.md) or [nzyme + Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/IDS%2526IPS/nzyme-wazuh-integration.md) monitoring.
+3. Observe it with Marauder; cross-check with [Kismet + Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kismet-Wazuh-Hands-on-Wireless-Intrusion-Detection-Lab) or [nzyme + Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/nzyme-Wazuh-Wireless-Detection-and-Alert-Integration) monitoring.
 4. Compare actual WIDS alerts and AP-controller inventory. An absent alert may reflect sensor coverage, ingestion or rule configuration.
 5. Turn off the test AP, verify disappearance and record cleanup.
 

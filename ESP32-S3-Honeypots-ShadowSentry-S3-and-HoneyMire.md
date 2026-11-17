@@ -47,7 +47,7 @@ ShadowSentry documents two signals: its own Wi-Fi disconnection reason reports a
 - The station-associated channel view is narrower than a properly configured dedicated monitor radio or multi-channel WIDS.
 - Do **not** use the project's assertion of zero false positives or detection of every single deauth as a validated result; test against controlled legitimate disconnects, AP maintenance, WPA/PMF configurations and capture gaps.
 
-For stronger verification, correlate with [packet-level analysis](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wi-Fi-Deauthentication-and-Disassociation-Protocol-Analysis-and-Defensive-Detection), [Kismet + Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/IDS%2526IPS/kismet-wazuh-wireless-lab.md), [nzyme + Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/IDS%2526IPS/nzyme-wazuh-integration.md) and AP/controller logs.
+For stronger verification, correlate with [packet-level analysis](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wi-Fi-Deauthentication-and-Disassociation-Protocol-Analysis-and-Defensive-Detection), [Kismet + Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kismet-Wazuh-Hands-on-Wireless-Intrusion-Detection-Lab), [nzyme + Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/nzyme-Wazuh-Wireless-Detection-and-Alert-Integration) and AP/controller logs.
 
 ## 2. HoneyMire on ESP32-S3: deployment and structured reporting
 

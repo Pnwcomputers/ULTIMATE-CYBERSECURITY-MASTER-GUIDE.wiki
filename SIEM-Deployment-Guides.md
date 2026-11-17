@@ -25,8 +25,8 @@ Validate source content and rules before production use.
 | Reference | Description |
 |---|---|
 | [Honeypot → Wazuh JSON Integration](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Honeypot-Telemetry-in-Wazuh-OpenCanary-Cowrie-DIY-and-IoT) | Forward OpenCanary, Cowrie and DIY decoy metadata |
-| [Kismet + Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/IDS%2526IPS/kismet-wazuh-wireless-lab.md) | Wireless alert telemetry and SIEM correlation |
-| [nzyme + Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/IDS%2526IPS/nzyme-wazuh-integration.md) | Additional wireless event source and correlation |
+| [Kismet + Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kismet-Wazuh-Hands-on-Wireless-Intrusion-Detection-Lab) | Wireless alert telemetry and SIEM correlation |
+| [nzyme + Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/nzyme-Wazuh-Wireless-Detection-and-Alert-Integration) | Additional wireless event source and correlation |
 
 **Container deployment support:** [Docker CLI / Compose operations reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Docker-Operations-Diagnostics-and-Hardening-Cheat-Sheet) provides safe diagnostics for containerized SIEM services, volume inventories, log exposure and privilege boundaries. Check the SIEM-specific installation guide for its supported platform and storage requirements.
 

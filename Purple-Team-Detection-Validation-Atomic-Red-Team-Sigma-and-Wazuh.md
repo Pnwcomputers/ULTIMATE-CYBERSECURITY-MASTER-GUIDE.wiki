@@ -58,9 +58,9 @@ _Last reviewed: 2026-11-02 (references only; no attack simulations run)_
 - Alert severity should reflect source confidence and impact; keep an
   auditable reason for each mapping and threshold.
 - For wireless workflows, correlate with
-  [Kismet Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/IDS%2526IPS/kismet-wazuh-wireless-lab.md),
-  [nzyme](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/IDS%2526IPS/nzyme-wazuh-integration.md) and
-  [Snort](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/IDS%2526IPS/snort.md); these are **independent**
+  [Kismet Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kismet-Wazuh-Hands-on-Wireless-Intrusion-Detection-Lab),
+  [nzyme](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/nzyme-Wazuh-Wireless-Detection-and-Alert-Integration) and
+  [Snort](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Snort-Signature-Based-IDS-IPS); these are **independent**
   detection pipelines and may lack common event fields.
 
 ## Sources

@@ -31,14 +31,14 @@ Capture scope and evidence interpretation are separate from Wazuh detection rule
 | Reference | Description |
 |---|---|
 | [Endpoint Visibility Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Endpoint-Visibility-Edr-Telemetry) | Windows/Linux host telemetry, Sysmon, auditd and osquery |
-| [IDS & IPS Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/IDS%2526IPS/readme.md) | Wired and wireless detection setup, sensor visibility and verification |
+| [IDS & IPS Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/IDS-and-IPS-Deployment-Guides) | Wired and wireless detection setup, sensor visibility and verification |
 | [Honeypot Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Honeypot-Deployment-Guides) | Select a deception platform and review deployment constraints |
 | [Raspberry Pi Lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Raspberry-Pi-Honeypot-Lab-OpenCanary-Cowrie-and-Tiny-HTTP-Decoys) | Small dedicated decoy sensor |
 | [Proxmox Lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Proxmox-VM-Honeynet-Isolation-Decoys-and-Wazuh) | Isolated virtualized decoys |
 | [ESP32-S3 Lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ESP32-S3-Honeypots-ShadowSentry-S3-and-HoneyMire) | Microcontroller-based deception examples |
 | [Honeypot → Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Honeypot-Telemetry-in-Wazuh-OpenCanary-Cowrie-DIY-and-IoT) | Export decoy telemetry to SIEM |
-| [Kismet + Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/IDS%2526IPS/kismet-wazuh-wireless-lab.md) | Correlate wireless findings with SIEM alerts |
-| [nzyme + Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/IDS%2526IPS/nzyme-wazuh-integration.md) | Wireless monitoring and log correlation |
+| [Kismet + Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kismet-Wazuh-Hands-on-Wireless-Intrusion-Detection-Lab) | Correlate wireless findings with SIEM alerts |
+| [nzyme + Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/nzyme-Wazuh-Wireless-Detection-and-Alert-Integration) | Wireless monitoring and log correlation |
 
 **Threat-intelligence and vulnerability API reference:** [Security API Catalog](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Security-API-Catalog-and-Integration-Cookbook) covers NVD CVE 2.0, the official CISA KEV feed, GHSA, URLhaus, VirusTotal, GreyNoise and safe enrichment workflows. See the [OSINT threat-feed script](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OSINT/Playbook/scripts/threat_feed_check.sh) for existing provider integrations, with the documented URLhaus authentication review still outstanding.
 
@@ -127,7 +127,7 @@ Instrumentation for host-level telemetry.
 
 ### 🕸️ Network Security Monitoring (NSM)
 
-**[Kismet + Wazuh Wireless IDS Lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/IDS%2526IPS/kismet-wazuh-wireless-lab.md):** Deploy a fixed-channel 802.11 intrusion sensor, forward alerts into Wazuh, classify deauthentication events and build correlation/timeline dashboards. This is complementary to Ethernet-layer Snort/Suricata. The [nzyme + Wazuh integration](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/IDS%2526IPS/nzyme-wazuh-integration.md) adds per-network disconnection thresholds, webhook/syslog forwarding and multi-sensor investigation guidance.
+**[Kismet + Wazuh Wireless IDS Lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kismet-Wazuh-Hands-on-Wireless-Intrusion-Detection-Lab):** Deploy a fixed-channel 802.11 intrusion sensor, forward alerts into Wazuh, classify deauthentication events and build correlation/timeline dashboards. This is complementary to Ethernet-layer Snort/Suricata. The [nzyme + Wazuh integration](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/nzyme-Wazuh-Wireless-Detection-and-Alert-Integration) adds per-network disconnection thresholds, webhook/syslog forwarding and multi-sensor investigation guidance.
 
 Visibility into East/West and North/South traffic flows.
 

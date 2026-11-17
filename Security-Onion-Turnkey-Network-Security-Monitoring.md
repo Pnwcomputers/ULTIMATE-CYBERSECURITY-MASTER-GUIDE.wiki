@@ -203,7 +203,7 @@ This is the practical value proposition: if you understand Suricata, Zeek, and E
 
 ## Related Files
 - [IDS&IPS/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/IDS-and-IPS-Deployment-Guides) - Sub-section index and platform comparison
-- [IDS&IPS/suricata+zeek.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/IDS%26IPS/suricata%252Bzeek.md) - The standalone version of this platform's core detection engines
+- [IDS&IPS/suricata+zeek.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Intrusion-Detection-and-Intrusion-Prevention-with-Suricata-and-Zeek) - The standalone version of this platform's core detection engines
 - [Honeypots/tpot.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/T-Pot-The-All-In-One-Multi-Honeypot-Platform) - The honeypot-domain equivalent of this "everything pre-integrated" approach
 - [Honeypots/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Honeypot-Deployment-Guides) - Including the IDH honeypot role this platform can run natively
 - [IncidentResponse/SIEM/elk_stack.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/SIEM/elk_stack.md) - The standalone version of the backend this platform bundles

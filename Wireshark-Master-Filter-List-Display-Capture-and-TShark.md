@@ -16,7 +16,7 @@
 | Detailed remote capture, Bluetooth, Zigbee and router operations | [Existing advanced guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireshark-Advanced-Capture-and-Protocol-Reference) | Longer procedure reference; review hardware/version caveats |
 | Verify syntax against your installed Wireshark | [Catalog test tool](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/tools/check_wireshark_filters.py) | No-packet-data validation with TShark; CI runs on changes |
 | Investigate deauth/disassociation | [802.11 analysis](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wi-Fi-Deauthentication-and-Disassociation-Protocol-Analysis-and-Defensive-Detection) | PMF, frame subtype, capture limitations |
-| Correlate Wi-Fi incidents and honeypots | [Kismet + Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/IDS%2526IPS/kismet-wazuh-wireless-lab.md) · [nzyme](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/IDS%2526IPS/nzyme-wazuh-integration.md) · [Honeypots](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Honeypot-Telemetry-in-Wazuh-OpenCanary-Cowrie-DIY-and-IoT) | Additional evidence from distinct telemetry sources |
+| Correlate Wi-Fi incidents and honeypots | [Kismet + Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kismet-Wazuh-Hands-on-Wireless-Intrusion-Detection-Lab) · [nzyme](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/nzyme-Wazuh-Wireless-Detection-and-Alert-Integration) · [Honeypots](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Honeypot-Telemetry-in-Wazuh-OpenCanary-Cowrie-DIY-and-IoT) | Additional evidence from distinct telemetry sources |
 
 ## Filter languages: do not mix
 
@@ -203,8 +203,8 @@ python3 tools/check_wireshark_filters.py
 - [libpcap filter grammar](https://www.wireshark.org/docs/man-pages/pcap-filter.html)
 - [Wireshark saved filter management](https://www.wireshark.org/docs/wsug_html_chunked/ChWorkDefineFilterSection.html)
 - [802.11 deauthentication and PMF guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wi-Fi-Deauthentication-and-Disassociation-Protocol-Analysis-and-Defensive-Detection)
-- [Kismet/Wazuh wireless lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/IDS%2526IPS/kismet-wazuh-wireless-lab.md)
-- [Snort guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/IDS%2526IPS/snort.md) · [Suricata + Zeek](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/IDS%2526IPS/suricata%2Bzeek.md) · [Honeypots](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Honeypot-Deployment-Guides)
+- [Kismet/Wazuh wireless lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kismet-Wazuh-Hands-on-Wireless-Intrusion-Detection-Lab)
+- [Snort guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Snort-Signature-Based-IDS-IPS) · [Suricata + Zeek](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Intrusion-Detection-and-Intrusion-Prevention-with-Suricata-and-Zeek) · [Honeypots](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Honeypot-Deployment-Guides)
 - [Legal and scope requirements](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use)
 
 *Version and validation note: filter syntax and fields are checked against the installed TShark version in CI; hardware captures, decryption, and incident interpretations require separate, real-world validation.*

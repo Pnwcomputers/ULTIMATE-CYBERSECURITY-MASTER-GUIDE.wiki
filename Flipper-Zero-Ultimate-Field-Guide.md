@@ -932,7 +932,7 @@ The [Rabbit-Labs Poltergeist](https://rabbit-labs.com/product/rabbit-labs-polter
 2. **Asset 2:** observe an owned 2.4 GHz nRF24 telemetry test board and its disabled negative control. Do **not** claim it is BLE or Wi-Fi.
 3. **Asset 3:** use either AWOK Dual C5, BW16, Poltergeist or a compatible external ESP32 board to inventory a client-owned 2.4/5 GHz test SSID, verifying BSSIDs and security settings in the controller.
 4. **Asset 4:** if the installed board supports GNSS, verify the *actual* location source and file destination. Keep third-party/public upload disabled unless separately authorized.
-5. **Blue-team comparison:** correlate time and in-scope SSID/BSSID against [Kismet + Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/IDS%2526IPS/kismet-wazuh-wireless-lab.md), [nzyme + Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/IDS%2526IPS/nzyme-wazuh-integration.md), or controller logs. These add-ons do **not** automatically export directly into Wazuh.
+5. **Blue-team comparison:** correlate time and in-scope SSID/BSSID against [Kismet + Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kismet-Wazuh-Hands-on-Wireless-Intrusion-Detection-Lab), [nzyme + Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/nzyme-Wazuh-Wireless-Detection-and-Alert-Integration), or controller logs. These add-ons do **not** automatically export directly into Wazuh.
 6. **Closure:** power down each module, remove temporary test SSIDs/transmitters, confirm the Flipper internal functions work, collect redacted results and validate the planned rollback.
 
 | Finding/record | Minimum evidence |
@@ -1135,7 +1135,7 @@ Marauder Companion
 
 1. Compare the accessory's observations of a **lab** SSID with the AP controller's WPA2/WPA3, channel and PMF configuration.
 2. Create a separate unique training SSID on a client-owned AP, record its BSSID, and observe its appearance from the Flipper app.
-3. Compare independent [Kismet + Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/IDS%2526IPS/kismet-wazuh-wireless-lab.md) observations to the Flipper/app log and AP controller. A successful match verifies visibility, not exploitability.
+3. Compare independent [Kismet + Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kismet-Wazuh-Hands-on-Wireless-Intrusion-Detection-Lab) observations to the Flipper/app log and AP controller. A successful match verifies visibility, not exploitability.
 4. Stop the test AP and confirm expected disappearance and SIEM alert disposition; preserve redacted evidence.
 
 #### F4 — Lab Wireless Coverage & Radio Capability Checks

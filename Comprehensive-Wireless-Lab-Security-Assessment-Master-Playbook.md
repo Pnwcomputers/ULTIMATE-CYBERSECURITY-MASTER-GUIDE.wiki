@@ -206,7 +206,7 @@ systemctl --type=service --state=running | grep -Ei 'raspyjack|caddy' || true
 ### Lab RJ5 — WIDS/Endpoint Telemetry & Evidence Export
 
 1. Create a unique lab SSID on a separate owned AP and record its BSSID, channel, start time and intended security posture.
-2. Monitor appearance through a supported, non-disruptive receiver. Where a separate [Kismet sensor](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kismet-Linux-Wireless-Surveys-and-Wardrive-Mode) and [Wazuh ingestion](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/IDS%2526IPS/kismet-wazuh-wireless-lab.md) exist, compare their **real logs** to RaspyJack inventory notes.
+2. Monitor appearance through a supported, non-disruptive receiver. Where a separate [Kismet sensor](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kismet-Linux-Wireless-Surveys-and-Wardrive-Mode) and [Wazuh ingestion](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kismet-Wazuh-Hands-on-Wireless-Intrusion-Detection-Lab) exist, compare their **real logs** to RaspyJack inventory notes.
 3. Do not claim RaspyJack directly ships Wazuh alerts: inspect the installed source first, and use a documented external log ingestion path where needed.
 4. Turn the AP off, collect negative-control observations, and store only redacted evidence and hashes.
 

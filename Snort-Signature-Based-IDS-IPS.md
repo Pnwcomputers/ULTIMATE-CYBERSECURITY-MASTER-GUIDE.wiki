@@ -267,7 +267,7 @@ This isn't a blanket "always use Suricata instead" — if you have an organizati
 
 ## Related Files
 - [IDS&IPS/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/IDS-and-IPS-Deployment-Guides) - Sub-section index and platform comparison
-- [IDS&IPS/suricata+zeek.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/IDS%26IPS/suricata%252Bzeek.md) - The modern alternative this guide's real-world attempt pivoted to
+- [IDS&IPS/suricata+zeek.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Intrusion-Detection-and-Intrusion-Prevention-with-Suricata-and-Zeek) - The modern alternative this guide's real-world attempt pivoted to
 - [Tradecraft/network-detection.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Tradecraft/network-detection.md) - Rule-writing depth that transfers directly from Suricata syntax to Snort's
 - [Homelab/HomeLab_Setup.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Homelab/HomeLab_Setup.md) - VLAN/firewall placement context for where an IDS/IPS sits in a lab network
 

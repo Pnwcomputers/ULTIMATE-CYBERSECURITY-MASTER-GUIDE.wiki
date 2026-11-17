@@ -28,7 +28,7 @@ The source directory is [MIT licensed](https://github.com/public-apis/public-api
 
 **Existing-script caveat:** [`threat_feed_check.sh`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OSINT/Playbook/scripts/threat_feed_check.sh) currently uses an unauthenticated `POST https://urlhaus-api.abuse.ch/v1/`. The [current URLhaus community documentation](https://urlhaus.abuse.ch/api/) requires an Auth-Key for API/dataset use. Do **not** treat its missing/error response as a clean verdict. Authenticate and retest that script separately before production use; this documentation change does not alter live code.
 
-Related: [OSINT toolkit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Core-OSINT-Toolkit) · [Threat intelligence AgentFlow](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ThreatIntelCheck-AgentFlow) · [SIEM](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SIEM-Deployment-Guides) · [IDS/IPS](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/IDS%2526IPS/readme.md).
+Related: [OSINT toolkit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Core-OSINT-Toolkit) · [Threat intelligence AgentFlow](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ThreatIntelCheck-AgentFlow) · [SIEM](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SIEM-Deployment-Guides) · [IDS/IPS](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/IDS-and-IPS-Deployment-Guides).
 
 ## Passive infrastructure and identity-research APIs
 

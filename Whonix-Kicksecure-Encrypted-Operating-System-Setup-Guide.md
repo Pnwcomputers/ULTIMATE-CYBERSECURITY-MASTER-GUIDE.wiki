@@ -534,30 +534,30 @@ The table is a diagnostic starting point, not a promise of a particular root cau
 
 The linked project pages are the authority for changing release details. Capacity choices, installation safeguards, acceptance tests, and operating checklists above are practical recommendations built around that documented architecture.
 
-[^1]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BWhonix USB installation](https://www.whonix.org/wiki/USB_Installation)
-[^2]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BKicksecure ISO and installation](https://www.kicksecure.com/wiki/ISO) and [USB installation](https://www.kicksecure.com/wiki/USB_Installation)
-[^3]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BWhonix Linux installer for VirtualBox](https://www.whonix.org/wiki/Linux)
-[^4]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BWhonix system requirements](https://www.whonix.org/wiki/System_Requirements)
-[^5]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BKicksecure Linux image verification](https://www.kicksecure.com/wiki/Verify_the_images_using_Linux) and [Windows verification](https://www.kicksecure.com/wiki/Verify_the_images_using_Windows)
-[^6]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BKicksecure signing key](https://www.kicksecure.com/wiki/Main/Project_Signing_Key) and [download security](https://www.kicksecure.com/wiki/Download_Security)
-[^7]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BWhonix system maintenance user](https://www.whonix.org/wiki/Sysmaint) and [Kicksecure root commands](https://www.kicksecure.com/wiki/Root)
-[^8]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BKicksecure live mode](https://www.kicksecure.com/wiki/Live_Mode) and [Whonix live mode](https://www.whonix.org/wiki/Live_Mode)
-[^9]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BWhonix persistence versus live mode](https://www.whonix.org/wiki/Data_Persistence_vs_Live_Mode) and [Tor entry guards](https://www.whonix.org/wiki/Tor_Entry_Guards)
-[^10]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BAnon Connection Wizard](https://www.whonix.org/wiki/Anon_Connection_Wizard), [bridges](https://www.whonix.org/wiki/Bridges), and [Tor configuration](https://www.whonix.org/wiki/Tor)
-[^11]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BKicksecure Secure Boot](https://www.kicksecure.com/wiki/Secure_Boot)
-[^12]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BWhonix and Tor limitations](https://www.whonix.org/wiki/Warning)
-[^13]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BNetwork%2C browser, and website fingerprints](https://www.whonix.org/wiki/Fingerprint)
-[^14]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BWhonix multiple Gateways: internal-network configuration](https://www.whonix.org/wiki/Multiple_Whonix-Gateway)
-[^15]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BWhonix technical introduction](https://www.whonix.org/wiki/Technical_Introduction)
-[^16]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BWhonix stream isolation](https://www.whonix.org/wiki/Stream_Isolation)
-[^17]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BWhonix system hardening checklist](https://www.whonix.org/wiki/System_Hardening_Checklist) and [file transfer](https://www.whonix.org/wiki/File_Transfer)
-[^18]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BWhonix troubleshooting](https://www.whonix.org/wiki/Troubleshooting) and [common commands](https://www.whonix.org/wiki/Common_CLI_Commands)
-[^19]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BWhonix versus VPNs](https://www.whonix.org/wiki/Whonix_versus_VPNs)
-[^20]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BInstaller source pinned to the inspected commit](https://github.com/Kicksecure/usability-misc/blob/9b076dc91983728385f0b194e3fc825d269142ec/usr/bin/dist-installer-cli): `get_version()`, `get_download_links()`, `import_virtualbox()`, `import_kvm()`, option validation, and `main()`; [current upstream source](https://github.com/Kicksecure/usability-misc/blob/master/usr/bin/dist-installer-cli). Upstream source inspection does not establish the version installed on a particular host.
-[^21]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BWhonix VM build documentation: flavor selection](https://www.whonix.org/wiki/Dev/Build_Documentation/images).
-[^22]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BKicksecure Linux installer for VirtualBox](https://www.kicksecure.com/wiki/Linux).
-[^23]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BWhonix KVM installation and verification](https://www.whonix.org/wiki/KVM). Follow the current release's XML, disk paths, and libvirt connection instructions.
-[^24]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BKicksecure KVM installation](https://www.kicksecure.com/wiki/KVM).
+[^1]: [Whonix USB installation](https://www.whonix.org/wiki/USB_Installation)
+[^2]: [Kicksecure ISO and installation](https://www.kicksecure.com/wiki/ISO) and [USB installation](https://www.kicksecure.com/wiki/USB_Installation)
+[^3]: [Whonix Linux installer for VirtualBox](https://www.whonix.org/wiki/Linux)
+[^4]: [Whonix system requirements](https://www.whonix.org/wiki/System_Requirements)
+[^5]: [Kicksecure Linux image verification](https://www.kicksecure.com/wiki/Verify_the_images_using_Linux) and [Windows verification](https://www.kicksecure.com/wiki/Verify_the_images_using_Windows)
+[^6]: [Kicksecure signing key](https://www.kicksecure.com/wiki/Main/Project_Signing_Key) and [download security](https://www.kicksecure.com/wiki/Download_Security)
+[^7]: [Whonix system maintenance user](https://www.whonix.org/wiki/Sysmaint) and [Kicksecure root commands](https://www.kicksecure.com/wiki/Root)
+[^8]: [Kicksecure live mode](https://www.kicksecure.com/wiki/Live_Mode) and [Whonix live mode](https://www.whonix.org/wiki/Live_Mode)
+[^9]: [Whonix persistence versus live mode](https://www.whonix.org/wiki/Data_Persistence_vs_Live_Mode) and [Tor entry guards](https://www.whonix.org/wiki/Tor_Entry_Guards)
+[^10]: [Anon Connection Wizard](https://www.whonix.org/wiki/Anon_Connection_Wizard), [bridges](https://www.whonix.org/wiki/Bridges), and [Tor configuration](https://www.whonix.org/wiki/Tor)
+[^11]: [Kicksecure Secure Boot](https://www.kicksecure.com/wiki/Secure_Boot)
+[^12]: [Whonix and Tor limitations](https://www.whonix.org/wiki/Warning)
+[^13]: [Network, browser, and website fingerprints](https://www.whonix.org/wiki/Fingerprint)
+[^14]: [Whonix multiple Gateways: internal-network configuration](https://www.whonix.org/wiki/Multiple_Whonix-Gateway)
+[^15]: [Whonix technical introduction](https://www.whonix.org/wiki/Technical_Introduction)
+[^16]: [Whonix stream isolation](https://www.whonix.org/wiki/Stream_Isolation)
+[^17]: [Whonix system hardening checklist](https://www.whonix.org/wiki/System_Hardening_Checklist) and [file transfer](https://www.whonix.org/wiki/File_Transfer)
+[^18]: [Whonix troubleshooting](https://www.whonix.org/wiki/Troubleshooting) and [common commands](https://www.whonix.org/wiki/Common_CLI_Commands)
+[^19]: [Whonix versus VPNs](https://www.whonix.org/wiki/Whonix_versus_VPNs)
+[^20]: [Installer source pinned to the inspected commit](https://github.com/Kicksecure/usability-misc/blob/9b076dc91983728385f0b194e3fc825d269142ec/usr/bin/dist-installer-cli): `get_version()`, `get_download_links()`, `import_virtualbox()`, `import_kvm()`, option validation, and `main()`; [current upstream source](https://github.com/Kicksecure/usability-misc/blob/master/usr/bin/dist-installer-cli). Upstream source inspection does not establish the version installed on a particular host.
+[^21]: [Whonix VM build documentation: flavor selection](https://www.whonix.org/wiki/Dev/Build_Documentation/images).
+[^22]: [Kicksecure Linux installer for VirtualBox](https://www.kicksecure.com/wiki/Linux).
+[^23]: [Whonix KVM installation and verification](https://www.whonix.org/wiki/KVM). Follow the current release's XML, disk paths, and libvirt connection instructions.
+[^24]: [Kicksecure KVM installation](https://www.kicksecure.com/wiki/KVM).
 
 
 ---

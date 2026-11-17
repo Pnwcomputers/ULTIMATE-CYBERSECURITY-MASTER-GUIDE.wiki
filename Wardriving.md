@@ -123,7 +123,7 @@ This expands the existing wireless inventory and survey workflows to include the
 
 1. Obtain explicit approval to broadcast a **unique test SSID**, e.g. `PNWC-ROGUE-TRAINING-01`, from a separate controlled lab AP; do not copy the client's production SSID or lure unrelated clients.
 2. Record the test AP's BSSID, channel, power and planned start/end times.
-3. Turn on the test AP, observe it in Pineapple Recon, and simultaneously monitor with the existing [Kismet/Wazuh IDS lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/IDS%2526IPS/kismet-wazuh-wireless-lab.md) or [nzyme/Wazuh workflow](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/IDS%2526IPS/nzyme-wazuh-integration.md).
+3. Turn on the test AP, observe it in Pineapple Recon, and simultaneously monitor with the existing [Kismet/Wazuh IDS lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kismet-Wazuh-Hands-on-Wireless-Intrusion-Detection-Lab) or [nzyme/Wazuh workflow](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/nzyme-Wazuh-Wireless-Detection-and-Alert-Integration).
 4. Compare detection and SIEM alert timestamps, sensor identity, AP inventory matching, classification and false positives.
 5. Turn off the test AP and verify both the inventory and alert lifecycle. If the rule does not fire, diagnose sensor visibility and parsing before declaring the network unprotected.
 
@@ -271,7 +271,7 @@ Hak5 documents PineAP and rogue access point capabilities; their availability va
 | SSID | **Only** `PNWC-WIDS-TRAINING-01` |
 | Clients | One allowlisted, intentionally enrolled test phone/laptop |
 | Features | AP broadcast/association only; **no deauth, credential portal, EAP impersonation or handshake forcing** |
-| Observer | Independent [Kismet/Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/IDS%2526IPS/kismet-wazuh-wireless-lab.md), [nzyme/Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/IDS%2526IPS/nzyme-wazuh-integration.md) or AP controller |
+| Observer | Independent [Kismet/Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kismet-Wazuh-Hands-on-Wireless-Intrusion-Detection-Lab), [nzyme/Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/nzyme-Wazuh-Wireless-Detection-and-Alert-Integration) or AP controller |
 
 1. Explicitly approve **active RF** behavior and a containment plan; verify it cannot affect outside radios. Do not use a crowded site as a test enclosure.
 2. Configure a **single** unique training SSID and exact client/SSID allowlists. Disable all SSID auto-collection/pool expansion.
@@ -378,7 +378,7 @@ exit 0
 
 1. Confirm the installed alert event tree; this belongs under `deauth_flood_detected`, **not** User payloads.
 2. Validate the conditional in a unit-test harness with mock variables and a **stubbed ALERT command**; no active RF flood is required or appropriate.
-3. For naturally observed events during authorized monitoring, correlate with [Kismet + Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/IDS%2526IPS/kismet-wazuh-wireless-lab.md) logs.
+3. For naturally observed events during authorized monitoring, correlate with [Kismet + Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kismet-Wazuh-Hands-on-Wireless-Intrusion-Detection-Lab) logs.
 4. Disable handlers that repeat excessively or cause resource issues; an event does not prove deliberate interference or device ownership.
 
 ### Pager Lab P2 — Bounded Recon & Local Data Handling
@@ -460,7 +460,7 @@ Wardriving/
 
 - [ESP32-S3 DIY honeypots](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ESP32-S3-Honeypots-ShadowSentry-S3-and-HoneyMire): ShadowSentry/HoneyMire service decoys are separate from passive wardriving inventory; no automatic RF attack attribution.
 
-- [Kismet + Wazuh Wireless IDS Lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/IDS%2526IPS/kismet-wazuh-wireless-lab.md): stationary authorized wireless attack monitoring and centralized SIEM correlation, not passive GPS inventory.
+- [Kismet + Wazuh Wireless IDS Lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kismet-Wazuh-Hands-on-Wireless-Intrusion-Detection-Lab): stationary authorized wireless attack monitoring and centralized SIEM correlation, not passive GPS inventory.
 
 - [Wireshark master filters and field cheat sheet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireshark-Master-Filter-List-Display-Capture-and-TShark): post-capture analysis of authorized packet traces; raw 802.11 management frames require an appropriate radio and fixed-channel collection.
 - [Wi-Fi Deauthentication & Disassociation Analysis](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wi-Fi-Deauthentication-and-Disassociation-Protocol-Analysis-and-Defensive-Detection): a **separate, authorized wireless intrusion-monitoring workflow** for interpreting disconnect frames and distinguishing spoofing from normal management traffic; unlike passive AP inventory, it needs an 802.11-capable sensor and corroborating logs.

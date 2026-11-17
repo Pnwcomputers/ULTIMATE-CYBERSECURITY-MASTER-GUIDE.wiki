@@ -542,7 +542,7 @@ tshark -r /path/to/approved-test-capture.pcap -c 10
 ### LAB5 7 — WIDS Correlation & False-Positive Controls
 
 1. Turn on a **unique synthetic SSID** from a client-owned AP for a short authorized window; record BSSID, band, channel and actual start time.
-2. Observe it with a C5 scan and, separately, a stationary [Kismet/Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/IDS%2526IPS/kismet-wazuh-wireless-lab.md) or [nzyme/Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/IDS%2526IPS/nzyme-wazuh-integration.md) sensor.
+2. Observe it with a C5 scan and, separately, a stationary [Kismet/Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kismet-Wazuh-Hands-on-Wireless-Intrusion-Detection-Lab) or [nzyme/Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/nzyme-Wazuh-Wireless-Detection-and-Alert-Integration) sensor.
 3. Correlate real source events and alert IDs to AP/controller logs. LAB5 tools do **not** inherently provide a supported, always-on Wazuh integration.
 4. Stop the test AP; record whether the independent WIDS inventory ages out normally. A legitimate AP with a similar naming pattern is the negative control.
 5. Report signal/channel coverage, clock skew, detection/false-positive results and required improvements. No deauth, rogue AP or SAE overflow mode is required.

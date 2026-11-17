@@ -107,10 +107,10 @@ For a **WiGLE-only** survey with minimal retention, set an explicit `log_types=w
 
 ## See also
 
-For a complementary stationary WIDS using nzyme's monitored-network disconnect thresholds and Wazuh alert forwarding, see [nzyme + Wazuh Integration](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/IDS%2526IPS/nzyme-wazuh-integration.md). nzyme and Kismet have different collection and event schemas; do not substitute one system's event counts for the other's.
+For a complementary stationary WIDS using nzyme's monitored-network disconnect thresholds and Wazuh alert forwarding, see [nzyme + Wazuh Integration](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/nzyme-Wazuh-Wireless-Detection-and-Alert-Integration). nzyme and Kismet have different collection and event schemas; do not substitute one system's event counts for the other's.
 
 
-For an entirely separate **fixed-channel wireless intrusion detection** deployment forwarding Kismet alerts to Wazuh, including severity classification, packet-burst evidence and dashboards, see [Kismet + Wazuh Wireless IDS Lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/IDS%2526IPS/kismet-wazuh-wireless-lab.md). Do not confuse the wardrive overlay above with a stationary WIDS.
+For an entirely separate **fixed-channel wireless intrusion detection** deployment forwarding Kismet alerts to Wazuh, including severity classification, packet-burst evidence and dashboards, see [Kismet + Wazuh Wireless IDS Lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kismet-Wazuh-Hands-on-Wireless-Intrusion-Detection-Lab). Do not confuse the wardrive overlay above with a stationary WIDS.
 
 For fixed-channel Kismet wireless IDS use, including **DEAUTHFLOOD**, **BCASTDISCON**, PMF interpretation, Wireshark verification, and incident triage, see [Wi-Fi Deauthentication Detection](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wi-Fi-Deauthentication-and-Disassociation-Protocol-Analysis-and-Defensive-Detection). The wardrive configuration described above is for inventory, not a substitute for fixed-channel attack monitoring.
 

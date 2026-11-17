@@ -685,7 +685,7 @@ Bruce is a **firmware family**, not proof that a given GPIO module, radio or USB
 
 1. Configure a unique owned Wi-Fi AP and BLE beacon, plus a noncritical IR/RF test item if the board includes the relevant peripherals.
 2. Collect short, individually labeled Bruce observation sessions. Independently verify Wi-Fi with an AP controller/Kismet and BLE with a second receiver.
-3. Correlate actual timestamps and sensor identifiers in the [wireless IDS/Wazuh lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/IDS%2526IPS/kismet-wazuh-wireless-lab.md), where supported by an explicit log-export process. Do not invent built-in Wazuh integration.
+3. Correlate actual timestamps and sensor identifiers in the [wireless IDS/Wazuh lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kismet-Wazuh-Hands-on-Wireless-Intrusion-Detection-Lab), where supported by an explicit log-export process. Do not invent built-in Wazuh integration.
 4. Use a negative control (turn the test beacon off) to check stale UI entries and false alerts.
 5. Record findings with source, exact board, installed firmware, missing peripherals, evidence hashes, risk, remediation and cleanup.
 

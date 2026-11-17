@@ -567,30 +567,30 @@ Keep this record private. Do not put passphrases, recovery keys, sensitive accou
 
 Official project instructions determine release-specific behavior. The table of contents, practical equipment headroom, acceptance tests, and operational checklists are editorial recommendations. Directly retrieved pages sometimes include hidden text for several installation paths; this guide separates **fresh install**, **manual upgrade**, and **backup clone** instead of combining those alternatives.
 
-[^requirements]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BTails system requirements and USB recommendations](https://tails.net/doc/about/requirements/index.en.html).
-[^windows]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BInstall Tails from Windows](https://tails.net/install/windows/index.en.html).
-[^linux]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BInstall Tails from Linux](https://tails.net/install/linux/index.en.html).
-[^mac]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BInstall Tails from macOS](https://tails.net/install/mac/index.en.html).
-[^verify]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BDownload and verify the USB image](https://tails.net/install/download/index.en.html); verification instructions were also checked in the official installation workflow and [English source strings](https://translate.tails.net/projects/tails/wikisrcinstallincstepsverifyinlinepo/en/).
-[^expert]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BExpert installation and signing-key verification](https://tails.net/install/expert/index.en.html); [English source strings](https://translate.tails.net/js/zen/tails/wikisrcinstallexpertpo/en/).
-[^boot]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BStarting Tails on a PC](https://tails.net/doc/first_steps/start/pc/index.en.html) and [external hard disks](https://tails.net/doc/advanced_topics/external_hard_disk/index.en.html). Boot instructions were also retrieved through the installation pages.
-[^welcome]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BWelcome Screen](https://tails.net/doc/first_steps/welcome_screen/index.en.html).
-[^admin]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BAdministration password](https://tails.net/doc/first_steps/welcome_screen/administration_password/index.en.html).
-[^mac-address]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BMAC address anonymization](https://tails.net/doc/first_steps/welcome_screen/mac_spoofing/index.en.html); [English documentation source](https://translate.tails.net/js/zen/tails/wikisrcdocfirst_stepswelcome_screenmac_spoofing-po/en/).
-[^tor]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BConnecting to Tor](https://tails.net/doc/anonymous_internet/tor/index.en.html).
-[^unsafe]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BCaptive portals and Unsafe Browser](https://tails.net/doc/anonymous_internet/unsafe_browser/index.en.html).
-[^browser]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BTor Browser in Tails](https://tails.net/doc/anonymous_internet/Tor_Browser/index.en.html).
-[^persistence]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BPersistent Storage overview and encryption](https://tails.net/doc/persistent_storage/index.en.html).
-[^create]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BCreate Persistent Storage](https://tails.net/doc/persistent_storage/create/index.en.html).
-[^configure]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BConfigure Persistent Storage](https://tails.net/doc/persistent_storage/configure/index.en.html).
-[^use]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BUnlock and use Persistent Storage](https://tails.net/doc/persistent_storage/use/index.en.html).
-[^software]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BAdditional Software](https://tails.net/doc/persistent_storage/additional_software/index.en.html).
-[^metadata]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BRemove metadata](https://tails.net/doc/sensitive_documents/metadata/index.en.html).
-[^upgrade]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BUpgrade Tails](https://tails.net/doc/upgrade/index.en.html).
-[^clone]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BManual upgrade from another Tails](https://tails.net/doc/upgrade/clone/index.en.html).
-[^backup]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BBack up Persistent Storage](https://tails.net/doc/persistent_storage/backup/index.en.html).
-[^recover]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BRecover a nonbooting Tails USB](https://tails.net/doc/persistent_storage/recover/index.en.html) and [recover from filesystem errors](https://tails.net/doc/persistent_storage/fsck/index.en.html).
-[^warnings]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BTails limitations and warnings](https://tails.net/doc/about/warnings/index.en.html).
+[^requirements]: [Tails system requirements and USB recommendations](https://tails.net/doc/about/requirements/index.en.html).
+[^windows]: [Install Tails from Windows](https://tails.net/install/windows/index.en.html).
+[^linux]: [Install Tails from Linux](https://tails.net/install/linux/index.en.html).
+[^mac]: [Install Tails from macOS](https://tails.net/install/mac/index.en.html).
+[^verify]: [Download and verify the USB image](https://tails.net/install/download/index.en.html); verification instructions were also checked in the official installation workflow and [English source strings](https://translate.tails.net/projects/tails/wikisrcinstallincstepsverifyinlinepo/en/).
+[^expert]: [Expert installation and signing-key verification](https://tails.net/install/expert/index.en.html); [English source strings](https://translate.tails.net/js/zen/tails/wikisrcinstallexpertpo/en/).
+[^boot]: [Starting Tails on a PC](https://tails.net/doc/first_steps/start/pc/index.en.html) and [external hard disks](https://tails.net/doc/advanced_topics/external_hard_disk/index.en.html). Boot instructions were also retrieved through the installation pages.
+[^welcome]: [Welcome Screen](https://tails.net/doc/first_steps/welcome_screen/index.en.html).
+[^admin]: [Administration password](https://tails.net/doc/first_steps/welcome_screen/administration_password/index.en.html).
+[^mac-address]: [MAC address anonymization](https://tails.net/doc/first_steps/welcome_screen/mac_spoofing/index.en.html); [English documentation source](https://translate.tails.net/js/zen/tails/wikisrcdocfirst_stepswelcome_screenmac_spoofing-po/en/).
+[^tor]: [Connecting to Tor](https://tails.net/doc/anonymous_internet/tor/index.en.html).
+[^unsafe]: [Captive portals and Unsafe Browser](https://tails.net/doc/anonymous_internet/unsafe_browser/index.en.html).
+[^browser]: [Tor Browser in Tails](https://tails.net/doc/anonymous_internet/Tor_Browser/index.en.html).
+[^persistence]: [Persistent Storage overview and encryption](https://tails.net/doc/persistent_storage/index.en.html).
+[^create]: [Create Persistent Storage](https://tails.net/doc/persistent_storage/create/index.en.html).
+[^configure]: [Configure Persistent Storage](https://tails.net/doc/persistent_storage/configure/index.en.html).
+[^use]: [Unlock and use Persistent Storage](https://tails.net/doc/persistent_storage/use/index.en.html).
+[^software]: [Additional Software](https://tails.net/doc/persistent_storage/additional_software/index.en.html).
+[^metadata]: [Remove metadata](https://tails.net/doc/sensitive_documents/metadata/index.en.html).
+[^upgrade]: [Upgrade Tails](https://tails.net/doc/upgrade/index.en.html).
+[^clone]: [Manual upgrade from another Tails](https://tails.net/doc/upgrade/clone/index.en.html).
+[^backup]: [Back up Persistent Storage](https://tails.net/doc/persistent_storage/backup/index.en.html).
+[^recover]: [Recover a nonbooting Tails USB](https://tails.net/doc/persistent_storage/recover/index.en.html) and [recover from filesystem errors](https://tails.net/doc/persistent_storage/fsck/index.en.html).
+[^warnings]: [Tails limitations and warnings](https://tails.net/doc/about/warnings/index.en.html).
 
 Additional troubleshooting: [known issues](https://tails.net/support/known_issues/index.en.html) and [graphics compatibility](https://tails.net/support/known_issues/graphics/index.en.html).
 

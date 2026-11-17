@@ -153,7 +153,7 @@ Never put client data, case folders, credentials, signed authorization forms or 
 | Wireless surveying | [Wardriving](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wardriving) |
 | Portable wireless field operations | [Flipper, Pineapple, M5StickC Plus2, Bruce & Marauder](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Portable-Wireless-and-Field-Device-Operations-for-the-PNWC-Cyberdeck) · [Wireless Survey Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wardriving) |
 | Device and firmware references | [Device & Platform References](#device--platform-references) · [Firmware Catalog](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ESP32-and-Related-Security-Firmware-Master-Catalog) |
-| Defensive monitoring | [IDS & IPS](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/IDS%2526IPS/readme.md) |
+| Defensive monitoring | [IDS & IPS](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/IDS-and-IPS-Deployment-Guides) |
 | Printed enclosures, mounts and cable strain relief | [CAD & 3D Printing](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CAD) · [Mockups & Fit Checks](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Mocking-Up-Hardware-and-Proving-It-Fits) |
 | Operating and legal terms for the parent guide | [Legal Terms](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use) |
 

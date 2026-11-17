@@ -14,7 +14,7 @@ Welcome to the official wiki of the **Ultimate Cybersecurity Master Guide** by P
 
 ## Introduction
 
-This wiki turns the repository into a browsable reference: **376 guides** across **30 topics**, each on its own page. Pages are rebuilt automatically from the `main` branch, so the wiki always matches the repository.
+This wiki turns the repository into a browsable reference: **376 guides** across **30 topics**, each on its own page. Pages are rebuilt automatically from the `main` branch after a successful publish. The complete file catalog also links to repository records, downloads, scripts, and configuration files.
 
 ---
 
@@ -25,6 +25,7 @@ This wiki turns the repository into a browsable reference: **376 guides** across
 | Starting Point | When to Use It |
 | --- | --- |
 | [Browse by Topic](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Browse-by-Topic) | See every subject area and how many pages it holds. |
+| [All Repository Files](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Repository-Files) | Access every tracked file, including maintenance records and downloads. |
 | [Choose a Learning Path](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Start-Here-Your-Complete-Cybersecurity-Guide-Collection) | Follow a route for your role or experience level. |
 | [Read the Master Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-Ultimate-Cybersecurity-Master-Guide) | Work through the core material in sequence. |
 | [Enhanced Master Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ENHANCED-CYBERSECURITY-MASTER-GUIDE) | Go deeper once the core guide is familiar. |

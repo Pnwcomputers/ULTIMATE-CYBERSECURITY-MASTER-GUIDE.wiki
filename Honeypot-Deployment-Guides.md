@@ -55,7 +55,7 @@ This sub-section favors **hands-on, from-a-real-build detail** where it exists; 
 
 > [!TIP]
 > New to detection infrastructure generally? A honeypot pairs well with, but doesn't
-> replace, the guides in [../IDS&IPS/](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/IDS%2526IPS/readme.md). Start there for
+> replace, the guides in [../IDS&IPS/](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/IDS-and-IPS-Deployment-Guides). Start there for
 > traffic-based detection, and add a honeypot here for a decoy layer.
 
 ---
@@ -105,7 +105,7 @@ The "go big" option: 20+ individual honeypots (including Cowrie and Dionaea) run
 | [ESP32-S3: ShadowSentry & HoneyMire](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ESP32-S3-Honeypots-ShadowSentry-S3-and-HoneyMire) | ESP32-S3 | Device-specific firmware features, source links and safe export caveats |
 | [Wazuh Honeypot Integration](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Honeypot-Telemetry-in-Wazuh-OpenCanary-Cowrie-DIY-and-IoT) | Any enrolled Linux collector | Native OpenCanary/Cowrie JSON, custom rule IDs and dashboards |
 
-See the [Kismet + Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/IDS%2526IPS/kismet-wazuh-wireless-lab.md) and [nzyme + Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/IDS%2526IPS/nzyme-wazuh-integration.md) guides for **complementary wireless detections**. Correlation requires shared time/site context and trusted AP/client telemetry.
+See the [Kismet + Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kismet-Wazuh-Hands-on-Wireless-Intrusion-Detection-Lab) and [nzyme + Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/nzyme-Wazuh-Wireless-Detection-and-Alert-Integration) guides for **complementary wireless detections**. Correlation requires shared time/site context and trusted AP/client telemetry.
 
 ### Small Embedded Deception Sensors
 
@@ -233,7 +233,7 @@ Contributions from blue teamers and deception-technology practitioners are welco
 ## 🔗 Quick Links
 
 - [⬅️ Incident Response section](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Incident-Response)
-- [🛡️ IDS & IPS Deployment Guides](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/IDS%2526IPS/readme.md)
+- [🛡️ IDS & IPS Deployment Guides](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/IDS-and-IPS-Deployment-Guides)
 - [📊 SIEM Deployment Guides](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SIEM-Deployment-Guides)
 - [📥 Log Aggregation primer](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Log-Aggregation-and-Visibility-Guide)
 - [🚷 Unauthorized Access Investigation playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Unauthorized-Access-Investigation-Playbook)

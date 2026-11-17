@@ -46,7 +46,7 @@ equivalent to authenticating the sender or confirming malicious activity.
    unexpected IDs or unusual frequency of messages. Include benign
    environment tests and assess decoder error rates.
 7. Compare with [Kismet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kismet-Linux-Wireless-Surveys-and-Wardrive-Mode),
-   [Snort](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/IDS%2526IPS/snort.md) or Wazuh where relevant,
+   [Snort](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Snort-Signature-Based-IDS-IPS) or Wazuh where relevant,
    but do not assume shared 802.11 or Ethernet visibility. These sources
    observe different protocols and can produce independent false positives.
 

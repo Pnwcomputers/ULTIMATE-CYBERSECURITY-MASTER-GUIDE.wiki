@@ -499,13 +499,13 @@ Neither is a substitute for Whonix/Tails identity separation, nor does encryptio
 
 ### Source Notes
 
-[^whonix-design]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BWhonix%3A Technical Introduction](https://www.whonix.org/wiki/Technical_Introduction). Gateway/Workstation architecture and Tor routing.
-[^whonix-usb]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BWhonix%3A USB Installation](https://www.whonix.org/wiki/USB_Installation). Kicksecure host installation and Whonix deployment on external storage.
-[^whonix-live]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BWhonix%3A Live Mode](https://www.whonix.org/wiki/Live_Mode). Host/guest distinction, default persistence, and initial Gateway setup.
-[^tails-persistence]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BTails%3A Persistent Storage](https://tails.net/doc/persistent_storage/index.en.html). Selective encrypted storage and its visibility.
-[^tails-warnings]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BTails%3A Warnings](https://tails.net/doc/about/warnings/index.en.html). Identity exposure, Tor limitations, and hardware/firmware threats.
-[^unsafe-browser]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BTails%3A Unsafe Browser](https://tails.net/doc/anonymous_internet/unsafe_browser/index.en.html). Direct connectivity and intended uses.
-[^virtualbox]: https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OPSEC/%5BVirtualBox%3A Virtual Networking](https://www.virtualbox.org/manual/ch06.html). NAT, internal networking, and host-only networking boundaries.
+[^whonix-design]: [Whonix: Technical Introduction](https://www.whonix.org/wiki/Technical_Introduction). Gateway/Workstation architecture and Tor routing.
+[^whonix-usb]: [Whonix: USB Installation](https://www.whonix.org/wiki/USB_Installation). Kicksecure host installation and Whonix deployment on external storage.
+[^whonix-live]: [Whonix: Live Mode](https://www.whonix.org/wiki/Live_Mode). Host/guest distinction, default persistence, and initial Gateway setup.
+[^tails-persistence]: [Tails: Persistent Storage](https://tails.net/doc/persistent_storage/index.en.html). Selective encrypted storage and its visibility.
+[^tails-warnings]: [Tails: Warnings](https://tails.net/doc/about/warnings/index.en.html). Identity exposure, Tor limitations, and hardware/firmware threats.
+[^unsafe-browser]: [Tails: Unsafe Browser](https://tails.net/doc/anonymous_internet/unsafe_browser/index.en.html). Direct connectivity and intended uses.
+[^virtualbox]: [VirtualBox: Virtual Networking](https://www.virtualbox.org/manual/ch06.html). NAT, internal networking, and host-only networking boundaries.
 
 ---
 

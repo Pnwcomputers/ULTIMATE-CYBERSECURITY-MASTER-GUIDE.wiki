@@ -58,7 +58,7 @@ Get a low-resource honeypot running and logging real attacker interaction — re
 
 A honeypot isn't a detector for *your* network's real traffic — it's a decoy with no legitimate reason to ever be touched. Any connection attempt against it is, by definition, either a misconfiguration or an attacker/scanner. That makes its signal-to-noise ratio far better than almost any other detection source: a honeypot alert doesn't need tuning the way a Suricata ruleset or a wireless IDS alert does, because there's no legitimate baseline traffic to distinguish it from.
 
-This makes it a strong **complement** to (not a replacement for) the detection layers covered elsewhere in this repo — see the [IDS/IPS guides](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/IDS%2526IPS/readme.md) for signature/protocol-based detection on real production traffic.
+This makes it a strong **complement** to (not a replacement for) the detection layers covered elsewhere in this repo — see the [IDS/IPS guides](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/IDS-and-IPS-Deployment-Guides) for signature/protocol-based detection on real production traffic.
 
 ---
 
@@ -407,7 +407,7 @@ For centralizing these logs into a SIEM alongside your other detection sources, 
 <div align="center">
 
 ## Related Files
-- [IDS & IPS Deployment Guides](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/IDS%2526IPS/readme.md) - Signature/protocol-based detection on real traffic, the complement to this deception-based approach
+- [IDS & IPS Deployment Guides](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/IDS-and-IPS-Deployment-Guides) - Signature/protocol-based detection on real traffic, the complement to this deception-based approach
 - [IncidentResponse/log_agg.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/log_agg.md) - Centralized log collection, including wireless IDS forwarding patterns applicable here too
 - [IncidentResponse/SIEM/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/SIEM/README.md) - Forward honeypot alerts into a SIEM for correlation with other detection sources
 - [PlayBooks/unauth_access.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/PlayBooks/unauth_access.md) - Unauthorized-access investigation playbook; a honeypot trigger is explicitly a low-severity classification there
