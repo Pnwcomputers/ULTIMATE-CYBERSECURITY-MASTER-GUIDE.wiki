@@ -141,6 +141,15 @@ Original conceptual figures; source links and evidence limits appear in the guid
 | [gcp security audit coverage](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/gcp-security-audit-coverage.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/GCP-Security) |
 | [gcp security service account routes](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/gcp-security-service-account-routes.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/GCP-Security) |
 
+## Argus Recon Toolkit Visuals
+
+Original conceptual figures; source links and evidence limits appear in the guide captions.
+
+| Diagram | Embedded guide |
+|---|---|
+| [argus osint module scope](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/argus-osint-module-scope.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Argus-Recon-Toolkit-Installation-Guide) |
+| [argus osint environment selection](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/argus-osint-environment-selection.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Argus-Recon-Toolkit-Installation-Guide) |
+
 ## Historical Case Study Diagrams
 
 These twelve original static vector diagrams explain mechanisms and evidence limits
