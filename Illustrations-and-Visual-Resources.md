@@ -52,6 +52,16 @@ These 19 newly authored diagrams provide short conceptual overviews beside the r
 | [Safe script execution](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/safe-script-execution.svg) | [Scripts](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Scripts) | Code review, scope approval, rollback and results |
 | [uConsole cautious setup](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/uconsole-six-phase-setup.svg) | [uConsole](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/uConsole) | Model-aware, opt-in six-phase CM5 workflow |
 
+## Kubernetes Security Visuals
+
+Original conceptual figures; source links and evidence limits appear in the guide captions.
+
+| Diagram | Embedded guide |
+|---|---|
+| [kubernetes security control boundaries](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/kubernetes-security-control-boundaries.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kubernetes-Security) |
+| [kubernetes security secret lifecycle](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/kubernetes-security-secret-lifecycle.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kubernetes-Security) |
+| [kubernetes security network policy directions](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/kubernetes-security-network-policy-directions.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kubernetes-Security) |
+
 For an auditable record of the visual coverage review and remaining improvements, see [Visual Audit — 2026-11-02](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/assets/VISUAL-AUDIT-2026-11-02.md).
 
 ## Already Embedded In Hardware Chapters
