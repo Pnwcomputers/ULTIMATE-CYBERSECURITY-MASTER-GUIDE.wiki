@@ -1688,7 +1688,7 @@ To contribute:
 - [OSINT_CHEATSHEET.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Comprehensive-OSINT-Investigator-Cheat-Sheet) - Quick-reference companion
 - [../Tradecraft/osint-threat-intel.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OSINT-and-Threat-Intelligence-A-Deep-Dive) - Advanced OSINT and threat intel
 - [Playbook/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OSINT-Investigator-Playbook-Case-Management-and-Evidence-Collection) - Structured investigation workflows
-- [../OPSEC/OPSEC_guide.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cybersecurity-OPSEC-Guide-2025) - OPSEC practices for OSINT investigators
+- [../OPSEC/OPSEC_guide.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cybersecurity-OPSEC-Guide) - OPSEC practices for OSINT investigators
 
 * * *
 

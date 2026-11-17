@@ -111,7 +111,7 @@ This directory covers **operational security for authorized security work and pr
 
 | File | Description | Primary Coverage |
 |------|-------------|------------------|
-| **[OPSEC_guide.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cybersecurity-OPSEC-Guide-2025)** | General OPSEC and virtualized security environment guide. | Field and home-lab workflows, host security, VM architecture, network segmentation, and research practices. |
+| **[OPSEC_guide.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cybersecurity-OPSEC-Guide)** | General OPSEC and virtualized security environment guide. | Field and home-lab workflows, host security, VM architecture, network segmentation, and research practices. |
 | **[whonix-kicksecure-usb-guide.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Whonix-Kicksecure-Encrypted-Operating-System-Setup-Guide)** | Install Kicksecure on an encrypted external drive and run Whonix-Gateway and Whonix-Workstation in VirtualBox. | Trusted downloads, installation, encryption checks, VM routing, persistent/live modes, updates, and recovery. |
 | **[tails-usb-setup-guide.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tails-OS-USB-Operating-System-Setup-Guide)** | Create a bootable Tails USB with optional encrypted Persistent Storage. | Installation from Windows/Linux/macOS, Tor connection, session reset, selective persistence, backups, and recovery. |
 | **[Encrypted USB Drives and Removable Storage](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Encrypted-Drives-Removable-Storage-and-Key-Protection)** | Choose vetted encrypted storage, back up and validate recovery. | BitLocker, LUKS, VeraCrypt, hardware drives, PhantomDrive research limits, and client evidence handling. |
@@ -454,7 +454,7 @@ Avoid guarantees such as “untraceable,” “zero leaks,” or “leaves no ev
 
 ### Repository Navigation
 
-- [General OPSEC Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cybersecurity-OPSEC-Guide-2025)
+- [General OPSEC Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cybersecurity-OPSEC-Guide)
 - [Whonix + Kicksecure USB Setup Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Whonix-Kicksecure-Encrypted-Operating-System-Setup-Guide)
 - [Tails USB Setup Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tails-OS-USB-Operating-System-Setup-Guide)
 - [Anonymity Layering for OSINT & Active Engagements](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Anonymity-Layering-for-OSINT-and-Active-Engagements)
@@ -530,7 +530,7 @@ _Whonix/Tails comparison reviewed: 2026-09-30. Off-grid project references check
 ### Guides &amp; Reference
 
 - [Anonymity Layering for OSINT &amp; Active Engagements](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Anonymity-Layering-for-OSINT-and-Active-Engagements)
-- [Cybersecurity OPSEC Guide (2025)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cybersecurity-OPSEC-Guide-2025)
+- [Cybersecurity OPSEC Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cybersecurity-OPSEC-Guide)
 - [Proxy Types, DNS Leaks and Froxy Research Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Proxy-Types-DNS-Leaks-and-Froxy-Research-Reference)
 - [🔒 Tails OS: USB Operating System Setup Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tails-OS-USB-Operating-System-Setup-Guide)
 - [🔒 Whonix + Kicksecure: Encrypted Operating System Setup Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Whonix-Kicksecure-Encrypted-Operating-System-Setup-Guide)

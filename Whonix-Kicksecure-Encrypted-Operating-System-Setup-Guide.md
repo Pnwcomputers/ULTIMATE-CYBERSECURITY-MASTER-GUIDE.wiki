@@ -569,7 +569,7 @@ The linked project pages are the authority for changing release details. Capacit
 | Resource | Relationship |
 |---|---|
 | [OPSEC section](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Operations-Security-OPSEC) | Operational security concepts and section navigation. |
-| [Cybersecurity OPSEC Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cybersecurity-OPSEC-Guide-2025) | Broader compartmentalization and research-workstation context. |
+| [Cybersecurity OPSEC Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cybersecurity-OPSEC-Guide) | Broader compartmentalization and research-workstation context. |
 | [Linux command reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Linux-Command-Cheat-Sheet-and-Reference-Debian-Based) | Command-line fundamentals. |
 | [Master guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-Ultimate-Cybersecurity-Master-Guide) | Broader cybersecurity reference. |
 | [Repository glossary](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Glossary) | Additional technical terminology. |

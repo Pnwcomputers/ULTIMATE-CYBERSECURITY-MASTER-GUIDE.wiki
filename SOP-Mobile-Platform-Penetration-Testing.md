@@ -598,7 +598,7 @@ The engagement report should include:
 - [../PlayBooks/NetworkAuditPlayBook.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/WIRELESS-and-NETWORK-SECURITY-AUDIT-PLAYBOOK) - Wireless/network audit playbook (laptop-based companion)
 - [../Tradecraft/active-directory.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Active-Directory-Attacks-and-Defense-Deep-Dive) - AD attack reference for post-exploitation phase
 - [../Tradecraft/c2-frameworks.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/C2-Frameworks-Deep-Dive) - C2 framework setup for persistent access
-- [../OPSEC/OPSEC_guide.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cybersecurity-OPSEC-Guide-2025) - OPSEC practices for field operations
+- [../OPSEC/OPSEC_guide.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cybersecurity-OPSEC-Guide) - OPSEC practices for field operations
 
 ---
 

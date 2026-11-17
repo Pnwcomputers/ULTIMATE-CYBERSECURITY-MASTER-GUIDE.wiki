@@ -258,7 +258,7 @@ To contribute to the Mobile section:
 - [../Checklists/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Checklists) - Checklists section index
 - [../Scripts/Python/iphone_messages.py](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Scripts/Python/iphone_messages.py) - iOS backup message extractor
 - [../Scripts/Python/iphone_finder.py](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Scripts/Python/iphone_finder.py) - iPhone WiFi/Bluetooth detection script
-- [../OPSEC/OPSEC_guide.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cybersecurity-OPSEC-Guide-2025) - OPSEC practices relevant to mobile usage
+- [../OPSEC/OPSEC_guide.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cybersecurity-OPSEC-Guide) - OPSEC practices relevant to mobile usage
 - [../OPSEC/press-freedom/device-network-protection.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Journalist-Device-Mobile-Account-and-Network-Protection) - protective mobile and laptop settings for journalists and confidential sources
 - [../OPSEC/press-freedom/duress-seizure-response.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Duress-Detention-Device-Seizure-and-Emergency-Digital-Safety-Plan) - safe preparation for detention, device seizure and loss
 - [../HardwareHacking/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hardware-Hacking) - Hardware hacking (overlaps with mobile hardware attacks)
