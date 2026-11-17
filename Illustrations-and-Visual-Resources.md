@@ -8,6 +8,15 @@ Return to [the main guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURIT
 
 This folder stores diagrams as shared assets. Embed them in the **topic guide where they clarify a specific procedure** rather than repeating the same figure across multiple unrelated README pages. Captions should identify a diagram as conceptual when it does not describe a validated PNWC deployment.
 
+## Security Key And Recovery Visuals
+
+Original conceptual figures; source links and evidence limits appear in the guide captions.
+
+| Diagram | Embedded guide |
+|---|---|
+| [security key recovery paths](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/security-key-recovery-paths.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hardware-Security-Keys-FIDO2-Passkeys-and-Certification-Levels) |
+| [security key protocol boundaries](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/security-key-protocol-boundaries.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hardware-Security-Keys-FIDO2-Passkeys-and-Certification-Levels) |
+
 ## Encrypted Storage Visuals
 
 Original conceptual figures; source links and evidence limits appear in the guide captions.
