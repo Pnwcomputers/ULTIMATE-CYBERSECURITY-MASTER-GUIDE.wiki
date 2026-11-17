@@ -60,6 +60,7 @@ Serve as the entry point for hardware security work - helping practitioners find
 ## 📋 Table Of Contents
 
 - [Overview](#-overview)
+- [Hardware Security Case Studies](#high-profile-hardware-security-case-studies)
 - [Chapter Guides](#-chapter-guides)
 - [Device Setup & Usage Guides](#-device-setup--usage-guides)
 - [Attack Categories](#-attack-categories)
@@ -97,6 +98,8 @@ The [Case Studies Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-
 | [Onity Locks, 2012](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Onity-Hotel-Lock-Physical-Interface-Research-2012) | Accessible service ports & firmware authorization | [Electrical Interfaces](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Chapter-2-Electrical-Fundamentals) |
 | [Tesla Model S Key Fobs, 2018](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tesla-Model-S-Key-Fob-Cryptanalysis-2018) | RF protocol and key lifecycle | [SDR & RF](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Software-Defined-Radio) |
 | [EUCLEAK / YubiKey, 2024](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/EUCLEAK-ECDSA-Side-Channel-Exposure-in-Infineon-Secure-Elements-2024) | EM side-channel cryptographic leakage | [Timing & Power Analysis](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Chapter-4-Timing-and-Power-Analysis-Attacks) |
+| [DirecTV DSS Cards & Black Sunday](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/DirecTV-DSS-Smart-Card-Cracking-and-Black-Sunday) | Smart-card authorization & countermeasure recovery | [Threat Modeling](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Chapter-1-Threat-Modeling-for-Hardware-Security) |
+| [Xerox DocuColor Tracking Dots](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Xerox-DocuColor-Machine-Identification-Code-Decoding) | Hidden physical-output metadata & privacy | [OPSEC](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Operations-Security-OPSEC) |
 
 ---
 

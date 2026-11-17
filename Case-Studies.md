@@ -24,6 +24,8 @@ Each incident title opens its analysis in the Enhanced Master Guide. The source 
 | [Onity Hotel-Lock Research](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Onity-Hotel-Lock-Physical-Interface-Research-2012) | 2012 | Physical maintenance-port trust boundary | [Hardware Threat Modeling](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Chapter-1-Threat-Modeling-for-Hardware-Security) |
 | [Tesla Model S Key-Fob Cloning Research](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tesla-Model-S-Key-Fob-Cryptanalysis-2018) | September 2018 | Weak proprietary RF immobilizer authentication | [SDR Security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Software-Defined-Radio) |
 | [EUCLEAK: YubiKey/Infineon Side Channel](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/EUCLEAK-ECDSA-Side-Channel-Exposure-in-Infineon-Secure-Elements-2024) | September 2024 | Non-constant-time ECDSA processing | [Side Channels](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Chapter-4-Timing-and-Power-Analysis-Attacks), [Security Keys](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hardware-Security-Keys-FIDO2-Passkeys-and-Certification-Levels) |
+| [DirecTV DSS Cards & Black Sunday](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/DirecTV-DSS-Smart-Card-Cracking-and-Black-Sunday) | January 2001 event | Altered smart-card authorization & operator countermeasures | [Threat Modeling](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Chapter-1-Threat-Modeling-for-Hardware-Security) |
+| [Xerox DocuColor MIC Decoding](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Xerox-DocuColor-Machine-Identification-Code-Decoding) | October 2005 | Undisclosed identifying metadata in physical output | [OPSEC](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Operations-Security-OPSEC) |
 
 The term **“3M hack”** is used here to mean the **approximately three million Saflok doors** reported in Unsaflok research, **not a confirmed incident involving 3M Company**. If a different 3M incident was intended, that needs a separate verified case study.
 
@@ -41,10 +43,12 @@ The term **“3M hack”** is used here to mean the **approximately three millio
 
 ## 📑 All Pages in Case Studies
 
+- [DirecTV DSS Smart-Card Cracking &amp; Black Sunday](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/DirecTV-DSS-Smart-Card-Cracking-and-Black-Sunday)
 - [EUCLEAK: ECDSA Side-Channel Exposure in Infineon Secure Elements (2024)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/EUCLEAK-ECDSA-Side-Channel-Exposure-in-Infineon-Secure-Elements-2024)
 - [Onity Hotel-Lock Physical Interface Research (2012)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Onity-Hotel-Lock-Physical-Interface-Research-2012)
 - [Tesla Model S Key-Fob Cryptanalysis (2018)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tesla-Model-S-Key-Fob-Cryptanalysis-2018)
 - [Unsaflok: Approximately Three Million Hotel Doors (2024)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Unsaflok-Approximately-Three-Million-Hotel-Doors-2024)
+- [Xerox DocuColor Machine Identification Code Decoding](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Xerox-DocuColor-Machine-Identification-Code-Decoding)
 
 * * *
 
