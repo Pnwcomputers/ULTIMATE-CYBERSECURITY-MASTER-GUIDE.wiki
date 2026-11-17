@@ -38,6 +38,18 @@ Original conceptual figures; source links and evidence limits appear in the guid
 | [Encrypted storage boundaries](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/encrypted-storage-protection-boundaries.svg) | [Encrypted storage](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Encrypted-Drives-Removable-Storage-and-Key-Protection#choose-the-right-design) | **New accessible vector figure**, locked versus unlocked data and backup limitations |
 | [Journalist source-data lifecycle](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/journalist-source-data-lifecycle.svg) | [Press freedom / source protection](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Press-Freedom-Journalist-Safety-Source-Protection-and-Digital-Security#mission) | **New accessible vector figure**, preservation holds and approved disposition |
 
+## HackRF Guide Visuals
+
+Original conceptual figures; source links and evidence limits appear in the guide captions.
+
+| Diagram | Embedded guide |
+|---|---|
+| [hackrf guide iq representations](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/hackrf-guide-iq-representations.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HACKRF-RF-SPECTRUM-and-WIRELESS-SECURITY-AUDIT-PLAYBOOK) |
+| [hackrf guide passband vs span](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/hackrf-guide-passband-vs-span.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HACKRF-RF-SPECTRUM-and-WIRELESS-SECURITY-AUDIT-PLAYBOOK) |
+| [hackrf guide sweep coverage](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/hackrf-guide-sweep-coverage.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HACKRF-RF-SPECTRUM-and-WIRELESS-SECURITY-AUDIT-PLAYBOOK) |
+| [hackrf guide evidence ladder](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/hackrf-guide-evidence-ladder.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HACKRF-RF-SPECTRUM-and-WIRELESS-SECURITY-AUDIT-PLAYBOOK) |
+| [hackrf guide bench observation](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/hackrf-guide-bench-observation.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HACKRF-RF-SPECTRUM-and-WIRELESS-SECURITY-AUDIT-PLAYBOOK) |
+
 ## Expanded Topical Svg Diagrams (November 2026)
 
 These 19 newly authored diagrams provide short conceptual overviews beside the relevant guide sections. Each SVG contains a built-in title and description, uses local fonts and shapes only, and deliberately avoids asserting that a particular device, network or lab was tested.
