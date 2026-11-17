@@ -118,6 +118,17 @@ Original conceptual figures; source links and evidence limits appear in the guid
 | [advanced sdr em inference](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/advanced-sdr-em-inference.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SDR-Hacking-Advanced-Reversing-and-Exploiting-Wireless-Communications) |
 | [advanced sdr evidence ladder](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/advanced-sdr-evidence-ladder.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SDR-Hacking-Advanced-Reversing-and-Exploiting-Wireless-Communications) |
 
+## General OSINT Investigation Visuals
+
+Original conceptual figures; source links and evidence limits appear in the guide captions.
+
+| Diagram | Embedded guide |
+|---|---|
+| [osint investigation evidence handling](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/osint-investigation-evidence-handling.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OSINT-Open-Source-Intelligence-Basic-General-Guide) |
+| [osint investigation cycle](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/osint-investigation-cycle.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OSINT-Open-Source-Intelligence-Basic-General-Guide) |
+| [osint investigation request scope](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/osint-investigation-request-scope.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OSINT-Open-Source-Intelligence-Basic-General-Guide) |
+| [osint investigation identity evidence](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/osint-investigation-identity-evidence.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OSINT-Open-Source-Intelligence-Basic-General-Guide) |
+
 ## Already Embedded In Hardware Chapters
 
 | Asset | Chapter |
