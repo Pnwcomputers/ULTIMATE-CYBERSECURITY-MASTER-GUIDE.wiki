@@ -129,6 +129,15 @@ Original conceptual figures; source links and evidence limits appear in the guid
 | [CPA correlation](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/CPACorrelationProcess.jpg) | [Hardware Hacking — Chapter 5](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Chapter-5-Power-Analysis-Practical-Techniques) |
 | [Master guide banner](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/cybersecurityguide.png) | [Master README](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) and [START HERE](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Start-Here-Your-Complete-Cybersecurity-Guide-Collection) |
 
+## Phishing Response Visuals
+
+Original conceptual figures; source links and evidence limits appear in the guide captions.
+
+| Diagram | Embedded guide |
+|---|---|
+| [phishing response triage](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/phishing-response-triage.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SOP-Phishing-Email-Analysis) |
+| [phishing response control boundaries](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/phishing-response-control-boundaries.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SOP-Phishing-Email-Analysis) |
+
 ## Cryptographic Algorithm Visuals
 
 Original conceptual figures; source links and evidence limits appear in the guide captions.
