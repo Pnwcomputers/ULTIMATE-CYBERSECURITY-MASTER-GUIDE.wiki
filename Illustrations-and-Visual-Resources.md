@@ -188,6 +188,15 @@ identifies its source context and evidence limits.
 | [Capture quality](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/subghz-capture-quality.svg) | Schematic clipping and the limits of visual diagnosis. |
 | [Frame inference](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/subghz-frame-inference.svg) | Distinguishing repeated/changing regions from verified field meanings. |
 
+## Microsoft 365 Assessment Visuals
+
+Original conceptual figures; source links and evidence limits appear in the guide captions.
+
+| Diagram | Embedded guide |
+|---|---|
+| [scuba configuration assessment](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/scuba-configuration-assessment.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Microsoft-365-and-Entra-Configuration-Assessment-with-CISA-ScubaGear) |
+| [scuba findings to controlled change](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/scuba-findings-to-controlled-change.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Microsoft-365-and-Entra-Configuration-Assessment-with-CISA-ScubaGear) |
+
 ## Additional Asset Awaiting Placement
 
 - [advnacedflows.jpg](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/advnacedflows.jpg) — a large image with an ambiguous filename. **Not embedded automatically** because its intended subject has not been visually verified; avoid mismatched or misleading placement. Review the image and rename or document its subject before assigning it.
