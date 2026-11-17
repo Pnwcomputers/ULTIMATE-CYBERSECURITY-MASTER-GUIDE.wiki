@@ -111,6 +111,20 @@ data is claimed.
 | [Band and reader map](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/rfid-band-and-reader-map.svg) | LF, HF/NFC, and the separate UHF reader ecosystem. |
 | [Read troubleshooting](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/rfid-read-troubleshooting-evidence.svg) | Compatibility checks, controlled observations, and defensible conclusions. |
 
+## Sub-GHz RF Guide Visuals
+
+Five original conceptual diagrams embedded in the [Sub-GHz RF guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SubGhz-RF-Exploration-and-Protocol-Engineering-Guide).
+The waveform and packet examples are synthetic, not captured signals. Each caption
+identifies its source context and evidence limits.
+
+| Diagram | What It Explains |
+|---|---|
+| [OOK versus FSK](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/subghz-ook-vs-fsk.svg) | Amplitude-envelope versus frequency-state signaling. |
+| [Fixed versus stateful validation](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/subghz-fixed-vs-stateful-validation.svg) | Why repeated or changing messages do not alone establish replay security. |
+| [IQ to evidence](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/subghz-iq-to-evidence.svg) | Capture, metadata, working-copy processing, and interpretation. |
+| [Capture quality](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/subghz-capture-quality.svg) | Schematic clipping and the limits of visual diagnosis. |
+| [Frame inference](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/subghz-frame-inference.svg) | Distinguishing repeated/changing regions from verified field meanings. |
+
 ## Additional Asset Awaiting Placement
 
 - [advnacedflows.jpg](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/advnacedflows.jpg) — a large image with an ambiguous filename. **Not embedded automatically** because its intended subject has not been visually verified; avoid mismatched or misleading placement. Review the image and rename or document its subject before assigning it.
