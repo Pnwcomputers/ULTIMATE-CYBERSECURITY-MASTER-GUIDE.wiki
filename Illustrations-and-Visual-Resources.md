@@ -98,6 +98,19 @@ provenance appear in its embedding caption.
 | [NotPetya Ransomware](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/notpetya-parallel-propagation-paths.svg) | [Enhanced Master Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ENHANCED-CYBERSECURITY-MASTER-GUIDE#notpetya-ransomware) |
 | [Edward Snowden Revelations](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/snowden-prism-vs-upstream.svg) | [Enhanced Master Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ENHANCED-CYBERSECURITY-MASTER-GUIDE#edward-snowden-revelations) |
 
+## RFID & NFC Guide Visuals
+
+Original conceptual diagrams embedded in the [RFID & NFC guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/RFID-and-NFC-Access-Control-Exploration-and-Card-Engineering-Guide).
+Captions link primary technical references; no device testing or measured RF
+data is claimed.
+
+| Diagram | What It Explains |
+|---|---|
+| [Passive HF coupling](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/nfc-passive-tag-coupling.svg) | Reader energy, commands, and tag load modulation. |
+| [Identification, authentication, authorization](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/rfid-identification-authentication-authorization.svg) | Why an identifier is only one part of a credential system. |
+| [Band and reader map](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/rfid-band-and-reader-map.svg) | LF, HF/NFC, and the separate UHF reader ecosystem. |
+| [Read troubleshooting](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/rfid-read-troubleshooting-evidence.svg) | Compatibility checks, controlled observations, and defensible conclusions. |
+
 ## Additional Asset Awaiting Placement
 
 - [advnacedflows.jpg](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/advnacedflows.jpg) — a large image with an ambiguous filename. **Not embedded automatically** because its intended subject has not been visually verified; avoid mismatched or misleading placement. Review the image and rename or document its subject before assigning it.
