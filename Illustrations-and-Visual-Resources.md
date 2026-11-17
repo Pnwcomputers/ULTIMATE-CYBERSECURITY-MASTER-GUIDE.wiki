@@ -117,6 +117,14 @@ These 19 newly authored diagrams provide short conceptual overviews beside the r
 | [Safe script execution](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/safe-script-execution.svg) | [Scripts](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Scripts) | Code review, scope approval, rollback and results |
 | [uConsole cautious setup](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/uconsole-six-phase-setup.svg) | [uConsole](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/uConsole) | Model-aware, opt-in six-phase CM5 workflow |
 
+## Control Framework Visuals
+
+Original conceptual figures; source links and evidence limits appear in the guide captions.
+
+| Diagram | Embedded guide |
+|---|---|
+| [frameworks evidence reuse](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/frameworks-evidence-reuse.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Security-Control-Frameworks) |
+
 ## Kubernetes Security Visuals
 
 Original conceptual figures; source links and evidence limits appear in the guide captions.
