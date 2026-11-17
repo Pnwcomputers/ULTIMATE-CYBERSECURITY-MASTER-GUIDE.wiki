@@ -148,6 +148,16 @@ Original conceptual figures; source links and evidence limits appear in the guid
 | [crypto algorithms primitive roles](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/crypto-algorithms-primitive-roles.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cryptographic-Algorithm-Reference) |
 | [crypto algorithms pqc roles](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/crypto-algorithms-pqc-roles.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cryptographic-Algorithm-Reference) |
 
+## AI Agent Security Visuals
+
+Original conceptual figures; source links and evidence limits appear in the guide captions.
+
+| Diagram | Embedded guide |
+|---|---|
+| [agent security evaluation evidence](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/agent-security-evaluation-evidence.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Agent-Threat-Modeling-Guardrails-and-Defense-in-Depth) |
+| [agent security trust boundaries](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/agent-security-trust-boundaries.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Agent-Threat-Modeling-Guardrails-and-Defense-in-Depth) |
+| [agent security action gate](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/agent-security-action-gate.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Agent-Threat-Modeling-Guardrails-and-Defense-in-Depth) |
+
 ## AWS Security Guide Visuals
 
 Original conceptual figures; source links and evidence limits appear in the guide captions.
