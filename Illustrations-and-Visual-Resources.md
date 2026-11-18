@@ -558,6 +558,14 @@ Original conceptual diagram separating the Tails system area, volatile live sess
 |---|---|
 | [Tails storage and network boundaries](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/tails-storage-and-network-boundaries.svg) | [Tails USB setup guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tails-OS-USB-Operating-System-Setup-Guide) |
 
+## Proxy Route And Observer Visibility Visual
+
+Original conceptual comparison of proxy, VPN, SSH, and Tor paths. It distinguishes routing metadata visible to intermediaries from page contents protected by valid destination TLS.
+
+| Diagram | Embedded guide |
+|---|---|
+| [Proxy routes and observer visibility](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/proxy-route-observer-visibility.svg) | [Proxy types, DNS leaks and Froxy](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Proxy-Types-DNS-Leaks-and-Froxy-Research-Reference) |
+
 ## OPSEC Anonymity Layering Decision Visual
 
 Original conceptual decision map separating task intent, network-path choices, observer tradeoffs, and the limits of proxying and browser compartments.
