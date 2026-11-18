@@ -71,6 +71,14 @@ Original conceptual figure separating passive live alerting from optional offlin
 |---|---|
 | [Kismet and Wazuh live and offline flows](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/kismet-wazuh-live-and-offline-flow.svg) | [Wireless intrusion detection lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kismet-Wazuh-Hands-on-Wireless-Intrusion-Detection-Lab) |
 
+## nzyme And Wazuh Integration Visuals
+
+Original conceptual diagram separating one-shot nzyme actions, local durable collection, Wazuh rule mapping, and optional contextual Kismet comparison.
+
+| Diagram | Embedded guide |
+|---|---|
+| [nzyme event ingestion into Wazuh](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/nzyme-wazuh-event-ingestion.svg) | [nzyme + Wazuh integration](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/nzyme-Wazuh-Wireless-Detection-and-Alert-Integration) |
+
 ## Integrated Png & Svg Diagrams
 
 | Image | Used in | Explanation |
