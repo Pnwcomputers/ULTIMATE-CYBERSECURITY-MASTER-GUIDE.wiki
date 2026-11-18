@@ -643,6 +643,15 @@ Original conceptual topology of an encrypted Kicksecure host, Whonix Gateway/Wor
 
 [Master README](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) | [Role Navigation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Start-Here-Your-Complete-Cybersecurity-Guide-Collection) | [Visual reference notes](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Visual-Reference-Notes-and-Original-Captions)
 
+
+## Fault Injection Evaluation Visual
+
+Original conceptual evidence flow for authorized, controlled assessments. It does not show circuit connections or claim a tested attack result.
+
+| Diagram | Embedded guide |
+|---|---|
+| [Fault-injection evaluation evidence flow](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/fault-injection-evaluation-flow.svg) | [Fault Injection Attacks](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Chapter-3-Fault-Injection-Attacks#concept) |
+
 ---
 
 ## 📑 All Pages in Illustrations &amp; Visual Resources
