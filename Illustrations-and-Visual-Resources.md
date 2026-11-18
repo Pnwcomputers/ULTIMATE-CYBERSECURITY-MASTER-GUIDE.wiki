@@ -55,6 +55,14 @@ Original conceptual map separating Snort 2 and Snort 3 configuration, then passi
 |---|---|
 | [Snort generation and traffic modes](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/snort-generation-and-traffic-modes.svg) | [Snort guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Snort-Signature-Based-IDS-IPS) |
 
+## Security Onion Data Flow Visuals
+
+Original conceptual topology separating sniffing, sensor processing, event transport, search, packet capture, and analyst access.
+
+| Diagram | Embedded guide |
+|---|---|
+| [Security Onion sensor-to-search data flow](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/security-onion-sensor-to-search-flow.svg) | [Security Onion guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Security-Onion-Turnkey-Network-Security-Monitoring) |
+
 ## Integrated Png & Svg Diagrams
 
 | Image | Used in | Explanation |
