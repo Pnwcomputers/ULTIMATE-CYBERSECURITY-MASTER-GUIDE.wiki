@@ -39,6 +39,14 @@ Original conceptual figures; source links and evidence limits appear in the guid
 | [sdr fundamentals rate bandwidth](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/sdr-fundamentals-rate-bandwidth.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Software-Defined-Radio-SDR) |
 
 <a id="integrated-png-and-svg-diagrams"></a>
+## Fail2Ban Event Response Visuals
+
+Original conceptual flow; actual coverage depends on the configured source, filter, jail thresholds, and action.
+
+| Diagram | Embedded guide |
+|---|---|
+| [Fail2Ban event-to-action flow](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/fail2ban-log-to-action-flow.svg) | [Fail2Ban guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Fail2Ban-Log-Triggered-Automatic-Banning) |
+
 ## Integrated Png & Svg Diagrams
 
 | Image | Used in | Explanation |
