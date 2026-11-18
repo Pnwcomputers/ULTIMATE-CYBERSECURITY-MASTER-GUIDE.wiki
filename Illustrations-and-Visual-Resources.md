@@ -558,6 +558,14 @@ Original conceptual diagram separating the Tails system area, volatile live sess
 |---|---|
 | [Tails storage and network boundaries](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/tails-storage-and-network-boundaries.svg) | [Tails USB setup guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tails-OS-USB-Operating-System-Setup-Guide) |
 
+## Whonix And Kicksecure USB Boundaries Visual
+
+Original conceptual topology of an encrypted Kicksecure host, Whonix Gateway/Workstation routing, and persistent versus live session storage.
+
+| Diagram | Embedded guide |
+|---|---|
+| [Whonix and Kicksecure USB boundaries](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/whonix-kicksecure-usb-boundaries.svg) | [Whonix + Kicksecure USB setup](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Whonix-Kicksecure-Encrypted-Operating-System-Setup-Guide) |
+
 ## Image Guidelines
 
 1. Use a **relative path from the embedding Markdown file**; for a root-level page use `./assets/image.png`, for a one-level-deep section use `../assets/image.png`, and for a two-level-deep section use `../../assets/image.svg`.
