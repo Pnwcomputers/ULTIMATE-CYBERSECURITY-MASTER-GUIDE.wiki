@@ -79,6 +79,14 @@ Original conceptual diagram separating one-shot nzyme actions, local durable col
 |---|---|
 | [nzyme event ingestion into Wazuh](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/nzyme-wazuh-event-ingestion.svg) | [nzyme + Wazuh integration](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/nzyme-Wazuh-Wireless-Detection-and-Alert-Integration) |
 
+## nzyme Wireless Tap Architecture Visuals
+
+Original conceptual topology for two band-split WiFi taps sending summarized data to a node and PostgreSQL; channel hopping and regional channel limits remain.
+
+| Diagram | Embedded guide |
+|---|---|
+| [nzyme band-split tap architecture](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/nzyme-band-split-tap-architecture.svg) | [DIY WiFi intrusion detection with nzyme](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/DIY-WiFi-Intrusion-Detection-with-Nzyme) |
+
 ## Integrated Png & Svg Diagrams
 
 | Image | Used in | Explanation |
