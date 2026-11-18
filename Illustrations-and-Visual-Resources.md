@@ -550,6 +550,14 @@ Original conceptual diagrams illustrating common VM network exposure and the Bla
 | [VM network isolation modes](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/vm-network-isolation-modes.svg) | [VM and lab environments](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cybersecurity-Virtual-Machines-and-Lab-Environments) |
 | [Black Hat Bash lab boundaries](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/black-hat-bash-lab-boundaries.svg) | [VM and lab environments](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cybersecurity-Virtual-Machines-and-Lab-Environments) |
 
+## Tails USB Session Boundary Visual
+
+Original conceptual diagram separating the Tails system area, volatile live session, optional encrypted Persistent Storage, Tor Browser traffic, and the Unsafe Browser's direct-network exception.
+
+| Diagram | Embedded guide |
+|---|---|
+| [Tails storage and network boundaries](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/tails-storage-and-network-boundaries.svg) | [Tails USB setup guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tails-OS-USB-Operating-System-Setup-Guide) |
+
 ## Image Guidelines
 
 1. Use a **relative path from the embedding Markdown file**; for a root-level page use `./assets/image.png`, for a one-level-deep section use `../assets/image.png`, and for a two-level-deep section use `../../assets/image.svg`.
