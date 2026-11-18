@@ -388,6 +388,14 @@ identifies its source context and evidence limits.
 | [Capture quality](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/subghz-capture-quality.svg) | Schematic clipping and the limits of visual diagnosis. |
 | [Frame inference](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/subghz-frame-inference.svg) | Distinguishing repeated/changing regions from verified field meanings. |
 
+## Windows Build Review Visuals
+
+Original conceptual workflow; the checklist separates baseline selection, effective evidence and scoped follow-up.
+
+| Diagram | Embedded guide |
+|---|---|
+| [Windows build review evidence flow](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/windows-build-review-evidence.svg) | [Windows Build Review checklist](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Windows-Build-Review) |
+
 ## Microsoft 365 Assessment Visuals
 
 Original conceptual figures; source links and evidence limits appear in the guide captions.
