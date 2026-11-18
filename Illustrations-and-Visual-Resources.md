@@ -87,6 +87,14 @@ Original conceptual topology for two band-split WiFi taps sending summarized dat
 |---|---|
 | [nzyme band-split tap architecture](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/nzyme-band-split-tap-architecture.svg) | [DIY WiFi intrusion detection with nzyme](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/DIY-WiFi-Intrusion-Detection-with-Nzyme) |
 
+## Electrical Measurement Visuals
+
+Original conceptual shunt-measurement figure; the resistor value depends on target current, allowable voltage drop, power dissipation, and instrument limits.
+
+| Diagram | Embedded guide |
+|---|---|
+| [Shunt current measurement](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/shunt-current-measurement.svg) | [Electrical Fundamentals — Shunt Resistors](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Chapter-2-Electrical-Fundamentals#shunt-resistors-for-power-measurement) |
+
 ## Hardware Security Assessment Visuals
 
 Original conceptual workflow; the exact test method and safe limits depend on the authorized target and its documentation.
