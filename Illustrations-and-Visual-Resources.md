@@ -574,6 +574,14 @@ Original conceptual workflow for data minimization, protection, retention review
 |---|---|
 | [Journalist source-data lifecycle](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/journalist-source-data-lifecycle.svg) | [Data retention, minimization and lawful disposal](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Press-and-Source-Data-Retention-Minimization-Backups-and-Lawful-Disposal) |
 
+## Journalist Device Seizure And Duress Response Visual
+
+Original conceptual response sequence separating pre-incident preparation, immediate safety and counsel priorities, and post-incident preservation and account containment. It is not legal advice or a universal response procedure.
+
+| Diagram | Embedded guide |
+|---|---|
+| [Journalist device seizure and duress response](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/journalist-seizure-response.svg) | [Duress, device seizure and emergency response](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Duress-Detention-Device-Seizure-and-Emergency-Digital-Safety-Plan) |
+
 ## Proxy Route And Observer Visibility Visual
 
 Original conceptual comparison of proxy, VPN, SSH, and Tor paths. It distinguishes routing metadata visible to intermediaries from page contents protected by valid destination TLS.
