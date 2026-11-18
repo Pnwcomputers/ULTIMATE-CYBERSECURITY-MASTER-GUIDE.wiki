@@ -106,6 +106,14 @@ Original conceptual flow of configured events through Windows Event Log to a col
 |---|---|
 | [Sysmon telemetry coverage flow](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/sysmon-telemetry-coverage-flow.svg) | [Windows Sysmon Deployment Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Windows-Sysmon-Deployment-Guide) |
 
+## Linux Auditd And Syslog Visuals
+
+Original conceptual flow from audit rules through local collection and configured forwarding; verify every hop and document losses.
+
+| Diagram | Embedded guide |
+|---|---|
+| [Linux audit event flow](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/linux-audit-event-flow.svg) | [Linux Auditd & Syslog Hardening Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Linux-Auditd-and-Syslog-Hardening-Guide) |
+
 ## Log Aggregation Visuals
 
 Original conceptual figures; source links and evidence limits appear in the guide captions.
