@@ -98,6 +98,14 @@ Original conceptual figures; source links and evidence limits appear in the guid
 | [hackrf guide evidence ladder](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/hackrf-guide-evidence-ladder.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HACKRF-RF-SPECTRUM-and-WIRELESS-SECURITY-AUDIT-PLAYBOOK) |
 | [hackrf guide bench observation](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/hackrf-guide-bench-observation.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HACKRF-RF-SPECTRUM-and-WIRELESS-SECURITY-AUDIT-PLAYBOOK) |
 
+## Sysmon Telemetry Visuals
+
+Original conceptual flow of configured events through Windows Event Log to a collector; actual coverage depends on configuration and retention.
+
+| Diagram | Embedded guide |
+|---|---|
+| [Sysmon telemetry coverage flow](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/sysmon-telemetry-coverage-flow.svg) | [Windows Sysmon Deployment Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Windows-Sysmon-Deployment-Guide) |
+
 ## Log Aggregation Visuals
 
 Original conceptual figures; source links and evidence limits appear in the guide captions.
