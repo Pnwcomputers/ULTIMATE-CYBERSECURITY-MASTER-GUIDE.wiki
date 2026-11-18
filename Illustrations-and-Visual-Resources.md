@@ -91,6 +91,7 @@ Original conceptual topology for two band-split WiFi taps sending summarized dat
 
 | Image | Used in | Explanation |
 |---|---|---|
+| [Tradecraft scope-to-detection loop](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/tradecraft-scope-to-detection-loop.svg) | [Tradecraft index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tradecraft) | Conceptual flow from written authorization to controlled testing, observable telemetry, defensive validation, and reporting |
 | [AD attack paths](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/ad_attack_paths.png) | [AD attacks and defenses](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Active-Directory-Attacks-and-Defense-Deep-Dive#kerberos-attacks) | Kerberos and AD risk-path illustration |
 | [AI agent architecture](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/ai_agent_arch.png) | [AI section](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Artificial-Intelligence) | Conceptual file-system-first agent/tool boundaries |
 | [Hardware diagnostics](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/hardware_diagnostics.png) | [Hardware Testing](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hardware-Testing) | Reference board-level diagnostic workflow |
