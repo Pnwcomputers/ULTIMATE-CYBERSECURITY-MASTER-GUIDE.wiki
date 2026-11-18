@@ -47,6 +47,14 @@ Original conceptual flow; actual coverage depends on the configured source, filt
 |---|---|
 | [Fail2Ban event-to-action flow](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/fail2ban-log-to-action-flow.svg) | [Fail2Ban guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Fail2Ban-Log-Triggered-Automatic-Banning) |
 
+## Snort Guide Visuals
+
+Original conceptual map separating Snort 2 and Snort 3 configuration, then passive and inline traffic modes.
+
+| Diagram | Embedded guide |
+|---|---|
+| [Snort generation and traffic modes](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/snort-generation-and-traffic-modes.svg) | [Snort guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Snort-Signature-Based-IDS-IPS) |
+
 ## Integrated Png & Svg Diagrams
 
 | Image | Used in | Explanation |
