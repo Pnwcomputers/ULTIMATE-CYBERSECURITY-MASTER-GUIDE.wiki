@@ -159,6 +159,14 @@ Original conceptual flow mapping authorization to versioned requirements, scoped
 |---|---|
 | [Web assessment requirement-to-evidence flow](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/webapp-requirement-to-evidence-flow.svg) | [OWASP standards and Nuclei review](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OWASP-Standards-Test-Cases-and-Nuclei-Template-Review) |
 
+## Assessment Service Integration Visuals
+
+Original conceptual gates for approval, phase selection, evidence validation and closure.
+
+| Diagram | Embedded guide |
+|---|---|
+| [Assessment integration evidence gates](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/assessment-integration-evidence-gates.svg) | [Staged security assessment integration map](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/PNWC-Staged-Security-Assessment-Integration-Blueprint) |
+
 ## Control Framework Visuals
 
 Original conceptual figures; source links and evidence limits appear in the guide captions.
