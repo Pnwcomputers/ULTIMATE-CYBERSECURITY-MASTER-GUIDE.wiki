@@ -342,7 +342,7 @@ This revision checks documentation and explains trust boundaries. It does not ce
 ## Related Files
 - [README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Operations-Security-OPSEC) - OPSEC section index
 - [../Documentation/VPN.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/VPN-Security-Guide) - Mullvad VPN setup
-- [../Documentation/TOR.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tor-Connection-and-Browser-Guide) - Tor Browser for anonymous access
+- [../Documentation/TOR.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tor-Browser-and-Tor-Network-Guide) - Tor Browser for anonymous access
 - [../Documentation/virtualmachines.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cybersecurity-Virtual-Machines-and-Lab-Environments) - VM compartmentalization setup
 - [press-freedom/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Press-Freedom-Journalist-Safety-Source-Protection-and-Digital-Security) - journalists, confidential-source protection, device seizure and duress planning
 - [../Cryptography/encrypted-storage.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Encrypted-Drives-Removable-Storage-and-Key-Protection) - portable drive encryption and recovery

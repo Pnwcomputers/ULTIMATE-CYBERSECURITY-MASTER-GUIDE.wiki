@@ -929,7 +929,7 @@ Most cybersecurity VMs have similar requirements:
 
 ## Related Files
 - [README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Technical-Guides-and-Cheat-Sheets) - Documentation section index: all guides and cheat sheets in this directory
-- [TOR.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tor-Connection-and-Browser-Guide) - Tor Browser guide: used with Tails/Whonix OSINT VMs for anonymized investigations
+- [TOR.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tor-Browser-and-Tor-Network-Guide) - Tor Browser guide: used with Tails/Whonix OSINT VMs for anonymized investigations
 - [VPN.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/VPN-Security-Guide) - Mullvad VPN guide: pairs with OSINT VMs for layered anonymity
 - [bjorn_pi.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bjorn-An-Autonomous-Network-Service-Attacker-on-the-Raspberry-Pi) - Bjorn Pi: requires isolated lab VMs (Metasploitable2/3) for authorized testing
 - [../Homelab/](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Homelab) - Proxmox/TrueNAS homelab setup for hosting these VMs in a proper lab environment

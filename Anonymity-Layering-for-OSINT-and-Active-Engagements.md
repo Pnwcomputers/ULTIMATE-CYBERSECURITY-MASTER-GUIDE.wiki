@@ -12,7 +12,7 @@ _Last reviewed: 2026-10-09_
 
 **Prerequisites:** A working baseline VPN and VM compartmentalization. See the
 [General OPSEC Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cybersecurity-OPSEC-Guide), [VPN setup](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/VPN-Security-Guide), and
-[Tor Browser](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tor-Connection-and-Browser-Guide) for the fundamentals this guide builds on.
+[Tor Browser](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tor-Browser-and-Tor-Network-Guide) for the fundamentals this guide builds on.
 
 ## 🎯 Purpose
 
@@ -300,7 +300,7 @@ residential exit. Don't also pile Tor on top — residential + authenticated per
 - [General OPSEC Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cybersecurity-OPSEC-Guide) — host hardening, VM architecture, network segmentation
 - [Whonix + Kicksecure USB Setup Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Whonix-Kicksecure-Encrypted-Operating-System-Setup-Guide) — Tor-gateway isolation for high-sensitivity OSINT
 - [Tails USB Setup Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tails-OS-USB-Operating-System-Setup-Guide) — amnesiac sessions
-- [VPN setup](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/VPN-Security-Guide) and [Tor Browser](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tor-Connection-and-Browser-Guide)
+- [VPN setup](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/VPN-Security-Guide) and [Tor Browser](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tor-Browser-and-Tor-Network-Guide)
 - [OSINT section](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Open-Source-Intelligence-OSINT)
 
 ---

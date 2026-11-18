@@ -533,6 +533,14 @@ Original conceptual diagram separating what the local network, VPN operator, and
 |---|---|
 | [VPN trust boundaries](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/vpn-trust-boundaries.svg) | [VPN Security Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/VPN-Security-Guide) |
 
+## Tor Circuit and Visibility Visuals
+
+Original conceptual diagram separating Tor Browser or explicitly configured client traffic from other device traffic, with relay roles and the independent role of HTTPS.
+
+| Diagram | Embedded guide |
+|---|---|
+| [Tor circuit and relay visibility](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/tor-circuit-visibility.svg) | [Tor Browser and Tor Network Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tor-Browser-and-Tor-Network-Guide) |
+
 ## Image Guidelines
 
 1. Use a **relative path from the embedding Markdown file**; for a root-level page use `./assets/image.png`, for a one-level-deep section use `../assets/image.png`, and for a two-level-deep section use `../../assets/image.svg`.

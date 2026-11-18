@@ -4,7 +4,7 @@ _Last reviewed: 2026-11-18_
 
 A VPN changes which network can observe your connection. It does not make activity anonymous, authorize testing, or protect traffic after it reaches the VPN exit. Use this guide to choose controls for a defined threat model and verify the behavior on your own device.
 
-**Related:** [Proxy types and DNS leak limitations](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Proxy-Types-DNS-Leaks-and-Froxy-Research-Reference) · [Tor Browser guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tor-Connection-and-Browser-Guide)
+**Related:** [Proxy types and DNS leak limitations](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Proxy-Types-DNS-Leaks-and-Froxy-Research-Reference) · [Tor Browser guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tor-Browser-and-Tor-Network-Guide)
 
 ## Purpose and scope
 
@@ -235,7 +235,7 @@ Leak tests are useful observations, not a guarantee. Run them only on a device a
 ## Related files
 
 - [Documentation index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Technical-Guides-and-Cheat-Sheets)
-- [TOR.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tor-Connection-and-Browser-Guide) — Tor Browser and daemon guidance
+- [TOR.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tor-Browser-and-Tor-Network-Guide) — Tor Browser and daemon guidance
 - [Proxy types and DNS leak limitations](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Proxy-Types-DNS-Leaks-and-Froxy-Research-Reference)
 - [Virtual machines](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cybersecurity-Virtual-Machines-and-Lab-Environments) — isolation options that may suit a task better than a VPN
 

@@ -13,7 +13,7 @@ _Last reviewed: 2026-11-02 (documentation and source-code review; no third-party
 **Prerequisites:** [OPSEC overview](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Operations-Security-OPSEC) ·
 [Anonymity layering](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Anonymity-Layering-for-OSINT-and-Active-Engagements) ·
 [VPN guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/VPN-Security-Guide) ·
-[Tor guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tor-Connection-and-Browser-Guide).
+[Tor guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tor-Browser-and-Tor-Network-Guide).
 
 ## What Froxy actually does
 
@@ -159,7 +159,7 @@ No package or proxy has been installed or configured in this repo.
 - [Tor documentation](https://support.torproject.org/) and
   [Whonix documentation](https://www.whonix.org/wiki/Documentation).
 - [Anonymity-layering decision guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Anonymity-Layering-for-OSINT-and-Active-Engagements) ·
-  [Tor/Proxychains guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tor-Connection-and-Browser-Guide) ·
+  [Tor/Proxychains guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tor-Browser-and-Tor-Network-Guide) ·
   [VPN guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/VPN-Security-Guide) ·
   [OSINT section](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Open-Source-Intelligence-OSINT) ·
   [Press and source safety](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Journalist-Device-Mobile-Account-and-Network-Protection).

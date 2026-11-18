@@ -133,7 +133,7 @@ This directory contains comprehensive technical documentation, operational proce
 ### Privacy & Anonymity
 | File | Description | Size/Type |
 | :--- | :--- | :--- |
-| [TOR.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tor-Connection-and-Browser-Guide) | Tor Browser and Tor daemon setup, proxychains integration, bridges, .onion services, and OPSEC | Guide |
+| [TOR.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tor-Browser-and-Tor-Network-Guide) | Tor Browser and Tor daemon setup, proxychains integration, bridges, .onion services, and OPSEC | Guide |
 | [VPN.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/VPN-Security-Guide) | Mullvad VPN deep-dive: kill switch, multi-hop, DNS leak prevention, CLI usage, and operational security workflows | Guide |
 | [OPSEC proxy types / Froxy](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Proxy-Types-DNS-Leaks-and-Froxy-Research-Reference) | HTTP/HTTPS/SOCKS5 comparisons, DNS leaks and warnings for public proxy lists | Companion |
 
@@ -368,7 +368,7 @@ These are scoped coverage gaps, not nonexistent documents or promises of complet
 ### Guides &amp; Reference · T–Z
 
 - [The M5Cardputer &amp; Evil-M5Project](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-M5Cardputer-and-Evil-M5Project)
-- [🧅 Tor: Connection &amp; Browser Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tor-Connection-and-Browser-Guide)
+- [🧅 Tor Browser and Tor Network Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tor-Browser-and-Tor-Network-Guide)
 - [Visual Studio Code: The Ultimate Developer Setup Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Visual-Studio-Code-The-Ultimate-Developer-Setup-Guide)
 - [🔒 VPN Security Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/VPN-Security-Guide)
 - [Wazuh Synthetic Rule Validation &amp; Recovery](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wazuh-Synthetic-Rule-Validation-and-Recovery)
