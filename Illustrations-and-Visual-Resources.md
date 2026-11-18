@@ -256,6 +256,14 @@ Original conceptual figures; source links and evidence limits appear in the guid
 | [source verification preservation vs claim](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/source-verification-preservation-vs-claim.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bellingcat-Toolkit-and-OSINT-Source-Verification) |
 | [source verification provenance independence](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/source-verification-provenance-independence.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bellingcat-Toolkit-and-OSINT-Source-Verification) |
 
+## Data Quality And Schema Contract Visuals
+
+Original conceptual flow separating per-record validation, batch handling and schema evolution compatibility checks.
+
+| Diagram | Embedded guide |
+|---|---|
+| [Data contract validation and schema evolution](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/data-contract-validation-and-evolution.svg) | [Data Quality & Schema Contracts](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Data-Quality-and-Schema-Contracts) |
+
 ## GCP Security Visuals
 
 Original conceptual figures; source links and evidence limits appear in the guide captions.
