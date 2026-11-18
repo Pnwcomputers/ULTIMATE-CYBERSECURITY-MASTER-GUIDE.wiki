@@ -339,6 +339,14 @@ Original conceptual figures; source links and evidence limits appear in the guid
 | [supply chain complementary evidence](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/supply-chain-complementary-evidence.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Software-Supply-Chain-Assessment-and-SBOM-Workflow) |
 | [supply chain subject binding](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/supply-chain-subject-binding.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Software-Supply-Chain-Assessment-and-SBOM-Workflow) |
 
+## Proxmox Sensor Visibility Visuals
+
+Original conceptual capture-path diagram; validate the expected test flow against packets received at the sensor.
+
+| Diagram | Embedded guide |
+|---|---|
+| [Proxmox sensor visibility paths](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/proxmox-sensor-visibility.svg) | [Proxmox IDS / Security Onion checklist](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Proxmox-IDS-Security-Onion-confirm-packet-visibility) |
+
 ## Container Security Visuals
 
 Original conceptual figures; source links and evidence limits appear in the guide captions.
