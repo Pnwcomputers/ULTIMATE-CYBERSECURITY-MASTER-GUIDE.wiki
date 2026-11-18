@@ -525,6 +525,14 @@ Original conceptual diagrams; MVT release behavior and evidence limits are docum
 | [MVT artifact coverage](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/mvt-triage-artifact-coverage.svg) | [MVT forensic triage](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Mobile-Verification-Toolkit-MVT-Authorized-Forensic-Triage) |
 | [MVT consent and custody](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/mvt-triage-consent-custody.svg) | [MVT forensic triage](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Mobile-Verification-Toolkit-MVT-Authorized-Forensic-Triage) |
 
+## VPN Trust Boundary Visuals
+
+Original conceptual diagram separating what the local network, VPN operator, and destination may observe. HTTPS remains an independent end-to-end protection.
+
+| Diagram | Embedded guide |
+|---|---|
+| [VPN trust boundaries](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/vpn-trust-boundaries.svg) | [VPN Security Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/VPN-Security-Guide) |
+
 ## Image Guidelines
 
 1. Use a **relative path from the embedding Markdown file**; for a root-level page use `./assets/image.png`, for a one-level-deep section use `../assets/image.png`, and for a two-level-deep section use `../../assets/image.svg`.
