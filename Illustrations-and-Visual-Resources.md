@@ -558,6 +558,14 @@ Original conceptual diagram separating the Tails system area, volatile live sess
 |---|---|
 | [Tails storage and network boundaries](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/tails-storage-and-network-boundaries.svg) | [Tails USB setup guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tails-OS-USB-Operating-System-Setup-Guide) |
 
+## Journalist Device, Account And Network Boundaries Visual
+
+Original conceptual data-flow map emphasizing that device, account, copy/sync, and network protections address different boundaries.
+
+| Diagram | Embedded guide |
+|---|---|
+| [Journalist device, account, and network boundaries](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/journalist-device-account-network-boundaries.svg) | [Journalist device and network protection](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Journalist-Device-Mobile-Account-and-Network-Protection) |
+
 ## Press Freedom Source Data Lifecycle Visual
 
 Original conceptual workflow for data minimization, protection, retention review, legal holds, and authorized disposal. It does not specify a legal retention period or sanitize media automatically.
