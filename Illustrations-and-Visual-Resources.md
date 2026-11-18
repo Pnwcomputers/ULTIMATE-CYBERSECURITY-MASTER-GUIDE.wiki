@@ -87,6 +87,14 @@ Original conceptual topology for two band-split WiFi taps sending summarized dat
 |---|---|
 | [nzyme band-split tap architecture](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/nzyme-band-split-tap-architecture.svg) | [DIY WiFi intrusion detection with nzyme](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/DIY-WiFi-Intrusion-Detection-with-Nzyme) |
 
+## Oscilloscope Measurement Visuals
+
+Original conceptual comparison of analog bandwidth, sample rate, record length, and probe limits. It does not recommend a specific scope model or describe a tested setup.
+
+| Diagram | Embedded guide |
+|---|---|
+| [Oscilloscope bandwidth, sampling, and record length](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/oscilloscope-bandwidth-sampling-record-length.svg) | [Electrical Fundamentals — Oscilloscope Selection](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Chapter-2-Electrical-Fundamentals#oscilloscope-selection-for-hardware-hacking) |
+
 ## Electrical Measurement Visuals
 
 Original conceptual shunt-measurement figure; the resistor value depends on target current, allowable voltage drop, power dissipation, and instrument limits.
