@@ -63,6 +63,14 @@ Original conceptual topology separating sniffing, sensor processing, event trans
 |---|---|
 | [Security Onion sensor-to-search data flow](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/security-onion-sensor-to-search-flow.svg) | [Security Onion guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Security-Onion-Turnkey-Network-Security-Monitoring) |
 
+## Kismet And Wazuh Wireless Lab Visuals
+
+Original conceptual figure separating passive live alerting from optional offline PCAP analysis and case correlation.
+
+| Diagram | Embedded guide |
+|---|---|
+| [Kismet and Wazuh live and offline flows](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/kismet-wazuh-live-and-offline-flow.svg) | [Wireless intrusion detection lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kismet-Wazuh-Hands-on-Wireless-Intrusion-Detection-Lab) |
+
 ## Integrated Png & Svg Diagrams
 
 | Image | Used in | Explanation |
