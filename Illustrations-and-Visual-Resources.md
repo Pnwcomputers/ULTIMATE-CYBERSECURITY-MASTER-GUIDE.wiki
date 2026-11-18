@@ -317,6 +317,15 @@ Original conceptual figures; source links and evidence limits appear in the guid
 | [azure security logging coverage](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/azure-security-logging-coverage.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Azure-and-Entra-ID-Security) |
 | [azure security role planes](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/azure-security-role-planes.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Azure-and-Entra-ID-Security) |
 
+## Mobile Penetration Testing SOP Visuals
+
+Original conceptual diagrams that summarize authorization gates and evidence handling.
+
+| Diagram | Embedded guide |
+|---|---|
+| [Mobile test scope gates](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/mobile-pentest-scope-gates.svg) | [Mobile penetration testing SOP](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SOP-Mobile-Platform-Penetration-Testing) |
+| [Mobile test evidence chain](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/mobile-pentest-evidence-chain.svg) | [Mobile penetration testing SOP](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SOP-Mobile-Platform-Penetration-Testing) |
+
 ## RFID & NFC Guide Visuals
 
 Original conceptual diagrams embedded in the [RFID & NFC guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/RFID-and-NFC-Access-Control-Exploration-and-Card-Engineering-Guide).
