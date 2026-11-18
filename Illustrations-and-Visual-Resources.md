@@ -143,6 +143,14 @@ These 19 newly authored diagrams provide short conceptual overviews beside the r
 | [Safe script execution](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/safe-script-execution.svg) | [Scripts](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Scripts) | Code review, scope approval, rollback and results |
 | [uConsole cautious setup](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/uconsole-six-phase-setup.svg) | [uConsole](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/uConsole) | Model-aware, opt-in six-phase CM5 workflow |
 
+## Web Application Assessment Visuals
+
+Original conceptual flow mapping authorization to versioned requirements, scoped tests, evidence and retesting.
+
+| Diagram | Embedded guide |
+|---|---|
+| [Web assessment requirement-to-evidence flow](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/webapp-requirement-to-evidence-flow.svg) | [OWASP standards and Nuclei review](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OWASP-Standards-Test-Cases-and-Nuclei-Template-Review) |
+
 ## Control Framework Visuals
 
 Original conceptual figures; source links and evidence limits appear in the guide captions.
