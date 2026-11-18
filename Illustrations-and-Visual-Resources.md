@@ -305,6 +305,14 @@ provenance appear in its embedding caption.
 | [NotPetya Ransomware](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/notpetya-parallel-propagation-paths.svg) | [Enhanced Master Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ENHANCED-CYBERSECURITY-MASTER-GUIDE#notpetya-ransomware) |
 | [Edward Snowden Revelations](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/snowden-prism-vs-upstream.svg) | [Enhanced Master Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ENHANCED-CYBERSECURITY-MASTER-GUIDE#edward-snowden-revelations) |
 
+## Suricata And Zeek Deployment Visuals
+
+Original conceptual diagram distinguishing mirrored sensor copies, alert/protocol logs and inline enforcement.
+
+| Diagram | Embedded guide |
+|---|---|
+| [Suricata and Zeek visibility and blocking](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/suricata-zeek-visibility-and-blocking.svg) | [Suricata & Zeek deployment guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Intrusion-Detection-and-Intrusion-Prevention-with-Suricata-and-Zeek) |
+
 ## Network Intrusion Response Visuals
 
 Original conceptual figures; source links and evidence limits appear in the guide captions.
