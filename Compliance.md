@@ -17,6 +17,8 @@
 **Hardening and security governance source lists:** [Awesome Security](https://github.com/sbilly/awesome-security), [annual reports](https://github.com/jacobdjwilson/awesome-annual-security-reports), and [PNWC's curated source map](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Curated-GitHub-cybersecurity-collections-source-map-and-integration-decisions).
 
 
+**PCI DSS 4.0.1 scoping:** [Scoping & Segmentation Field Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/PCI-DSS-4-0-1-Scoping-and-Segmentation-Field-Guide) maps payment-data flows, connected-to/security-impacting systems, third-party access, cloud boundaries and scope evidence. Use the [blank scope review worksheet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/PCI-DSS-Scope-Review-Reusable-Evidence-Worksheet) for a specific assessment. This is educational guidance, not a compliance certification.
+
 **Versioned assurance:** [ASVS/WSTG requirements and tests](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OWASP-Standards-Test-Cases-and-Nuclei-Template-Review) and [CISA SCuBA baselines](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Microsoft-365-and-Entra-Configuration-Assessment-with-CISA-ScubaGear) produce evidence IDs, exceptions and remedial work tracked via [client findings](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Client-Assessment-Findings-DefectDojo-and-Retesting-Workflow).
 
 ## 🎯 Purpose
@@ -126,6 +128,8 @@ cross-framework crosswalks to accelerate this.
 | File | Description | Status |
 |------|-------------|--------|
 | **[frameworks.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Security-Control-Frameworks)** | Control frameworks - NIST CSF 2.0, ISO 27001:2022, SOC 2, PCI DSS 4.0.1, CIS Controls v8, NIST 800-53/800-171 | ✅ Complete |
+| **[pci-dss-scoping.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/PCI-DSS-4-0-1-Scoping-and-Segmentation-Field-Guide)** | PCI DSS 4.0.1 scoping workflow, connected-to systems, segmentation evidence and third-party responsibilities | ✅ Reference guide |
+| **[pci-scope-review-template.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/PCI-DSS-Scope-Review-Reusable-Evidence-Worksheet)** | Blank, privacy-conscious scoping review, exclusion and shared-responsibility worksheet | ✅ Reusable template |
 | **[regulations.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Data-Protection-Regulations)** | Data-protection regulations - GDPR, HIPAA, CCPA/CPRA, and breach-notification duties | ✅ Complete |
 
 ---
@@ -165,6 +169,8 @@ cross-framework crosswalks to accelerate this.
 ## Related Files
 - [frameworks.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Security-Control-Frameworks) - Security control frameworks
 - [regulations.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Data-Protection-Regulations) - Data-protection regulations
+- [pci-dss-scoping.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/PCI-DSS-4-0-1-Scoping-and-Segmentation-Field-Guide) - PCI DSS scope decisions and validation
+- [pci-scope-review-template.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/PCI-DSS-Scope-Review-Reusable-Evidence-Worksheet) - blank scoping and evidence worksheet
 - [../IncidentResponse/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Incident-Response) - the detection/response controls compliance requires
 - [../Checklists/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Checklists) - operational checklists that implement controls
 
@@ -176,6 +182,8 @@ cross-framework crosswalks to accelerate this.
 ## 📑 All Pages in Compliance
 
 - [⚖️ Data-Protection Regulations](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Data-Protection-Regulations)
+- [PCI DSS 4.0.1 — Scoping &amp; Segmentation Field Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/PCI-DSS-4-0-1-Scoping-and-Segmentation-Field-Guide)
+- [PCI DSS Scope Review — Reusable Evidence Worksheet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/PCI-DSS-Scope-Review-Reusable-Evidence-Worksheet)
 - [🏛️ Security Control Frameworks](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Security-Control-Frameworks)
 
 * * *

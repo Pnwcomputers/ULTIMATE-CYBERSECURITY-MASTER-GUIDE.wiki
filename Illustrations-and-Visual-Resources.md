@@ -19,6 +19,14 @@ Original, accessible SVGs for workflow comprehension. They are **conceptual only
 | [Cyberdeck policy zones](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/cyberdeck-policy-zones.svg) | [Public Cyberdeck architecture](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cyberdeck-Architecture-and-Network-Zones) | Conceptual router/zone boundaries, field RF, evidence storage |
 | [Wireshark capture & display boundaries](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/wireshark-capture-display-boundaries.svg) | [Advanced Wireshark reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireshark-Advanced-Capture-and-Protocol-Reference) | Vantage point, optional BPF, PCAP, display filter, analyst validation |
 
+## PCI DSS Scoping Visual
+
+Original conceptual scope-classification workflow; this diagram does **not** certify any real CDE or confirm that a service is outside scope.
+
+| Diagram | Embedded guide |
+|---|---|
+| [PCI DSS scope & evidence gates](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/pci-dss-scoping-boundaries.svg) | [PCI DSS scoping field guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/PCI-DSS-4-0-1-Scoping-and-Segmentation-Field-Guide) |
+
 ## Security Key And Recovery Visuals
 
 Original conceptual figures; source links and evidence limits appear in the guide captions.
