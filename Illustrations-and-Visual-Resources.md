@@ -679,6 +679,14 @@ Original conceptual flow from attacker capability and reachable interfaces to as
 |---|---|
 | [Hardware threat-model capability flow](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/hardware-threat-model-capability-flow.svg) | [Hardware Threat Modeling](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Chapter-1-Threat-Modeling-for-Hardware-Security#why-hardware-threat-modeling-differs) |
 
+## Bus Pirate SPI Visual
+
+Original conceptual wiring map. Pin labels depend on hardware revision and adapters; the optional VOUT path is separate and requires checking the target rail before connection.
+
+| Diagram | Embedded guide |
+|---|---|
+| [Bus Pirate SPI signal mapping](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/buspirate-spi-signal-mapping.svg) | [Bus Pirate guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bus-Pirate#conceptual-spi-wiring) |
+
 ---
 
 ## 📑 All Pages in Illustrations &amp; Visual Resources
