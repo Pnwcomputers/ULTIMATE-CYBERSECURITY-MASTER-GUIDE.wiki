@@ -12,6 +12,12 @@ _Last reviewed: 2026-11-02 (references only; no attack simulations run)_
 [SIEM index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SIEM-Deployment-Guides) ·
 [Endpoint Visibility](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Endpoint-Visibility-Edr-Telemetry).
 
+## Purple Team Execution & Feedback Loop
+
+![Conceptual Purple Team flow from reviewed threat intelligence through authorized canary emulation, real sensor telemetry, SIEM/EDR rule checks, evidence review, and human-approved rule tuning](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/purple-team-emulation-detection-loop.svg)
+
+*Conceptual architecture, not a deployed or exercised orchestrator.* CTI and AI-generated test suggestions require an explicit approval gate. A rule or a local fixture pass is **not** evidence of live SIEM/EDR detection; see the [evidence-level diagram](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Offline-Canary-Detection-Evidence-Validator#evidence-levels--live-lab-verification).
+
 ## A repeatable detection experiment
 
 1. Choose one control gap and MITRE ATT&CK technique from a **current**

@@ -2,11 +2,22 @@
 
 <a id="diagram-and-image-asset-index"></a>
 
-_Last reviewed: 2026-11-02 (repository path and placement review; visual content not re-authenticated against live equipment)_
+_Visual placements updated: 2026-11-18. Historical visual content has not been re-authenticated against live equipment._
 
 Return to [the main guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) or [the visual reference notes](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Visual-Reference-Notes-and-Original-Captions).
 
 This folder stores diagrams as shared assets. Embed them in the **topic guide where they clarify a specific procedure** rather than repeating the same figure across multiple unrelated README pages. Captions should identify a diagram as conceptual when it does not describe a validated PNWC deployment.
+
+## New Workflow & Evidence Visuals
+
+Original, accessible SVGs for workflow comprehension. They are **conceptual only**: none certify a specific deployment, vendor rule, collection interface, or completed lab exercise.
+
+| Diagram | Embedded Guide | Scope |
+|---|---|---|
+| [Purple Team emulation & detection loop](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/purple-team-emulation-detection-loop.svg) | [Detection validation playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Purple-Team-Detection-Validation-Atomic-Red-Team-Sigma-and-Wazuh) and [detailed playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Purple-Team-Playbook-Detailed) | Scope, approval, safe canary, telemetry, alert, tune/retest |
+| [Detection evidence verification gates](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/detection-evidence-verification-gates.svg) | [SIEM detection content](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Detection-Engineering-Sigma-Elastic-and-Wazuh) and [offline canary validator](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Offline-Canary-Detection-Evidence-Validator) | Fixture vs imported vs verified lab evidence |
+| [Cyberdeck policy zones](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/cyberdeck-policy-zones.svg) | [Public Cyberdeck architecture](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cyberdeck-Architecture-and-Network-Zones) | Conceptual router/zone boundaries, field RF, evidence storage |
+| [Wireshark capture & display boundaries](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/wireshark-capture-display-boundaries.svg) | [Advanced Wireshark reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireshark-Advanced-Capture-and-Protocol-Reference) | Vantage point, optional BPF, PCAP, display filter, analyst validation |
 
 ## Security Key And Recovery Visuals
 
