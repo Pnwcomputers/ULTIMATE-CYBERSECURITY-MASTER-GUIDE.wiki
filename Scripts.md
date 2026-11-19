@@ -787,7 +787,7 @@ separately. An unattended run without confirmation stops before installing tools
 
 ### GO / shells
 
-- [Shells &amp; Av-bypass Stagers](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Shells-and-Av-bypass-Stagers)
+- [Retired Shell and Stager Sources](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Retired-Shell-and-Stager-Sources)
 
 * * *
 

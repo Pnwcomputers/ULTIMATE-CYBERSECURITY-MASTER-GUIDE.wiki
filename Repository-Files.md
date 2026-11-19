@@ -902,7 +902,7 @@ Source links open the original repository files. Guide links open the correspond
 
 ## Scripts/GO/shells
 
-- [Scripts/GO/shells/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Scripts/GO/shells/README.md) · [Read in wiki](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Shells-and-Av-bypass-Stagers)
+- [Scripts/GO/shells/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Scripts/GO/shells/README.md) · [Read in wiki](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Retired-Shell-and-Stager-Sources)
 - [Scripts/GO/shells/bypass.c](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Scripts/GO/shells/bypass.c)
 - [Scripts/GO/shells/insert_encoder.go](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Scripts/GO/shells/insert_encoder.go)
 - [Scripts/GO/shells/ishell.py](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Scripts/GO/shells/ishell.py)
@@ -1048,7 +1048,7 @@ Source links open the original repository files. Guide links open the correspond
 - [Tradecraft/active-directory.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Tradecraft/active-directory.md) · [Read in wiki](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Active-Directory-Attacks-and-Defense-Deep-Dive)
 - [Tradecraft/av-edr-evasion.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Tradecraft/av-edr-evasion.md) · [Read in wiki](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AV-EDR-Evasion-Detection-and-Defense-Deep-Dive)
 - [Tradecraft/c2-frameworks.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Tradecraft/c2-frameworks.md) · [Read in wiki](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/C2-Frameworks-Deep-Dive)
-- [Tradecraft/evasion.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Tradecraft/evasion.md) · [Read in wiki](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Evasion-Engineering-Cliff-Notes)
+- [Tradecraft/evasion.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Tradecraft/evasion.md) · [Read in wiki](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Evasion-Engineering-Defensive-Analysis)
 - [Tradecraft/lolbins-lolbas.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Tradecraft/lolbins-lolbas.md) · [Read in wiki](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Living-Off-the-Land-LOLBins-LOLBAs-LOLScripts)
 - [Tradecraft/network-detection.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Tradecraft/network-detection.md) · [Read in wiki](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Detection-and-Packet-Analysis-Deep-Dive)
 - [Tradecraft/osint-threat-intel.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Tradecraft/osint-threat-intel.md) · [Read in wiki](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OSINT-and-Threat-Intelligence-A-Deep-Dive)

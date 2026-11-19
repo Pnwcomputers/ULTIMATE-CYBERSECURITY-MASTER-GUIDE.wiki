@@ -51,7 +51,7 @@ As the entry point into the Tradecraft/ folder, or when looking up which file co
 | [network-detection.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Detection-and-Packet-Analysis-Deep-Dive) | Packet capture, Zeek/Suricata analysis, C2 traffic detection, DNS tunneling, lateral movement, and network forensics |
 | [active-directory.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Active-Directory-Attacks-and-Defense-Deep-Dive) | AD enumeration, credential attacks, Kerberos abuse, privilege escalation paths, domain persistence, detection, and hardening |
 | [av-edr-evasion.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AV-EDR-Evasion-Detection-and-Defense-Deep-Dive) | How attackers evade antivirus and endpoint detection/response solutions |
-| [evasion.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Evasion-Engineering-Cliff-Notes) | Companion evasion-engineering study notes; use alongside the AV/EDR guide |
+| [evasion.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Evasion-Engineering-Defensive-Analysis) | Companion evasion-engineering study notes; use alongside the AV/EDR guide |
 
 ---
 
@@ -78,7 +78,7 @@ ATT&CK is a living knowledge base. Its tactics and technique relationships chang
 | [Network Detection](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Detection-and-Packet-Analysis-Deep-Dive) | Traffic analysis, detection engineering, and forensics |
 | [Active Directory](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Active-Directory-Attacks-and-Defense-Deep-Dive) | Directory security, identity abuse patterns, detection, and hardening |
 | [AV / EDR Evasion](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AV-EDR-Evasion-Detection-and-Defense-Deep-Dive) | Defensive understanding of endpoint evasion behaviors and telemetry |
-| [Evasion Engineering Notes](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Evasion-Engineering-Cliff-Notes) | Defensive analysis of evasion concepts and detection limitations |
+| [Evasion Engineering Notes](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Evasion-Engineering-Defensive-Analysis) | Defensive analysis of evasion concepts and detection limitations |
 ---
 
 ## Related Sections
@@ -123,7 +123,7 @@ ATT&CK is a living knowledge base. Its tactics and technique relationships chang
 - [Active Directory - Attacks &amp; Defense Deep Dive](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Active-Directory-Attacks-and-Defense-Deep-Dive)
 - [AV/EDR Evasion - Detection &amp; Defense Deep Dive](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AV-EDR-Evasion-Detection-and-Defense-Deep-Dive)
 - [C2 Frameworks - Deep Dive](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/C2-Frameworks-Deep-Dive)
-- [Evasion Engineering — Cliff Notes](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Evasion-Engineering-Cliff-Notes)
+- [Evasion Engineering — Defensive Analysis](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Evasion-Engineering-Defensive-Analysis)
 - [Living Off the Land - LOLBins, LOLBAs, LOLScripts](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Living-Off-the-Land-LOLBins-LOLBAs-LOLScripts)
 - [Network Detection &amp; Packet Analysis - Deep Dive](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Detection-and-Packet-Analysis-Deep-Dive)
 - [OSINT &amp; Threat Intelligence: A Deep Dive](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OSINT-and-Threat-Intelligence-A-Deep-Dive)
