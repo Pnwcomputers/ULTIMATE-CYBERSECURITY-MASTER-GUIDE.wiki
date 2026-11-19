@@ -249,6 +249,7 @@ Original conceptual figures; source links and evidence limits appear in the guid
 | Diagram | Embedded guide |
 |---|---|
 | [frameworks evidence reuse](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/frameworks-evidence-reuse.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Security-Control-Frameworks) |
+| [privacy breach notification decision paths](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/privacy-breach-notification-decision-path.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Data-Protection-Regulations) | Distinct GDPR, HIPAA, and state-law triggers |
 
 ## Kubernetes Security Visuals
 
