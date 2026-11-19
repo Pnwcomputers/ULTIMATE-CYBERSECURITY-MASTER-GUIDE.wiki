@@ -33,6 +33,17 @@ These figures illustrate the actual decision points in their respective guides; 
 | [Cryptography Primitive Decision Map](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/cryptography-primitive-decision-map.svg) | [Cryptography Overview](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cryptography) | Four distinct security goals: AEAD, password KDF, signatures/HMAC and key establishment |
 | [Passive IDS Network Visibility](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/homelab-passive-ids-visibility-mirror-tap.svg) | [Homelab Networking & Isolation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Homelab) | Unmanaged switch visibility limitation vs configured managed SPAN; inline TAP is a separate physical option |
 
+## Firmware, Cyberdeck Devices & Virtualization Visuals
+
+New original technical reference diagrams appear **inside their canonical guides**, with explicit boundaries between source-verified principles, device-specific configuration and untested physical behavior.
+
+| Diagram | Embedded Guide | Visual Focus |
+|---|---|---|
+| [Firmware Flashing Verification Gates](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/firmware-flashing-verification-gates.svg) | [Firmware Web Flashers & Installers](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Firmware-Web-Flashers-and-Installers) | Verify exact MCU/revision, approved release, installer route and post-boot feature checks |
+| [Device-First Firmware Compatibility](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/device-firmware-compatibility-selection.svg) | [Device-First Firmware List](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Device-First-Firmware-List) | Target matrix, board image versus controller/FAP artifact, flash layout, stop on mismatch |
+| [Portable Cyberdeck Device Roles & Artifacts](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/cyberdeck-portable-device-roles-and-artifacts.svg) | [Cyberdeck Portable Wireless Field Devices](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Portable-Wireless-and-Field-Device-Operations-for-the-PNWC-Cyberdeck) | Flipper external Marauder, standalone boards, alternate Plus2 firmware and separate Pineapple interface |
+| [Virtual Lab Network Isolation Paths](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/homelab-virtual-network-isolation-paths.svg) | [Complete Homelab Setup](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Penetration-Testing-Home-Lab-Guide) | Virtual internal versus host-only and routed networks; host access, egress and production-risk boundaries |
+
 ## New Workflow & Evidence Visuals
 
 Original, accessible SVGs for workflow comprehension. They are **conceptual only**: none certify a specific deployment, vendor rule, collection interface, or completed lab exercise.
