@@ -210,7 +210,7 @@ Detailed documentation, reference links, and step-by-step usage tutorials for sp
 | **[BusPirate.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bus-Pirate)** | Open-source hacker multi-tool for interfacing with I2C, SPI, UART, and JTAG. |
 | **[GreatFETone.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/GreatFET-One-with-Add-On-Boards)** | Extensible open-source hardware tool for logic analysis, I2C/SPI manipulation, and USB RE. |
 | **[JTAGulator.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/JTAGulator)** | Tool for systematic pinout discovery on authorized hardware; possible results depend on target design and enabled interfaces. |
-| **[BitPirate.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bit-Pirate)** | Serial interface bridge for embedded systems recon, fuzzing, and debugging. |
+| **[BitPirate.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/USB-to-UART-Adapter-CH340-FT232R)** | Serial interface bridge for embedded systems recon, fuzzing, and debugging. |
 | **[LA1010.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/InnoMaker-LA1010-USB-Logic-Analyzer)** | Setup and usage for the Innomaker LA1010 100MHz 16-channel USB Logic Analyzer. |
 | **[HiLetgo.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HiLetgo-USB-Logic-Analyzer-Model-Dependent)** | Setup and usage for the HiLetgo 24MHz 8-channel USB Logic Analyzer (Saleae clone). |
 | **[T48_TL866-3G.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/T48-TL866-3G-Universal-IC-Programmer)** | Programmer guide; supported parts, packages, voltages, and adapters depend on the exact [manufacturer device-list entry](https://www.xgecu.com/MiniPro/T48_List.txt). |
@@ -519,7 +519,6 @@ To contribute to the Hardware Hacking section:
 
 ## 📑 All Pages in Hardware Hacking
 
-- [🏴‍☠️ Bit Pirate](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bit-Pirate)
 - [🏴‍☠️ Bus Pirate](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bus-Pirate)
 - [Chapter 1: Threat Modeling for Hardware Security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Chapter-1-Threat-Modeling-for-Hardware-Security)
 - [Chapter 2: Electrical Fundamentals](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Chapter-2-Electrical-Fundamentals)
@@ -534,6 +533,7 @@ To contribute to the Hardware Hacking section:
 - [M5StickC Plus2 — HackStarterPack lab integration](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/M5StickC-Plus2-HackStarterPack-lab-integration)
 - [Pico-Ducky: Safe USB HID Setup &amp; Validation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Pico-Ducky-Safe-USB-HID-Setup-and-Validation)
 - [💾 T48 TL866-3G Universal IC Programmer](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/T48-TL866-3G-Universal-IC-Programmer)
+- [USB-to-UART Adapter (CH340 / FT232R)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/USB-to-UART-Adapter-CH340-FT232R)
 
 * * *
 

@@ -12,7 +12,7 @@ _Last reviewed: 2026-11-07_
 [ESP32 Bit Pirate](https://github.com/geo-tp/ESP32-Bit-Pirate), formerly ESP32 Bus
 Pirate, turns supported ESP32-S3 boards into a multi-protocol analysis tool.
 It is distinct from the [Bus Pirate hardware](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bus-Pirate) and the
-[generic serial adapter note](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bit-Pirate). Their pin maps, voltage protection
+[generic serial adapter note](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/USB-to-UART-Adapter-CH340-FT232R). Their pin maps, voltage protection
 and commands must not be assumed compatible.
 
 **Prerequisites:** [Electrical fundamentals](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Chapter-2-Electrical-Fundamentals), known target voltage,
