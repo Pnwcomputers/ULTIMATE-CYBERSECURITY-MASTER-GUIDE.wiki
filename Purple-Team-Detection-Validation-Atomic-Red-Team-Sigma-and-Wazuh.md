@@ -87,7 +87,7 @@ automatically imported, run or deployed on PNWC/client systems.
 
 ---
 
-[Playbooks](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Playbooks) · [Main README](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) · [Legal notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use)
+[Playbooks](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Playbooks) · [Main README](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) · [Legal notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice)
 
 * * *
 

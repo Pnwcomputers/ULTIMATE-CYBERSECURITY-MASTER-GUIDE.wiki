@@ -112,7 +112,7 @@ A web assessment generally proceeds in phases (detailed in
 > testing, education, and defensive research. Testing a web application you do not
 > own or lack **explicit written permission** to assess is illegal (e.g. the U.S.
 > Computer Fraud and Abuse Act and equivalents elsewhere). Always work within a
-> signed scope and rules of engagement. See [LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use).
+> signed scope and rules of engagement. See [LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice).
 
 ---
 
@@ -154,7 +154,7 @@ A web assessment generally proceeds in phases (detailed in
 - [owasp-top-10.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OWASP-Top-10-Deep-Dive) - OWASP Top 10:2025 deep-dive with testing and defense
 - [methodology.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Web-Application-Penetration-Testing-Methodology) - Web application penetration testing methodology
 - [../GLOSSARY.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Glossary) - Acronyms and terms (OWASP, CWE, SSRF, XSS…)
-- [../LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use) - Legal notice and authorized-use terms
+- [../LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice) - Legal notice and authorized-use terms
 
 ---
 

@@ -197,7 +197,7 @@ No dip means the wrong span, insufficient resolution, a disconnected element, or
 
 **Transmission is a separate activity from measurement.** Nothing in this subsection authorizes transmitting on any frequency. Sample frequencies are measurement examples, not spectrum allocations or operating permissions. Amateur, GMRS, marine, and aviation frequencies referenced here require the appropriate license or authorization to transmit on, and the instrument's own output is not a transmitter in any operational sense.
 
-Mounting, grounding, bonding, lightning protection, and work at height are governed by applicable codes and site procedure, not by this documentation. See [LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use) for repository-wide terms. Materials are provided **as is**, without a guarantee of compatibility, accuracy, hardware safety, or suitability for an engagement.
+Mounting, grounding, bonding, lightning protection, and work at height are governed by applicable codes and site procedure, not by this documentation. See [LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice) for repository-wide terms. Materials are provided **as is**, without a guarantee of compatibility, accuracy, hardware safety, or suitability for an engagement.
 
 ---
 
@@ -258,7 +258,7 @@ Contributions should be reproducible, sourced, and suitable for education or aut
 | [HackRF Audit Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HACKRF-RF-SPECTRUM-and-WIRELESS-SECURITY-AUDIT-PLAYBOOK-Play-Books) | Engagement procedure; antenna verification fits its preparation phase. |
 | [Space Security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Space-Security) | Satellite reception — antenna and feedline quality dominate results. |
 | [Hardware Hacking](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hardware-Hacking) | Embedded and PCB antenna work referenced in [10](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/nanovna-10-Antenna-Types-and-Special-Cases). |
-| [Repository terms](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use) | Repository-wide terms and use requirements. |
+| [Repository terms](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice) | Repository-wide terms and use requirements. |
 
 <a id="subsection-inventory-and-maintenance"></a>
 ## Subsection Inventory & Maintenance

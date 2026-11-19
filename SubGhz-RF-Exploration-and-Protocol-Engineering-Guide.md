@@ -75,7 +75,7 @@ Serve as the practical, repeatable reference for authorized RF security testing 
 Work within explicit scope. Radio transmission, credential interactions and
 private communications require applicable operating authority and permission.
 Receive-only analysis does not automatically authorize collection of every signal.
-See [operating boundaries](#️-critical-security--legal-warning) and [LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use).
+See [operating boundaries](#️-critical-security--legal-warning) and [LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice).
 
 ---
 
@@ -537,7 +537,7 @@ opener replay procedure. Do not assume a shielding bag provides adequate isolati
 
 ### 🔴 FEDERAL REGULATORY WARNING
 
-Use the [repository legal notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use) and the rules for the actual
+Use the [repository legal notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice) and the rules for the actual
 jurisdiction and equipment. Device ownership is not RF operating authority.
 In the United States, qualifying Part 15 operation can occur without an individual
 license, subject to applicable requirements; an amateur license is not general

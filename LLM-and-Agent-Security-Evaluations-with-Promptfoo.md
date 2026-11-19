@@ -6,7 +6,7 @@ _Last reviewed: 2026-11-02 (current upstream configuration references; no evalua
 > Run evaluations only against models and endpoints you own or are authorized
 > to test. Do not transmit client PII, live secrets, source code or confidential
 > prompts to external evaluators without explicit approval and data-processing
-> review. See [legal terms](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use).
+> review. See [legal terms](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice).
 
 **Prerequisites:** [AI index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Artificial-Intelligence) · [AnythingLLM](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AnythingLLM-Agentflow-Documentation) · [OpenClaw](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenClaw-On-Truenas-Scale-Complete-Setup-Guide).
 
@@ -92,7 +92,7 @@ installed, model queried or agent action performed in your deployment.
 ---
 
 [AI hub](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Artificial-Intelligence) · [Main guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) ·
-[Legal notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use)
+[Legal notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice)
 
 * * *
 

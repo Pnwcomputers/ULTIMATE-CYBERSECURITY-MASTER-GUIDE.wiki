@@ -8,7 +8,7 @@ _Last reviewed: 2026-11-18 (official project docs and protocol references checke
 > network clients. **Never route sensitive client data, credentials, browser
 > sessions, incident artifacts, or journalists' source material through
 > anonymous public proxies.** A proxy is not an anonymity guarantee.
-> See [Legal terms](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use).
+> See [Legal terms](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice).
 
 **Prerequisites:** [OPSEC overview](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Operations-Security-OPSEC) ·
 [Anonymity layering](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Anonymity-Layering-for-OSINT-and-Active-Engagements) ·
@@ -175,7 +175,7 @@ No package or proxy has been installed or configured in this repo.
 ---
 
 [OPSEC index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Operations-Security-OPSEC) · [Main guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) ·
-[Legal notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use)
+[Legal notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice)
 
 * * *
 

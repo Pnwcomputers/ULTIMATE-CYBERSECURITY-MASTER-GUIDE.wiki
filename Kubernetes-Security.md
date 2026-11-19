@@ -4,7 +4,7 @@
 > **Authorized use only.** The techniques below are for authorized assessment,
 > education, and defensive research. Test only clusters you own or have **explicit
 > written permission** to assess (and follow the cloud provider's pentest policy
-> for managed clusters). See [LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use).
+> for managed clusters). See [LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice).
 
 **Runtime distinction:** The [Docker operations cheat sheet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Docker-Operations-Diagnostics-and-Hardening-Cheat-Sheet) documents Docker Engine/Compose, **not** Kubernetes administration. For Kubernetes-native workloads use the cluster/RBAC controls below, and review your actual container runtime (often containerd) before applying Docker-specific commands.
 

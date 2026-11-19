@@ -3,7 +3,7 @@
 _Last reviewed: 2026-10-31 · IEEE 802.11 · Blue Team / wireless forensics_
 
 > [!CAUTION]
-> This guide covers **authorized, passive observation** and defensive analysis. Capture only where permitted; do not inject frames, disrupt client connectivity, collect credentials, or publish sensitive station identifiers. See [legal terms](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use), the [wireless field workflow](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wardriving-Field-Procedure-and-Acceptance-Checklist), and [data handling](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wardriving-Data-Handling-Privacy-Exports-and-WiGLE).
+> This guide covers **authorized, passive observation** and defensive analysis. Capture only where permitted; do not inject frames, disrupt client connectivity, collect credentials, or publish sensitive station identifiers. See [legal terms](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice), the [wireless field workflow](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wardriving-Field-Procedure-and-Acceptance-Checklist), and [data handling](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wardriving-Data-Handling-Privacy-Exports-and-WiGLE).
 
 ## Purpose
 
@@ -287,7 +287,7 @@ _Reviewed against available upstream documentation 2026-10-31. No claim is made 
 
 ---
 
-[Back to Documentation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Technical-Guides-and-Cheat-Sheets) | [Wardriving](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wardriving) | [Incident Response](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Incident-Response) | [Master Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) | [Legal Notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use)
+[Back to Documentation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Technical-Guides-and-Cheat-Sheets) | [Wardriving](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wardriving) | [Incident Response](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Incident-Response) | [Master Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) | [Legal Notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice)
 
 * * *
 

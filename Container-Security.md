@@ -123,7 +123,7 @@ weaker than a VM - a misconfiguration or kernel vulnerability can lead to escape
 > education, and defensive research. Test only clusters and images you own or have
 > **explicit written permission** to assess - and where the cluster runs on a cloud
 > provider, follow that provider's penetration-testing policy too. See
-> [LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use).
+> [LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice).
 
 ---
 
@@ -154,10 +154,10 @@ weaker than a VM - a misconfiguration or kernel vulnerability can lead to escape
 - [kubernetes.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kubernetes-Security) - Kubernetes security
 - [../Cloud/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cloud) - Cloud security (managed K8s: EKS/AKS/GKE)
 - [CLI field commands](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CLI-Field-Cheat-Sheet-Devhints-Informed-Quick-Reference#8-docker-and-compose-inspection) - Inspection-first Docker and Compose quick reference
-- [../LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use) - Legal notice and authorized-use terms
+- [../LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice) - Legal notice and authorized-use terms
 
 ---
-[⬅️ Back to Master Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) | [🎯 Role Navigation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Start-Here-Your-Complete-Cybersecurity-Guide-Collection) | [Legal Notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use)
+[⬅️ Back to Master Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) | [🎯 Role Navigation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Start-Here-Your-Complete-Cybersecurity-Guide-Collection) | [Legal Notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice)
 
 ---
 

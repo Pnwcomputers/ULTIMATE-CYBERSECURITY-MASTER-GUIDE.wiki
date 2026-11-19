@@ -4,7 +4,7 @@
 > **Authorized use only.** The techniques below are for authorized assessment,
 > education, and defensive research. Test only GCP projects/organizations you own
 > or have **explicit written permission** to assess. Google's [Cloud Security FAQ](https://support.google.com/cloud/answer/6262505) says prior notification is not required for testing your own Cloud Platform infrastructure; this does not authorize testing other customers or override the
-> [Acceptable Use Policy](https://cloud.google.com/terms/aup). See [LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use).
+> [Acceptable Use Policy](https://cloud.google.com/terms/aup). See [LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice).
 
 **Source and visual review:** November 17, 2026. Conceptual diagrams and primary documentation review only; no cloud enumeration, impersonation, policy modification, or log export was performed.
 

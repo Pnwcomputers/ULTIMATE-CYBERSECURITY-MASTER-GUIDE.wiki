@@ -5,7 +5,7 @@ _Last reviewed: 2026-11-17 (Bellingcat/tool reference and visual review; no live
 > [!CAUTION]
 > Public availability does not authorize harassment, access-control bypass,
 > unnecessary personal-data collection or exposing confidential sources.
-> Apply [legal terms](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use) and source-protection guidance.
+> Apply [legal terms](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice) and source-protection guidance.
 
 **Prerequisites:** [OSINT hub](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Open-Source-Intelligence-OSINT) · [Investigator playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OSINT-Investigation-Procedures-Guide) · [OPSEC](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Operations-Security-OPSEC).
 
@@ -84,7 +84,7 @@ This update supplies a procedure and citations, not scraping, new provider accou
 
 ---
 
-[OSINT hub](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Open-Source-Intelligence-OSINT) · [Main guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) · [Legal terms](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use)
+[OSINT hub](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Open-Source-Intelligence-OSINT) · [Main guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) · [Legal terms](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice)
 
 * * *
 

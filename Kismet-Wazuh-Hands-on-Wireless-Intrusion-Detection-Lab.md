@@ -3,7 +3,7 @@
 _Last reviewed: 2026-10-31 · Passive detection only · Python 3.10+ · Wazuh 4.x_
 
 > [!CAUTION]
-> Monitor only infrastructure you own or are authorized to assess. This lab **does not** transmit deauthentication frames, collect credentials, or automatically retaliate. An alert is evidence to investigate, not proof of an attack. First review the [deauthentication packet guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wi-Fi-Deauthentication-and-Disassociation-Protocol-Analysis-and-Defensive-Detection) and [legal terms](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use).
+> Monitor only infrastructure you own or are authorized to assess. This lab **does not** transmit deauthentication frames, collect credentials, or automatically retaliate. An alert is evidence to investigate, not proof of an attack. First review the [deauthentication packet guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wi-Fi-Deauthentication-and-Disassociation-Protocol-Analysis-and-Defensive-Detection) and [legal terms](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice).
 
 **Optional embedded context:** [ESP32-S3 honeypots](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ESP32-S3-Honeypots-ShadowSentry-S3-and-HoneyMire) include ShadowSentry's device-level Wi-Fi disconnect monitor and HoneyMire's SSH/Telnet decoy. They do not replace a fixed-channel Kismet sensor and need separately validated telemetry before Wazuh correlation.
 
@@ -279,7 +279,7 @@ _No hardware or live Wazuh validation has been performed by this change._
 
 ---
 
-[IDS/IPS Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/IDS-and-IPS-Deployment-Guides) | [Incident Response](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Incident-Response) | [Master README](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) | [Legal](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use)
+[IDS/IPS Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/IDS-and-IPS-Deployment-Guides) | [Incident Response](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Incident-Response) | [Master README](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) | [Legal](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice)
 
 * * *
 

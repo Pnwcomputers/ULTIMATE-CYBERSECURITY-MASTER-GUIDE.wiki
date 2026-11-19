@@ -288,7 +288,7 @@ This README does not assign blanket criminal classifications, fine amounts, or p
 <a id="repository-terms-and-warranty-notice"></a>
 ### Repository Terms & Warranty Notice
 
-See [LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use) for repository-wide terms. The materials are provided **as is**, without a guarantee of compatibility, accuracy, hardware safety, or suitability for an engagement. Documentation is not a substitute for current regulations or qualified advice on a specific legal question. This README's review does not validate every legal claim elsewhere in the repository.
+See [LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice) for repository-wide terms. The materials are provided **as is**, without a guarantee of compatibility, accuracy, hardware safety, or suitability for an engagement. Documentation is not a substitute for current regulations or qualified advice on a specific legal question. This README's review does not validate every legal claim elsewhere in the repository.
 
 ---
 
@@ -352,7 +352,7 @@ Contributions should be reproducible, properly sourced, and suitable for educati
 | [Documentation index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Technical-Guides-and-Cheat-Sheets) | Additional tool and platform guides. |
 | [Bruce firmware](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bruce-Firmware-A-Multi-Radio-Offensive-Platform-for-ESP32-Hardware) | Supported embedded RF workflows; external radio hardware determines capabilities. |
 | [Flipper Zero guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Flipper-Zero-Ultimate-Field-Guide) | Supported Sub-GHz and LF/HF device workflows. |
-| [Repository terms](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use) | Repository-wide terms and use requirements. |
+| [Repository terms](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice) | Repository-wide terms and use requirements. |
 
 <a id="section-inventory-and-maintenance"></a>
 ## Section Inventory & Maintenance
@@ -382,7 +382,7 @@ Contributions should be reproducible, properly sourced, and suitable for educati
 
 ---
 
-[Master Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) | [Start Here](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Start-Here-Your-Complete-Cybersecurity-Guide-Collection) | [Legal Notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use)
+[Master Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) | [Start Here](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Start-Here-Your-Complete-Cybersecurity-Guide-Collection) | [Legal Notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice)
 
 ---
 

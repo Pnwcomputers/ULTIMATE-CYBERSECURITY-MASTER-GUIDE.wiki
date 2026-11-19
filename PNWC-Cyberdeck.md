@@ -155,7 +155,7 @@ Never put client data, case folders, credentials, signed authorization forms or 
 | Device and firmware references | [Device & Platform References](#device--platform-references) · [Firmware Catalog](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ESP32-and-Related-Security-Firmware-Master-Catalog) |
 | Defensive monitoring | [IDS & IPS](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/IDS-and-IPS-Deployment-Guides) |
 | Printed enclosures, mounts and cable strain relief | [CAD & 3D Printing](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CAD) · [Mockups & Fit Checks](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Mocking-Up-Hardware-and-Proving-It-Fits) |
-| Operating and legal terms for the parent guide | [Legal Terms](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use) |
+| Operating and legal terms for the parent guide | [Legal Terms](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice) |
 
 Copyright © 2026 Pacific Northwest Computers. This public reference has **no separately granted open-source license**; visibility on GitHub must not be mistaken for permission to redistribute proprietary private project materials. See [publication notes](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Public-Private-Separation-and-Publication-Checklist).
 

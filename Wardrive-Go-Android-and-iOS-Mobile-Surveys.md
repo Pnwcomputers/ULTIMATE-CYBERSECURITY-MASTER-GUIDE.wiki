@@ -3,7 +3,7 @@
 _Last reviewed: 2026-10-22_
 
 > [!CAUTION]
-> Conduct only permitted surveys. Android and iOS have **different OS permissions and radio capture capabilities**. A colorful map or device classification is not proof of a threat. Read [LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use).
+> Conduct only permitted surveys. Android and iOS have **different OS permissions and radio capture capabilities**. A colorful map or device classification is not proof of a threat. Read [LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice).
 
 ## What is Wardrive Go?
 
@@ -78,7 +78,7 @@ Device names such as cameras, tracking tags or unusual access points may be infe
 
 ---
 
-[Back to Wardriving](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wardriving) | [Master Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) | [Legal Notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use)
+[Back to Wardriving](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wardriving) | [Master Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) | [Legal Notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice)
 
 * * *
 

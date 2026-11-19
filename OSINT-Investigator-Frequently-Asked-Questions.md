@@ -12,7 +12,7 @@ It is a collection of manual and partially automated investigation workflows for
 
 **Is the toolkit legal to use?**
 
-Lawful use depends on the activity, jurisdiction, data, provider terms, and authorization. Passive public research, queries that transmit information to outside providers, active scans, interception, and testing third-party infrastructure have different requirements. Do not scan or retrieve personal data outside an approved scope. See [LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use).
+Lawful use depends on the activity, jurisdiction, data, provider terms, and authorization. Passive public research, queries that transmit information to outside providers, active scans, interception, and testing third-party infrastructure have different requirements. Do not scan or retrieve personal data outside an approved scope. See [LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice).
 
 **Where do I start?**
 

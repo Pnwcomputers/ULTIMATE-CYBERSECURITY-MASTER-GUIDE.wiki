@@ -3,7 +3,7 @@
 _Last reviewed: 2026-10-22_
 
 > [!CAUTION]
-> Kismet can collect more detail than a basic wireless inventory. Use only permitted interfaces and survey areas, secure logs, and avoid retaining unnecessary packet content. [Legal notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use).
+> Kismet can collect more detail than a basic wireless inventory. Use only permitted interfaces and survey areas, secure logs, and avoid retaining unnecessary packet content. [Legal notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice).
 
 ## Purpose
 
@@ -118,7 +118,7 @@ For fixed-channel Kismet wireless IDS use, including **DEAUTHFLOOD**, **BCASTDIS
 
 ---
 
-[Back to Wardriving](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wardriving) | [Master Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) | [Legal Notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use)
+[Back to Wardriving](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wardriving) | [Master Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) | [Legal Notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice)
 
 * * *
 

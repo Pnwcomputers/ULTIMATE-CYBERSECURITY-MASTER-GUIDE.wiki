@@ -21,7 +21,7 @@ Routes readers by role and objective (beginner, pentester, OSCP candidate, blue 
 
 **Can't find a topic?** Browse the [Complete Documentation Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Browse-by-Topic), including all nested guides.
 
-Choose your goal, follow the linked guides, and return here for the next stage. Read the [Legal Terms & Disclaimer](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use) before testing systems; client or third-party security testing requires clear authorization.
+Choose your goal, follow the linked guides, and return here for the next stage. Read the [Legal Terms & Disclaimer](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice) before testing systems; client or third-party security testing requires clear authorization.
 
 ### 🎓 Learning, Research & Career
 
@@ -291,7 +291,7 @@ Choose your goal, follow the linked guides, and return here for the next stage. 
 ✅ **ALWAYS** act ethically  
 ✅ **ALWAYS** follow the law  
 
-See [LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use) for full terms of use.
+See [LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice) for full terms of use.
 
 ---
 
@@ -325,7 +325,7 @@ See [LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUI
 | [SPECIALIZED_TOPICS_GUIDE.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SPECIALIZED-TOPICS-GUIDE) | Specialized topics guide |
 | [Press Freedom & Source Safety](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Press-Freedom-Journalist-Safety-Source-Protection-and-Digital-Security) | Reporter/source digital-security and duress preparation |
 | [Diagram and Image Asset Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Illustrations-and-Visual-Resources) | Visual walkthroughs and section-specific diagrams |
-| [LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use) | Legal terms before using any technique |
+| [LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice) | Legal terms before using any technique |
 
 * * *
 

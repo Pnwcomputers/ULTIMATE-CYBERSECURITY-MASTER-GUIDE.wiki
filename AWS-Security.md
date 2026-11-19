@@ -5,7 +5,7 @@
 > education, and defensive research. Test only AWS accounts you own or have
 > **explicit written permission** to assess, and follow
 > [AWS's customer support policy for penetration testing](https://aws.amazon.com/security/penetration-testing/).
-> See [LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use).
+> See [LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice).
 
 ## 🎯 Purpose
 AWS security reference - the IAM model, the recurring misconfigurations, how an

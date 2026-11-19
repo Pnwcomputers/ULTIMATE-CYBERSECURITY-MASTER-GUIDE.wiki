@@ -2,7 +2,7 @@
 
 > [!CAUTION]
 > **Authorized use only.** Assess only images and hosts you own or have explicit
-> permission to review. See [LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use).
+> permission to review. See [LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice).
 
 **Operational CLI companion:** [Docker operations and diagnostics](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Docker-Operations-Diagnostics-and-Hardening-Cheat-Sheet)
 provides inspection examples. **Supply-chain extension:**

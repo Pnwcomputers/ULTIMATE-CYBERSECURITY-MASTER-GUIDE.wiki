@@ -181,7 +181,7 @@ This playbook describes **how to design and evaluate** Purple Team exercises. It
 
 - [PlayBooks Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Playbooks) — Return to the playbook collection.
 - [Purple Team Detection Validation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Purple-Team-Detection-Validation-Atomic-Red-Team-Sigma-and-Wazuh) — Narrow, reproducible experiment workflow.
-- [Legal Notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use) — Authorization, scope and responsible use.
+- [Legal Notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice) — Authorization, scope and responsible use.
 
 * * *
 

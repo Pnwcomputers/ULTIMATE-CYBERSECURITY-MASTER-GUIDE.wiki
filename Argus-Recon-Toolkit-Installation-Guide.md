@@ -183,7 +183,7 @@ record failures and uncertain results separately from validated findings.
 - [OSINT_TOOLS_CATALOG.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Core-OSINT-Toolkit) - Full tool catalog context
 - [Playbook/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OSINT-Investigator-Playbook-Case-Management-and-Evidence-Collection) - Investigator playbook
 - [Source verification](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bellingcat-Toolkit-and-OSINT-Source-Verification) - Corroboration and provenance limits
-- [Legal terms](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use) - Scope and authorized use
+- [Legal terms](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice) - Scope and authorized use
 
 * * *
 

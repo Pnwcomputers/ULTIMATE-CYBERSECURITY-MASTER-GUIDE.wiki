@@ -8,7 +8,7 @@ _Last reviewed: 2026-10-09_
 > **Authorized use only.** The techniques below are for authorized security
 > testing, education, and defensive research. Using them against systems you do
 > not own or lack explicit written permission to test is illegal. See
-> [LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use).
+> [LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice).
 
 **Prerequisites:** A working baseline VPN and VM compartmentalization. See the
 [General OPSEC Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cybersecurity-OPSEC-Guide), [VPN setup](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/VPN-Security-Guide), and
@@ -220,7 +220,7 @@ If a documented workflow combines a VPN and a proxy, map which party observes th
 ## Legal / Ethical Note for Professional Work
 
 > [!CAUTION]
-> Network egress affects both the client's view and your evidence trail. For authorized engagements, use **client-approved, attributable egress** and retain only logs permitted by the scope and applicable policy. Do not use residential proxy pools for active testing. For OSINT, choose a route that matches the source terms and threat model; extra layers do not establish non-attribution. See [LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use).
+> Network egress affects both the client's view and your evidence trail. For authorized engagements, use **client-approved, attributable egress** and retain only logs permitted by the scope and applicable policy. Do not use residential proxy pools for active testing. For OSINT, choose a route that matches the source terms and threat model; extra layers do not establish non-attribution. See [LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice).
 
 ---
 
@@ -249,7 +249,7 @@ If a documented workflow combines a VPN and a proxy, map which party observes th
 - [OSINT section](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Open-Source-Intelligence-OSINT)
 
 ---
-[⬅️ Back to Master Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) | [🎯 Role Navigation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Start-Here-Your-Complete-Cybersecurity-Guide-Collection) | [Legal Notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use)
+[⬅️ Back to Master Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) | [🎯 Role Navigation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Start-Here-Your-Complete-Cybersecurity-Guide-Collection) | [Legal Notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice)
 
 * * *
 

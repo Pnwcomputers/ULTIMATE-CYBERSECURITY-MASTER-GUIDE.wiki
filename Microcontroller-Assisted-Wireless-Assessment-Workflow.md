@@ -639,7 +639,7 @@ The goal is not simply to generate wireless activity. The goal is to create a re
 - [hcxtoolshashcat.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HCXTools-and-Hashcat-Cheat-Sheet) - converting captures and auditing handshake strength
 - [../Homelab/workflows/self-hosted_network_attacks.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Comprehensive-Wireless-Lab-Security-Assessment-Master-Playbook) - full self-hosted wireless lab assessment playbook
 - [../SDR/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Software-Defined-Radio) - RF / Sub-GHz context for the CC1101 role
-- [../LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use) - legal notice and authorized-use terms
+- [../LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice) - legal notice and authorized-use terms
 
 *Last Updated: 08-03-2026*
 

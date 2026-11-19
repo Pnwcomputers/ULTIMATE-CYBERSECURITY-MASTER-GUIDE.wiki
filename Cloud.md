@@ -161,7 +161,7 @@ Provider-native: **AWS** IAM Access Analyzer / GuardDuty / Security Hub,
 > education, and defensive research. Testing cloud accounts or tenants you do not
 > own or lack **explicit written permission** to assess is illegal - and note that
 > cloud providers also have their own **penetration-testing policies** you must
-> follow. Always work within a signed scope. See [LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use).
+> follow. Always work within a signed scope. See [LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice).
 
 ---
 
@@ -193,7 +193,7 @@ Provider-native: **AWS** IAM Access Analyzer / GuardDuty / Security Hub,
 - [azure.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Azure-and-Entra-ID-Security) - Microsoft Azure & Entra ID security
 - [gcp.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/GCP-Security) - Google Cloud Platform security
 - [../WebAppSecurity/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Web-App-Security) - Web app security (cloud-hosted apps)
-- [../LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use) - Legal notice and authorized-use terms
+- [../LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice) - Legal notice and authorized-use terms
 
 ---
 | [⬅️ Back to Master Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) |

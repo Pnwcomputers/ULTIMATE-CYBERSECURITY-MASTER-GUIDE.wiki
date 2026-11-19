@@ -3,7 +3,7 @@
 _Last reviewed: 2026-10-22_
 
 > [!CAUTION]
-> Only flash firmware built for the exact **hardware model and USB-connected ESP32-C5**. A dual-chip board has two independently programmable targets. Preserve a recovery path and existing data first. This guide's survey workflow is for authorized observation only. [Legal notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use).
+> Only flash firmware built for the exact **hardware model and USB-connected ESP32-C5**. A dual-chip board has two independently programmable targets. Preserve a recovery path and existing data first. This guide's survey workflow is for authorized observation only. [Legal notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice).
 
 ## Hardware overview
 
@@ -107,7 +107,7 @@ The [Biscuit ecosystem assessment labs](https://github.com/Pnwcomputers/ULTIMATE
 
 ---
 
-[Back to Wardriving](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wardriving) | [Master Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) | [Legal Notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use)
+[Back to Wardriving](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wardriving) | [Master Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) | [Legal Notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice)
 
 * * *
 

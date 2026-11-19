@@ -3,7 +3,7 @@
 > ⚠️ **AUTHORIZED USE ONLY.** The code in this folder is offensive tradecraft — reverse
 > shells, shellcode stagers, and AV-bypass delivery helpers. Use it strictly against
 > systems you own or are explicitly authorized (in writing) to test. Unauthorized use is
-> illegal. See the repository [LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use) for the full disclaimer.
+> illegal. See the repository [LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice) for the full disclaimer.
 
 ## 🎯 Purpose
 Source for a small set of classic shell/stager utilities so operators can read, audit, and
@@ -66,7 +66,7 @@ each source file). Background write-up:
 - [Historical GO Collection Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Historical-Script-Collection) — context, unsupported runtimes and legacy source disposition
 - [../../README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Scripts) — Scripts index
 - [../../../Tradecraft/av-edr-evasion.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AV-EDR-Evasion-Detection-and-Defense-Deep-Dive) — AV/EDR evasion techniques
-- [../../../LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use) — Legal and authorization requirements
+- [../../../LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice) — Legal and authorization requirements
 
 * * *
 

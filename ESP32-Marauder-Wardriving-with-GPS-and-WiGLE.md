@@ -3,7 +3,7 @@
 _Last reviewed: 2026-10-22_
 
 > [!CAUTION]
-> **Authorized wireless observation only for this workflow.** Marauder has transmit-capable testing features (including disruptive modes) that are **not required** to make an AP inventory. Do not turn those on during a standard wardrive. See [LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use).
+> **Authorized wireless observation only for this workflow.** Marauder has transmit-capable testing features (including disruptive modes) that are **not required** to make an AP inventory. Do not turn those on during a standard wardrive. See [LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice).
 
 ## Dedicated Survey Firmware Alternatives
 
@@ -113,7 +113,7 @@ Current documented firmware imports the files on boot and removes them. Never as
 
 ---
 
-[Back to Wardriving](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wardriving) | [Master Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) | [Legal Notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use)
+[Back to Wardriving](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wardriving) | [Master Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) | [Legal Notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice)
 
 * * *
 

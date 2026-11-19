@@ -8,7 +8,7 @@ Welcome to the official wiki of the **Ultimate Cybersecurity Master Guide** by P
 
 ---
 
-> ***Disclaimer:*** This material is provided for authorized, ethical, and educational use only. Only test systems you own or have written permission to assess. The maintainers are not responsible for misuse. Read the [Legal Terms of Use & Disclaimer](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use) before using any content.
+> ***Disclaimer:*** This material is provided for authorized, ethical, and educational use only. Only test systems you own or have written permission to assess. The maintainers are not responsible for misuse. Read the [Legal Terms of Use & Disclaimer](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice) before using any content.
 
 ---
 

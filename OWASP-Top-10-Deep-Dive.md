@@ -4,7 +4,7 @@
 > **Authorized use only.** The exploitation techniques below are for authorized
 > testing, education, and defensive research. Testing without authorization may violate applicable laws, contracts, or policies;
 > the legal analysis depends on jurisdiction and facts. Obtain written authorization
-> and follow the approved scope. See [LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use) and consult qualified
+> and follow the approved scope. See [LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice) and consult qualified
 > counsel for legal questions.
 
 ## 🎯 Purpose

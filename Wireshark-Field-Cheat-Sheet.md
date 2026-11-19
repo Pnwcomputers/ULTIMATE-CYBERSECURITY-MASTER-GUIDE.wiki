@@ -109,7 +109,7 @@ python3 tools/check_wireshark_filters.py
 
 **Scope/privacy:** Capture only authorized networks and data, protect original PCAP/PCAPNG files, and preserve timestamps/interface information. A display filter does not sanitize a capture. SPAN/TAP or suitable AP/radio telemetry is essential for network-wide visibility; promiscuous mode alone is insufficient on a switched network.
 
-[Official display grammar](https://www.wireshark.org/docs/man-pages/wireshark-filter) · [Official field reference](https://www.wireshark.org/docs/dfref/) · [Capture/BPF reference](https://wiki.wireshark.org/CaptureFilters) · [Legal guidance](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-Disclaimer-and-Terms-of-Use)
+[Official display grammar](https://www.wireshark.org/docs/man-pages/wireshark-filter) · [Official field reference](https://www.wireshark.org/docs/dfref/) · [Capture/BPF reference](https://wiki.wireshark.org/CaptureFilters) · [Legal guidance](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice)
 
 * * *
 
