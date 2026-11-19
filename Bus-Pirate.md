@@ -86,7 +86,7 @@ Flashrom is a separate workflow. Current Bus Pirate documentation says to enter 
 - [BitPirate.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/USB-to-UART-Adapter-CH340-FT232R) - UART-to-USB interface comparison
 - [JTAGulator.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/JTAGulator) - Helps identify candidate JTAG/SWD/UART pins; it does not make the Bus Pirate a JTAG debugger
 - [HiLetgo.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HiLetgo-USB-Logic-Analyzer-Model-Dependent) - Logic-analyzer reference for observing digital signals
-- [T48_TL866-3G.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/T48-TL866-3G-Universal-IC-Programmer) - IC programmer reference
+- [T48_TL866-3G.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/T48-TL866-3G-IC-Programmer) - IC programmer reference
 - [Chapter2.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Chapter-2-Electrical-Fundamentals) - Electrical fundamentals, voltage levels, and SPI/I²C basics
 
 * * *

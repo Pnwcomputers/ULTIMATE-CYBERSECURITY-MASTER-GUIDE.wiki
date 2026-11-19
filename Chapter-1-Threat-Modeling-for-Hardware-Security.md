@@ -162,7 +162,7 @@ Keep assumptions separate from observations. Mark an interface as reachable, a k
 - [Hardware Security Case Studies](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Case-Studies) - Onity, Unsaflok, Tesla key-fob and EUCLEAK research to inform physical-access threat models
 - [Chapter2.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Chapter-2-Electrical-Fundamentals) - Electrical fundamentals: the physical layer knowledge underlying every threat in this model
 - [JTAGulator.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/JTAGulator) - Interface pin-discovery tool; results require verification and do not imply debug access
-- [T48_TL866-3G.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/T48-TL866-3G-Universal-IC-Programmer) - Device programmer whose supported parts and operations depend on the exact chip and security state
+- [T48_TL866-3G.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/T48-TL866-3G-IC-Programmer) - Device programmer whose supported parts and operations depend on the exact chip and security state
 - [Chapter3.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Chapter-3-Fault-Injection-Attacks) - Fault injection: one of the key hardware attacks this chapter helps scope
 - [Chapter4.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Chapter-4-Timing-and-Power-Analysis-Attacks) - Side-channel: the passive observation threat class this chapter introduces
 
