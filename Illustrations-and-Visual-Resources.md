@@ -670,6 +670,15 @@ Original conceptual workflow for authorized leakage assessment. It does not repr
 |---|---|
 | [Power-analysis measurement and evidence flow](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/power-analysis-measurement-evidence-flow.svg) | [Power Analysis Practicals](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Chapter-5-Power-Analysis-Practical-Techniques#measurement-setup) |
 
+
+## Hardware Threat Modeling Visual
+
+Original conceptual flow from attacker capability and reachable interfaces to assessed controls, residual risk, and evidence. Physical possession does not guarantee interface access or secret extraction.
+
+| Diagram | Embedded guide |
+|---|---|
+| [Hardware threat-model capability flow](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/hardware-threat-model-capability-flow.svg) | [Hardware Threat Modeling](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Chapter-1-Threat-Modeling-for-Hardware-Security#why-hardware-threat-modeling-differs) |
+
 ---
 
 ## 📑 All Pages in Illustrations &amp; Visual Resources
