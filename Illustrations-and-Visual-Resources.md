@@ -231,6 +231,7 @@ Original conceptual flow mapping authorization to versioned requirements, scoped
 | Diagram | Embedded guide |
 |---|---|
 | [Web assessment requirement-to-evidence flow](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/webapp-requirement-to-evidence-flow.svg) | [OWASP standards and Nuclei review](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OWASP-Standards-Test-Cases-and-Nuclei-Template-Review) |
+| [Web assessment authorization and scope gates](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/webapp-authorization-scope-gates.svg) | [Web testing methodology](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Web-Application-Penetration-Testing-Methodology) |
 
 ## Assessment Service Integration Visuals
 
