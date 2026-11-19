@@ -661,6 +661,15 @@ Original conceptual analysis flow separating physical observation, leakage model
 |---|---|
 | [Side-channel evidence analysis](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/side-channel-evidence-analysis.svg) | [Timing and Power Analysis](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Chapter-4-Timing-and-Power-Analysis-Attacks#introduction-to-side-channel-analysis) |
 
+
+## Power Analysis Measurement Visual
+
+Original conceptual workflow for authorized leakage assessment. It does not represent a measured trace or tested key recovery.
+
+| Diagram | Embedded guide |
+|---|---|
+| [Power-analysis measurement and evidence flow](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/power-analysis-measurement-evidence-flow.svg) | [Power Analysis Practicals](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Chapter-5-Power-Analysis-Practical-Techniques#measurement-setup) |
+
 ---
 
 ## 📑 All Pages in Illustrations &amp; Visual Resources
