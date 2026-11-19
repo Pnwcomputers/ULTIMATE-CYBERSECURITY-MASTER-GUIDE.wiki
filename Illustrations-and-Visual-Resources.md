@@ -44,6 +44,15 @@ These are editable SVG reference diagrams embedded within the relevant chapter. 
 | [T-Pot Hive, Sensor & Administration](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/tpot-hive-sensor-management-boundaries.svg) | [T-Pot Deployment](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/T-Pot-The-All-In-One-Multi-Honeypot-Platform) | Decoy ingress and local sensor logs, optional Hive aggregation, isolated management and community sharing |
 | [Tsurugi OSINT Image & Evidence Flow](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/tsurugi-osint-image-provenance-case-flow.svg) | [Tsurugi Linux OSINT Workstation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tsurugi-Linux-OSINT-Investigation-and-Workstation-Guide) | Official image, verified signed digest, isolated workstation, case-original evidence and reporting |
 
+## Splunk, Space Ground Systems, RF Calibration & HTTP Decoys
+
+| Diagram | Embedded Guide | Verified Visual Subject |
+|---|---|---|
+| [Splunk Universal Forwarder → Indexer → Search](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/splunk-forwarder-indexer-search-head-data-flow.svg) | [Splunk SIEM Deployment](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Splunk-SIEM-Deployment-Guide) | Universal Forwarder cannot index or search; storage/search/alerting are independently checked |
+| [Ground-Space Command & Telemetry](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/space-ground-command-telemetry-trust-boundaries.svg) | [Space Security: Ground Segment](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Part-II-The-Ground-Segment) | Mission authorization, telecommands, telemetry, and mission-dependent CCSDS SDLS controls |
+| [NanoVNA S11/S21 Calibration Planes](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/nanovna-s11-s21-calibration-plane.svg) | [NanoVNA Calibration & Reference Planes](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/nanovna-03-Calibration-and-Reference-Planes) | OPEN/SHORT/LOAD on S11 plane and separate instrument-specific S21 calibration |
+| [DIY HTTP Decoy JSONL → Wazuh](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/diy-http-honeypot-jsonl-wazuh-safe-path.svg) | [Minimal HTTP Honeypot Lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/DIY-Minimal-HTTP-Honeypot-Raspberry-Pi-VM-and-Mini-PC) | Lab-only request metadata capture, 404 response, JSONL localfile and optional Wazuh forwarding |
+
 ## Repository-Wide Audit & Evidence Diagram
 
 | Diagram | Embedded Guide | Scope |
