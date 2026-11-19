@@ -114,7 +114,7 @@ For Ollama or another local stack:
 - Test model upgrades on a staging endpoint and keep rollback artifacts.
 - Keep client data separated across workspaces and indexes.
 
-Use [Offline LLM Deployment](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Create-a-Completely-Offline-LLM-System-Using-Dolphin-Ollama-and-AnythingLLM) for architecture and installation details; this guide focuses on **routing decisions and measurement**.
+Use [Offline LLM Deployment](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Build-a-Local-LLM-System-with-Dolphin-Ollama-and-AnythingLLM) for architecture and installation details; this guide focuses on **routing decisions and measurement**.
 
 ## 7. Common Routing Failures
 
@@ -134,7 +134,7 @@ A routing decision is ready when (a) target data boundary approved, (b) test sui
 
 ## Related Guides & Primary Sources
 
-[Offline LLM](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Create-a-Completely-Offline-LLM-System-Using-Dolphin-Ollama-and-AnythingLLM) · [Agent Evals](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Evaluation-Regression-Testing-and-Quality-Gates) · [Observability](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Agent-Observability-Tracing-Audit-Trails-and-SIEM-Integration) · [RAG](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Retrieval-Augmented-Generation-RAG-and-Knowledge-Engineering) · [Context Engineering](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Context-Engineering-and-Memory-Management-for-AI-Agents)
+[Offline LLM](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Build-a-Local-LLM-System-with-Dolphin-Ollama-and-AnythingLLM) · [Agent Evals](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Evaluation-Regression-Testing-and-Quality-Gates) · [Observability](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Agent-Observability-Tracing-Audit-Trails-and-SIEM-Integration) · [RAG](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Retrieval-Augmented-Generation-RAG-and-Knowledge-Engineering) · [Context Engineering](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Context-Engineering-and-Memory-Management-for-AI-Agents)
 
 References: [OpenAI Model Docs](https://developers.openai.com/api/docs/models) · [OpenAI Agent Evals](https://developers.openai.com/api/docs/guides/agent-evals) · [Ollama Docs](https://docs.ollama.com/) · [NIST AI RMF](https://www.nist.gov/itl/ai-risk-management-framework).
 

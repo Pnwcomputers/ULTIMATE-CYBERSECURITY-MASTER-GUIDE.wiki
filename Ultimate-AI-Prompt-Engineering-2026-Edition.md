@@ -217,7 +217,7 @@ A prompt can request these controls; the host application and service integratio
 - [OpenClaw/use_cases.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenClaw-Use-Cases-and-Real-World-Examples) - Security-domain prompt examples that apply these techniques
 - [OpenClaw/agent_skill_config.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenClaw-Agent-Configurations-and-Skill-Setups) - Agent persona/system prompts built using the Master Template here
 - [offensive_ai.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Offensive-AI) - Prompt injection: the adversarial flip side of the prompting techniques in this file
-- [offline-llm.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Create-a-Completely-Offline-LLM-System-Using-Dolphin-Ollama-and-AnythingLLM) - Local LLM deployment these prompting techniques apply to just as well as cloud models
+- [offline-llm.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Build-a-Local-LLM-System-with-Dolphin-Ollama-and-AnythingLLM) - Local LLM deployment these prompting techniques apply to just as well as cloud models
 - [AnythingLLM/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AnythingLLM-Agentflow-Documentation) - AgentFlows built on structured prompting
 
 ---

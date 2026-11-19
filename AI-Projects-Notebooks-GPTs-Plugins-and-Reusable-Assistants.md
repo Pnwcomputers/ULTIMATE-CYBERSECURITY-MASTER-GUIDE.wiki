@@ -36,7 +36,7 @@ For an existing GPT, inventory its instructions, files, tools, users and test pr
 
 Specify mission, tool permissions, source precedence, example inputs, failure handling and evaluation criteria. Use synthetic adversarial tests and enforce external-action permissions outside model prompts. Self-hosting does not automatically guarantee data isolation.
 
-For implementation details consult [Offline LLM](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Create-a-Completely-Offline-LLM-System-Using-Dolphin-Ollama-and-AnythingLLM), [AnythingLLM](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AnythingLLM-Agentflow-Documentation) and [OpenClaw](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenClaw-On-Truenas-Scale-Complete-Setup-Guide).
+For implementation details consult [Offline LLM](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Build-a-Local-LLM-System-with-Dolphin-Ollama-and-AnythingLLM), [AnythingLLM](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AnythingLLM-Agentflow-Documentation) and [OpenClaw](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenClaw-On-Truenas-Scale-Complete-Setup-Guide).
 
 ## Build an Evidence-Backed AI Project Workspace
 

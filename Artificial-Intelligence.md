@@ -137,13 +137,13 @@ These detailed chapters turn a working AI chat or self-hosted model into a **mea
 | Develop a secure agent integration | [MCP Permissions](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/MCP-Tool-Integration-and-Secure-Agent-Permissions) → [Structured Outputs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Structured-AI-Outputs-JSON-Schema-and-Workflow-Contracts) → [Agent Security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Agent-Threat-Modeling-Guardrails-and-Defense-in-Depth) |
 | Build a long-running AI project | [Milestones & Acceptance Criteria](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Project-Milestones-Acceptance-Criteria-and-Evidence-Driven-Progress) → [Project & Agent Workflows](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Project-and-Agent-Workflows-Goals-Milestones-Lanes-and-Resuming-Work) → [Projects & Notebooks](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Projects-Notebooks-GPTs-Plugins-and-Reusable-Assistants) |
 | Review AI claims and behavior | [Fact-Checking & AI Audits](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Fact-Checking-Independent-Verification-and-AI-Agent-Audits) → [LLM Security Evaluation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/LLM-and-Agent-Security-Evaluations-with-Promptfoo) |
-| Host or deploy an AI assistant | [Offline LLMs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Create-a-Completely-Offline-LLM-System-Using-Dolphin-Ollama-and-AnythingLLM) → [AnythingLLM](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AnythingLLM-Agentflow-Documentation) or [OpenClaw](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenClaw-On-Truenas-Scale-Complete-Setup-Guide) |
+| Host or deploy an AI assistant | [Offline LLMs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Build-a-Local-LLM-System-with-Dolphin-Ollama-and-AnythingLLM) → [AnythingLLM](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AnythingLLM-Agentflow-Documentation) or [OpenClaw](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenClaw-On-Truenas-Scale-Complete-Setup-Guide) |
 
 ## 📂 Folder Contents
 
 | File/Folder | Description |
 |-------------|-------------|
-| **[offline-llm.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Create-a-Completely-Offline-LLM-System-Using-Dolphin-Ollama-and-AnythingLLM)** | Create a completely offline LLM system - hardware selection, model deployment, air-gapped setup, and operational security for sensitive environments |
+| **[offline-llm.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Build-a-Local-LLM-System-with-Dolphin-Ollama-and-AnythingLLM)** | Create a completely offline LLM system - hardware selection, model deployment, air-gapped setup, and operational security for sensitive environments |
 | **[ai_prompts.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Ultimate-AI-Prompt-Engineering-2026-Edition)** | Master resource and cheat sheet for high-performance AI prompting - templates, patterns, and techniques for security and IT workflows |
 | **[AnythingLLM/](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AnythingLLM-Agentflow-Documentation)** | Generative AI configuration and AgentFlows for automating incident response, OSINT data collection, and security audits using a self-hosted AnythingLLM instance |
 | **[OpenClaw/](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenClaw-On-Truenas-Scale-Complete-Setup-Guide)** | Complete setup guide and configurations for deploying OpenClaw on TrueNAS SCALE - multi-provider LLM routing, homelab integration, and cybersecurity agent workflows |
@@ -347,7 +347,7 @@ Always comply with:
 
 ## Related Files
 - [offensive_ai.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Offensive-AI) - Adversarial ML and offensive AI techniques
-- [offline-llm.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Create-a-Completely-Offline-LLM-System-Using-Dolphin-Ollama-and-AnythingLLM) - Air-gapped LLM deployment with Ollama + AnythingLLM
+- [offline-llm.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Build-a-Local-LLM-System-with-Dolphin-Ollama-and-AnythingLLM) - Air-gapped LLM deployment with Ollama + AnythingLLM
 - [ai_prompts.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Ultimate-AI-Prompt-Engineering-2026-Edition) - Prompt engineering cheat sheet for security workflows
 - [OpenClaw/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenClaw-On-Truenas-Scale-Complete-Setup-Guide) - OpenClaw agent framework on TrueNAS SCALE
 - [AnythingLLM/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AnythingLLM-Agentflow-Documentation) - AnythingLLM AgentFlow configurations
@@ -392,8 +392,8 @@ Always comply with:
 - [AI Project Milestones, Acceptance Criteria &amp; Evidence-Driven Progress](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Project-Milestones-Acceptance-Criteria-and-Evidence-Driven-Progress)
 - [AI Projects, Notebooks, GPTs, Plugins and Reusable Assistants](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Projects-Notebooks-GPTs-Plugins-and-Reusable-Assistants)
 - [AI-Augmented Security Operations: Authorized, Auditable Workflows](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Augmented-Security-Operations-Authorized-Auditable-Workflows)
+- [Build a Local LLM System with Dolphin, Ollama, and AnythingLLM](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Build-a-Local-LLM-System-with-Dolphin-Ollama-and-AnythingLLM)
 - [Context Engineering &amp; Memory Management for AI Agents](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Context-Engineering-and-Memory-Management-for-AI-Agents)
-- [Create a Completely Offline LLM System Using Dolphin, Ollama, and AnythingLLM](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Create-a-Completely-Offline-LLM-System-Using-Dolphin-Ollama-and-AnythingLLM)
 - [Fact-Checking, Independent Verification and AI Agent Audits](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Fact-Checking-Independent-Verification-and-AI-Agent-Audits)
 
 ### Guides &amp; Reference · G–M

@@ -354,7 +354,7 @@ When modifying flows:
 - [flow-nmap_analyzer.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/NmapAnalyzer-AgentFlow) - Nmap output analysis flow
 - [flow-threat_intel.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ThreatIntelCheck-AgentFlow) - Threat intelligence lookup flow
 - [flow-vulnreport_gen.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/VulnReportGenerator-AgentFlow) - Vulnerability report generation flow
-- [../offline-llm.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Create-a-Completely-Offline-LLM-System-Using-Dolphin-Ollama-and-AnythingLLM) - Offline LLM backend that AnythingLLM can use
+- [../offline-llm.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Build-a-Local-LLM-System-with-Dolphin-Ollama-and-AnythingLLM) - Offline LLM backend that AnythingLLM can use
 
 * * *
 
