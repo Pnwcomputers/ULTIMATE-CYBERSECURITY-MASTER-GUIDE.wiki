@@ -27,6 +27,15 @@ These are editable SVG reference diagrams embedded within the relevant chapter. 
 | [osquery Interactive vs Scheduled Results](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/osquery-interactive-scheduled-siem-flow.svg) | [Linux osquery Deployment](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Osquery-Deployment-Guide) | Differentiates interactive snapshots, scheduled differential results, logger and SIEM visibility |
 | [Dataset / Job / Run Lineage & Access](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/data-lineage-job-run-access-boundaries.svg) | [Data Governance & Lineage](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Data-Governance-Lineage-and-Access) | Multi-input transformations, run provenance, restricted outputs and controls outside graph |
 
+## RAG, Agent Reliability & Pipeline Observability Diagrams
+
+| Diagram | Embedded Guide | Reference Concept |
+|---|---|---|
+| [RAG Ingestion & Retrieval Permission Boundaries](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/rag-ingestion-retrieval-permission-boundaries.svg) | [RAG & Knowledge Engineering](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Retrieval-Augmented-Generation-RAG-and-Knowledge-Engineering) | Authorized ingestion, access-aware indexes, untrusted retrieved text, citation and approval |
+| [Structured AI Action Gates](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/ai-structured-output-authorized-action-gates.svg) | [Structured Outputs & Data Contracts](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Structured-AI-Outputs-JSON-Schema-and-Workflow-Contracts) | Separate JSON syntax/schema from factual checks, ACL, external writes and readback |
+| [Agent Ambiguous-Write Reconciliation](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/ai-agent-ambiguous-write-reconciliation.svg) | [AI Reliability & Failure Recovery](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Agent-Reliability-Idempotency-and-Failure-Recovery) | Durable state, verified outcome, uncertainty and safe retry with idempotency key |
+| [Pipeline Observability & Reconciliation](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/pipeline-observability-reconciliation-slo.svg) | [Pipeline Observability & Reliability](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Pipeline-Observability-and-Reliability) | Production/processing/consumer telemetry, reconciliation, actionable alerts and service objectives |
+
 ## Repository-Wide Audit & Evidence Diagram
 
 | Diagram | Embedded Guide | Scope |
