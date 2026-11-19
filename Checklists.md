@@ -84,12 +84,12 @@ These checklists serve as:
 | **[Persistence.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Persistence)** | System-level persistence mechanisms | Persistence |
 | **[command-and-control.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Command-and-Control)** | Command and Control (C2) techniques and channels | C2 |
 
-### Defense Evasion
+### Detection & Application-Control Validation
 
 | Checklist | Description | Focus Area |
 |-----------|-------------|------------|
-| **[Defense-Evasion.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Defense-Evasion)** | Defense evasion techniques and anti-forensics | Evasion |
-| **[AppLocker.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AppLocker-Bypass)** | AppLocker bypass techniques and misconfigurations | Bypass |
+| **[Defense-Evasion.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Process-Lineage-Detection-Validation)** | Process-lineage telemetry and detection validation | Detection |
+| **[AppLocker.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AppLocker-Policy-Validation)** | AppLocker policy effectiveness review | Application Control |
 
 ### Application & Infrastructure Security
 
@@ -510,26 +510,26 @@ PROHIBITED:
    🚫 Modifying system security settings
 ```
 
-#### Defense Evasion & Av Bypass
+#### Detection & Application-Control Review
 
 ```
-⚠️ WARNING: Defense Evasion Techniques
+⚠️ WARNING: Active control testing
 
 LEGAL CONSIDERATIONS:
    • Disabling security controls may violate authorization
-   • AMSI/AppLocker bypass requires explicit approval
-   • AV/EDR evasion must be within scope
+   • Active AMSI or application-control simulation requires explicit approval
+   • Any AV/EDR validation must stay within documented scope
    • Creating malware-like tools has legal risks
 
 REQUIRED AUTHORIZATION:
-   ✓ Explicit permission to test evasion techniques
+   ✓ Explicit permission for the selected validation method
    ✓ Approval for security control bypass
    ✓ Agreement on tools and methods
    ✓ Restoration of security controls post-test
 
 PROHIBITED:
    🚫 Disabling security on unauthorized systems
-   🚫 Distributing evasion tools publicly
+   🚫 Publishing operational bypass instructions
    🚫 Using evasion for malicious purposes
    🚫 Leaving systems in insecure state
 ```
@@ -956,10 +956,9 @@ We welcome contributions from security professionals to improve and expand this 
 
 - [Active Directory](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Active-Directory)
 - [Android Mobile Application](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Android-Mobile-Application)
-- [AppLocker Bypass](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AppLocker-Bypass)
+- [AppLocker Policy Validation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AppLocker-Policy-Validation)
 - [Command &amp; Control](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Command-and-Control)
 - [Credential Access](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Credential-Access)
-- [Defense Evasion](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Defense-Evasion)
 - [Domain Escalation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Domain-Escalation)
 - [Domain Persistence](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Domain-Persistence)
 - [Environment Breakout](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Environment-Breakout)
@@ -968,6 +967,7 @@ We welcome contributions from security professionals to improve and expand this 
 - [Linux Privilege Escalation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Linux-Privilege-Escalation)
 - [Microsoft Exchange](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Microsoft-Exchange)
 - [Persistence](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Persistence)
+- [Process Lineage Detection Validation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Process-Lineage-Detection-Validation)
 - [VoIP Checklist](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/VoIP-Checklist)
 - [Windows Build Review](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Windows-Build-Review)
 - [Windows Privilege Escalation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Windows-Privilege-Escalation)

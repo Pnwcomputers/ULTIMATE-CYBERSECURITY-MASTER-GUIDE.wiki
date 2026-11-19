@@ -419,11 +419,11 @@ Always comply with:
 
 - [🧠 AnythingLLM Agentflow Documentation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AnythingLLM-Agentflow-Documentation)
 - [AnythingLLM AgentFlow Workflow Examples](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AnythingLLM-AgentFlow-Workflow-Examples)
-- [BreachChecker AgentFlow](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/BreachChecker-AgentFlow)
+- [Breach Exposure Check AgentFlow](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Breach-Exposure-Check-AgentFlow)
 - [CompanyOSINT AgentFlow](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CompanyOSINT-AgentFlow)
 - [CVELookup AgentFlow](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CVELookup-AgentFlow)
 - [DomainRecon AgentFlow](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/DomainRecon-AgentFlow)
-- [EmailOSINT AgentFlow](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/EmailOSINT-AgentFlow)
+- [Email Account Exposure Review](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Email-Account-Exposure-Review)
 - [GitHubSecrets AgentFlow](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/GitHubSecrets-AgentFlow)
 - [NmapAnalyzer AgentFlow](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/NmapAnalyzer-AgentFlow)
 - [ThreatIntelCheck AgentFlow](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ThreatIntelCheck-AgentFlow)

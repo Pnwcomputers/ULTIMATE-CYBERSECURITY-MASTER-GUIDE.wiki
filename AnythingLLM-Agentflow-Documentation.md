@@ -53,7 +53,7 @@ This directory contains complete technical documentation for creating custom Age
 **Use Cases:** Attack surface mapping, asset discovery  
 **Blocks:** 6 (4 web scraping, 1 LLM, 1 complete)
 
-#### [Emailosint](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/EmailOSINT-AgentFlow)
+#### [Emailosint](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Email-Account-Exposure-Review)
 **Purpose:** Investigates email addresses and usernames across platforms  
 **Outputs:** Breach history, social media accounts, security awareness assessment  
 **Use Cases:** Social engineering prep, breach verification  
@@ -66,7 +66,7 @@ This directory contains complete technical documentation for creating custom Age
 **Use Cases:** Credential exposure detection, pre-engagement OSINT  
 **Blocks:** 5 (2 web scraping, 2 LLM, 1 complete)
 
-#### [Breachchecker](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/BreachChecker-AgentFlow)
+#### [Breachchecker](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Breach-Exposure-Check-AgentFlow)
 **Purpose:** Checks domains/emails against known data breaches  
 **Outputs:** Breach history, exposed data types, risk analysis  
 **Use Cases:** Domain-wide breach assessment, credential exposure  
@@ -346,11 +346,11 @@ When modifying flows:
 ## Related Files
 - [../README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Artificial-Intelligence) - AI section index
 - [anything_llm_agentflows.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AnythingLLM-AgentFlow-Workflow-Examples) - Chained workflow examples using these flows
-- [flow-breacher_check.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/BreachChecker-AgentFlow) - Breach/credential leak checker flow
+- [flow-breacher_check.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Breach-Exposure-Check-AgentFlow) - Breach/credential leak checker flow
 - [flow-company_osint.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CompanyOSINT-AgentFlow) - Company OSINT automation flow
 - [flow-cve_lookup.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CVELookup-AgentFlow) - CVE research and analysis flow
 - [flow-domain_recon.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/DomainRecon-AgentFlow) - Domain reconnaissance flow
-- [flow-email_osint.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/EmailOSINT-AgentFlow) - Email OSINT investigation flow
+- [flow-email_osint.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Email-Account-Exposure-Review) - Email OSINT investigation flow
 - [flow-nmap_analyzer.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/NmapAnalyzer-AgentFlow) - Nmap output analysis flow
 - [flow-threat_intel.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ThreatIntelCheck-AgentFlow) - Threat intelligence lookup flow
 - [flow-vulnreport_gen.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/VulnReportGenerator-AgentFlow) - Vulnerability report generation flow
