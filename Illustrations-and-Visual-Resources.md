@@ -55,6 +55,13 @@ These original SVGs are embedded in the corresponding procedural chapter and dis
 | [OSINT Fraud Case Source Confidence](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/osint-fraud-investigation-source-confidence.svg) | [OSINT Investigation Procedures](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OSINT-Investigation-Procedures-Guide) | Registration is not geolocation; search output is not identity; reposts require provenance |
 | [Wardriving Field Quality & Acceptance](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/wardriving-field-quality-acceptance.svg) | [Wardriving Field Procedure](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wardriving-Field-Procedure-and-Acceptance-Checklist) | Calibration, passive behavior, GPS evidence, explicit STOP and per-case acceptance |
 
+## Live Forensics & SIEM Data-Flow Visuals
+
+| Diagram | Embedded Guide | Source-Checked Scope |
+|---|---|---|
+| [Graylog Ingest, Search & Metadata Roles](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/graylog-data-node-ingest-architecture.svg) | [Graylog SIEM Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Graylog-SIEM-Deployment-Guide) | Graylog inputs/processing, recommended Data Node or compatible self-managed backend and MongoDB metadata |
+| [Live Response Volatility & Evidence Gates](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/live-response-volatility-evidence-gates.svg) | [Live Response Collection](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Live-Response-Collection-Guide) | Case-dependent volatility, operational safety, original preservation and independent analysis |
+
 ## New Workflow & Evidence Visuals
 
 Original, accessible SVGs for workflow comprehension. They are **conceptual only**: none certify a specific deployment, vendor rule, collection interface, or completed lab exercise.
