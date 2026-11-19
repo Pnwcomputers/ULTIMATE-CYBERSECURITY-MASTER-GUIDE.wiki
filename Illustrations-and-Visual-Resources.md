@@ -626,6 +626,7 @@ Original conceptual decision map separating task intent, network-path choices, o
 | Diagram | Embedded guide |
 |---|---|
 | [Anonymity layering decision map](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/opsec-anonymity-layering-decisions.svg) | [Anonymity layering for OSINT and authorized engagements](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Anonymity-Layering-for-OSINT-and-Active-Engagements) |
+| [VPS tunnel health checks](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/opsec-vps-tunnel-health-checks.svg) | [Anonymity layering for OSINT and authorized engagements](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Anonymity-Layering-for-OSINT-and-Active-Engagements) | Separate listener, SSH, destination, and bypass checks |
 
 ## Whonix And Kicksecure USB Boundaries Visual
 
