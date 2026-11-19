@@ -62,6 +62,15 @@ These are editable SVG reference diagrams embedded within the relevant chapter. 
 | [UserLAnd Android Permission Boundary](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/userland-android-proot-capability-boundaries.svg) | [UserLAnd Linux on Android](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Userland-Linux-On-Android) | Distinguishes no-root Linux userspace tools from unavailable host kernel/raw-radio privileges |
 | [ETL Versus ELT Data Paths](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/etl-vs-elt-transform-privacy-and-replay.svg) | [ETL & ELT Pipeline Design](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ETL-and-ELT-Pipeline-Design) | Preload vs in-destination transforms, and why raw retention and security are independent choices |
 
+## AI Agent Lanes, Durable Handoffs & Data Execution Gates
+
+| Visual | Embedded Guide | Source-Aligned Concepts |
+|---|---|---|
+| [Multi-Agent Delegation & Review](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/ai-multi-agent-fanout-review-integration.svg) | [Multi-Agent Orchestration](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Multi-Agent-Orchestration-Delegation-and-Conflict-Resolution) | Scoped ownership, independent verification, final integrated test and human approval |
+| [Project Status, Evidence & Handoff](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/ai-project-status-evidence-handoff-flow.svg) | [AI Project & Agent Workflows](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Project-and-Agent-Workflows-Goals-Milestones-Lanes-and-Resuming-Work) | Charter rules, current decisions, reproducible evidence and explicit context reload |
+| [Orchestrator Logical Interval & Publish Gate](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/data-orchestrator-interval-dependency-publish-gates.svg) | [Data Workflow Orchestration](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Workflow-Orchestration) | DAG dependencies, source versions, ready/blocked states and consumer acceptance |
+| [API Ingestion Cursor, Retry & Reconciliation](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/api-file-ingest-cursor-retry-reconciliation.svg) | [API & File Ingestion](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/API-and-File-Ingestion) | Authenticated source contract, cursor semantics, rate-limit handling and exact batch evidence |
+
 ## Repository-Wide Audit & Evidence Diagram
 
 | Diagram | Embedded Guide | Scope |
