@@ -8,6 +8,17 @@ Return to [the main guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURIT
 
 This folder stores diagrams as shared assets. Embed them in the **topic guide where they clarify a specific procedure** rather than repeating the same figure across multiple unrelated README pages. Captions should identify a diagram as conceptual when it does not describe a validated PNWC deployment.
 
+## Honeypot, Streaming, Recovery & Authorization Illustrations
+
+These are editable SVG reference diagrams embedded within the relevant chapter. They distinguish source-supported architecture from unverified production operation.
+
+| Diagram | Where embedded | Why it belongs |
+|---|---|---|
+| [Wazuh Honeypot Telemetry Evidence Path](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/honeypot-wazuh-telemetry-evidence-path.svg) | [Wazuh Honeypot Integration](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Honeypot-Telemetry-in-Wazuh-OpenCanary-Cowrie-DIY-and-IoT) | Separate logs, agent collection, manager rules, index and analyst review |
+| [CDC Snapshot/Offset Replay Boundary](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/cdc-snapshot-offset-replay-boundary.svg) | [Streaming & Change Data Capture](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Streaming-and-Change-Data-Capture) | Explain coordinated snapshot handoff, source positions, tombstones and idempotent replay |
+| [RPO/RTO & Recovery Timeline](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/recovery-point-rpo-rto-replay-timeline.svg) | [Backup, Replay & Disaster Recovery](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Backup-Replay-and-Disaster-Recovery) | Distinguish trusted backup point, retained changes, restore time and verified cutover |
+| [Web Application Authorization Matrix](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/webapp-object-authorization-role-matrix.svg) | [Web Application Testing Methodology](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Web-Application-Penetration-Testing-Methodology) | Horizontal ownership checks, vertical privileges and server-side subject-object-action decisions |
+
 ## Repository-Wide Audit & Evidence Diagram
 
 | Diagram | Embedded Guide | Scope |
