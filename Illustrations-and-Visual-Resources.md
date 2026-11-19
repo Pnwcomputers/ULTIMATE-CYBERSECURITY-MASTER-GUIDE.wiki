@@ -36,6 +36,14 @@ These are editable SVG reference diagrams embedded within the relevant chapter. 
 | [Agent Ambiguous-Write Reconciliation](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/ai-agent-ambiguous-write-reconciliation.svg) | [AI Reliability & Failure Recovery](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Agent-Reliability-Idempotency-and-Failure-Recovery) | Durable state, verified outcome, uncertainty and safe retry with idempotency key |
 | [Pipeline Observability & Reconciliation](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/pipeline-observability-reconciliation-slo.svg) | [Pipeline Observability & Reliability](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Pipeline-Observability-and-Reliability) | Production/processing/consumer telemetry, reconciliation, actionable alerts and service objectives |
 
+## RF Measurement, Honeypot Deployment & OSINT Workstation Diagrams
+
+| Image | Embedded Guide | Source-Checked Boundary |
+|---|---|---|
+| [NanoVNA S11: Resonance & Match](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/nanovna-s11-resonance-vs-match.svg) | [NanoVNA Antenna Tuning & Matching](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/nanovna-05-Antenna-Tuning-and-Matching) | Calibrated reference plane, complex impedance and distinction between VSWR and radiation efficiency |
+| [T-Pot Hive, Sensor & Administration](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/tpot-hive-sensor-management-boundaries.svg) | [T-Pot Deployment](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/T-Pot-The-All-In-One-Multi-Honeypot-Platform) | Decoy ingress and local sensor logs, optional Hive aggregation, isolated management and community sharing |
+| [Tsurugi OSINT Image & Evidence Flow](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/tsurugi-osint-image-provenance-case-flow.svg) | [Tsurugi Linux OSINT Workstation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tsurugi-Linux-OSINT-Investigation-and-Workstation-Guide) | Official image, verified signed digest, isolated workstation, case-original evidence and reporting |
+
 ## Repository-Wide Audit & Evidence Diagram
 
 | Diagram | Embedded Guide | Scope |
