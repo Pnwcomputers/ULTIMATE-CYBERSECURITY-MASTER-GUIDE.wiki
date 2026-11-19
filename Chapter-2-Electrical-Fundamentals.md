@@ -256,7 +256,7 @@ Signal integrity problems can cause misleading captures, missed transitions, and
 - [Onity Locks (2012) — Service Interface Case Study](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Onity-Hotel-Lock-Physical-Interface-Research-2012) - Service-port trust boundaries and fleet remediation
 - [BusPirate.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bus-Pirate) - Implements the UART/SPI/I2C protocols described in this chapter
 - [HiLetgo.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HiLetgo-USB-Logic-Analyzer-Model-Dependent) - Logic analyzer for capturing the digital signals described in this chapter
-- [LA1010.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Innomaker-LA1010-USB-Logic-Analyzer) - Higher-speed logic analyzer for protocols requiring >24MHz capture rate
+- [LA1010.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/InnoMaker-LA1010-USB-Logic-Analyzer) - Higher-speed logic analyzer for protocols requiring >24MHz capture rate
 - [Chapter3.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Chapter-3-Fault-Injection-Attacks) - Fault injection: applies the power/voltage concepts from this chapter to attack scenarios
 - [Chapter4.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Chapter-4-Timing-and-Power-Analysis-Attacks) - Power analysis: extends the shunt measurement and oscilloscope techniques introduced here
 

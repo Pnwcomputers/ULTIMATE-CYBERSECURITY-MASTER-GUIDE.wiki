@@ -703,6 +703,14 @@ Original conceptual workflow. Device specifications, input limits, supported dri
 |---|---|
 | [Digital logic capture boundaries](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/digital-logic-capture-boundaries.svg) | [HiLetgo logic-analyzer guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HiLetgo-USB-Logic-Analyzer-Model-Dependent#capture-and-interpretation-boundaries) |
 
+## LA1010 Sampling Visual
+
+Manufacturer-published sampling limits by active-channel count. Use the detailed model specifications and current manual; the diagram is not a measured capture.
+
+| Diagram | Embedded guide |
+|---|---|
+| [LA1010 active-channel sample-rate tradeoff](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/la1010-active-channel-sample-rate.svg) | [LA1010 guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/InnoMaker-LA1010-USB-Logic-Analyzer#active-channel-tradeoff) |
+
 ---
 
 ## 📑 All Pages in Illustrations &amp; Visual Resources

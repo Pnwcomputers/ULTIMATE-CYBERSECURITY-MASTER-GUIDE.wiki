@@ -211,7 +211,7 @@ Detailed documentation, reference links, and step-by-step usage tutorials for sp
 | **[GreatFETone.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/GreatFET-One-with-Add-On-Boards)** | Extensible open-source hardware tool for logic analysis, I2C/SPI manipulation, and USB RE. |
 | **[JTAGulator.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/JTAGulator)** | Tool for systematic pinout discovery on authorized hardware; possible results depend on target design and enabled interfaces. |
 | **[BitPirate.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bit-Pirate)** | Serial interface bridge for embedded systems recon, fuzzing, and debugging. |
-| **[LA1010.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Innomaker-LA1010-USB-Logic-Analyzer)** | Setup and usage for the Innomaker LA1010 100MHz 16-channel USB Logic Analyzer. |
+| **[LA1010.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/InnoMaker-LA1010-USB-Logic-Analyzer)** | Setup and usage for the Innomaker LA1010 100MHz 16-channel USB Logic Analyzer. |
 | **[HiLetgo.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HiLetgo-USB-Logic-Analyzer-Model-Dependent)** | Setup and usage for the HiLetgo 24MHz 8-channel USB Logic Analyzer (Saleae clone). |
 | **[T48_TL866-3G.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/T48-TL866-3G-Universal-IC-Programmer)** | Programmer guide; supported parts, packages, voltages, and adapters depend on the exact [manufacturer device-list entry](https://www.xgecu.com/MiniPro/T48_List.txt). |
 
@@ -267,7 +267,7 @@ For ChipWhisperer examples, see the [capture API](https://chipwhisperer.readthed
 | Equipment | Recommended | Budget | Purpose |
 |-----------|-------------|--------|---------|
 | **[Oscilloscope](https://en.wikipedia.org/wiki/Oscilloscope)** | [Rigol DS1054Z](https://www.amazon.com/s?k=Rigol+DS1054Z) / [Siglent SDS1204X-E](https://www.amazon.com/s?k=Siglent+SDS1204X-E) | $350–$400 | Signal capture, power analysis, glitch verification |
-| **[Logic Analyzer](https://en.wikipedia.org/wiki/Logic_analyzer)** | [Innomaker LA1010](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Innomaker-LA1010-USB-Logic-Analyzer) / [HiLetgo](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HiLetgo-USB-Logic-Analyzer-Model-Dependent) / [DSLogic](https://www.amazon.com/s?k=DSLogic+Plus) | $10–$150 | Protocol decode (UART, SPI, I²C, JTAG) |
+| **[Logic Analyzer](https://en.wikipedia.org/wiki/Logic_analyzer)** | [Innomaker LA1010](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/InnoMaker-LA1010-USB-Logic-Analyzer) / [HiLetgo](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HiLetgo-USB-Logic-Analyzer-Model-Dependent) / [DSLogic](https://www.amazon.com/s?k=DSLogic+Plus) | $10–$150 | Protocol decode (UART, SPI, I²C, JTAG) |
 | **[Multimeter](https://en.wikipedia.org/wiki/Multimeter)** | [Any decent DMM](https://www.amazon.com/s?k=digital+multimeter) | $20–$50 | Voltage/continuity checks |
 | **[USB-UART Adapter](https://en.wikipedia.org/wiki/Universal_asynchronous_receiver-transmitter)** | [FTDI FT232R](https://www.amazon.com/s?k=FTDI+FT232RL+USB+to+TTL) / [CP2102](https://www.amazon.com/s?k=CP2102+USB+to+TTL) | $5–$15 | Serial console access |
 | **[JTAG/SWD Probe](https://en.wikipedia.org/wiki/JTAG)** | [J-Link EDU](https://www.segger.com/products/debug-probes/j-link/models/j-link-edu/) / [ST-LINK V2](https://www.amazon.com/s?k=ST-Link+V2) | $20–$70 | Debug interface access |
@@ -301,7 +301,7 @@ For ChipWhisperer examples, see the [capture API](https://chipwhisperer.readthed
 | [**Bus Pirate**](https://buspirate.com/) | Interactive multi-protocol interface tool | ~$35 | [BusPirate.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bus-Pirate) |
 | [**GreatFET One**](https://greatscottgadgets.com/greatfet/one/) | USB/Logic/Interface exploration | ~$100 | [GreatFETone.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/GreatFET-One-with-Add-On-Boards) |
 | [**T48 TL866-3G support list**](https://www.xgecu.com/MiniPro/T48_List.txt) | Programmer for listed ICs; verify package, voltage, and adapter | ~$65 | [T48_TL866-3G.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/T48-TL866-3G-Universal-IC-Programmer) |
-| [**LA1010 / HiLetgo**](https://www.amazon.com) | USB Logic Analyzers (100MHz / 24MHz) | $15–$50 | [LA1010.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Innomaker-LA1010-USB-Logic-Analyzer) & [HiLetgo.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HiLetgo-USB-Logic-Analyzer-Model-Dependent) |
+| [**LA1010 / HiLetgo**](https://www.amazon.com) | USB Logic Analyzers (100MHz / 24MHz) | $15–$50 | [LA1010.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/InnoMaker-LA1010-USB-Logic-Analyzer) & [HiLetgo.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HiLetgo-USB-Logic-Analyzer-Model-Dependent) |
 
 ### Software Tools
 
@@ -529,7 +529,7 @@ To contribute to the Hardware Hacking section:
 - [ESP32 Bit Pirate: Protocol Bench Setup](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ESP32-Bit-Pirate-Protocol-Bench-Setup)
 - [🦡 GreatFET One (with Add-On Boards)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/GreatFET-One-with-Add-On-Boards)
 - [🔎 HiLetgo USB Logic Analyzer (Model-Dependent)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HiLetgo-USB-Logic-Analyzer-Model-Dependent)
-- [🔍 Innomaker LA1010 USB Logic Analyzer](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Innomaker-LA1010-USB-Logic-Analyzer)
+- [🔍 InnoMaker LA1010 USB Logic Analyzer](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/InnoMaker-LA1010-USB-Logic-Analyzer)
 - [🕷️ JTAGulator](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/JTAGulator)
 - [M5StickC Plus2 — HackStarterPack lab integration](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/M5StickC-Plus2-HackStarterPack-lab-integration)
 - [Pico-Ducky: Safe USB HID Setup &amp; Validation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Pico-Ducky-Safe-USB-HID-Setup-and-Validation)

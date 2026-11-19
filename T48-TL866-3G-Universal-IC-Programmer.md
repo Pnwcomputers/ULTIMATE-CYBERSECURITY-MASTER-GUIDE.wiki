@@ -49,7 +49,7 @@ The T48 (TL866-3G) is a universal device programmer supporting over 31,000 ICs. 
 ## Related Files
 - [README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hardware-Hacking) - HardwareHacking section index: all tools and chapter guide
 - [BusPirate.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bus-Pirate) - In-circuit SPI flash dumping alternative (no desoldering required); use T48 when in-circuit fails
-- [LA1010.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Innomaker-LA1010-USB-Logic-Analyzer) - Logic analyzer to verify SPI signals when using in-circuit test clips before committing to desoldering
+- [LA1010.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/InnoMaker-LA1010-USB-Logic-Analyzer) - Logic analyzer to verify SPI signals when using in-circuit test clips before committing to desoldering
 - [Chapter1.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Chapter-1-Threat-Modeling-for-Hardware-Security) - Threat modeling: chip-level firmware extraction is a primary physical security concern
 - [Chapter2.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Chapter-2-Electrical-Fundamentals) - Electrical fundamentals: SPI flash chip types, VCC levels, and pin orientation (Pin 1 identification)
 
