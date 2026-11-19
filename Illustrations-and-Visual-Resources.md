@@ -53,6 +53,15 @@ These are editable SVG reference diagrams embedded within the relevant chapter. 
 | [NanoVNA S11/S21 Calibration Planes](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/nanovna-s11-s21-calibration-plane.svg) | [NanoVNA Calibration & Reference Planes](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/nanovna-03-Calibration-and-Reference-Planes) | OPEN/SHORT/LOAD on S11 plane and separate instrument-specific S21 calibration |
 | [DIY HTTP Decoy JSONL → Wazuh](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/diy-http-honeypot-jsonl-wazuh-safe-path.svg) | [Minimal HTTP Honeypot Lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/DIY-Minimal-HTTP-Honeypot-Raspberry-Pi-VM-and-Mini-PC) | Lab-only request metadata capture, 404 response, JSONL localfile and optional Wazuh forwarding |
 
+## Elastic, Flight Software, Mobile Linux & ETL/ELT Diagrams
+
+| Image | Embedded Guide | Verified Learning Objective |
+|---|---|---|
+| [Elastic Ingest, Index & Kibana](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/elastic-stack-log-ingest-index-search.svg) | [Elastic Stack SIEM](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ELK-Stack-SIEM-Deployment-Guide) | Shows optional Logstash versus direct shipping, Elasticsearch processing, Kibana investigation and evidence validation |
+| [Space Flight Software Layers](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/spaceflight-fsw-cfs-security-layers.svg) | [Space Security: Flight Software](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Part-III-The-Space-Segment) | NASA cFS-like mission app, executive, OS abstraction, BSP/driver and onboard hardware boundary |
+| [UserLAnd Android Permission Boundary](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/userland-android-proot-capability-boundaries.svg) | [UserLAnd Linux on Android](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Userland-Linux-On-Android) | Distinguishes no-root Linux userspace tools from unavailable host kernel/raw-radio privileges |
+| [ETL Versus ELT Data Paths](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/etl-vs-elt-transform-privacy-and-replay.svg) | [ETL & ELT Pipeline Design](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ETL-and-ELT-Pipeline-Design) | Preload vs in-destination transforms, and why raw retention and security are independent choices |
+
 ## Repository-Wide Audit & Evidence Diagram
 
 | Diagram | Embedded Guide | Scope |
