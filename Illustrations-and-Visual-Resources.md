@@ -711,6 +711,14 @@ Manufacturer-published sampling limits by active-channel count. Use the detailed
 |---|---|
 | [LA1010 active-channel sample-rate tradeoff](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/la1010-active-channel-sample-rate.svg) | [LA1010 guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/InnoMaker-LA1010-USB-Logic-Analyzer#active-channel-tradeoff) |
 
+## Mobile TLS Proxy Trust Visual
+
+Original conceptual comparison of Android and iOS trust gates for a controlled HTTPS proxy test. CA installation, platform trust, app-specific trust, and pinning are separate checks.
+
+| Diagram | Embedded guide |
+|---|---|
+| [Mobile TLS proxy trust path](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/mobile-tls-proxy-trust-path.svg) | [Mobile guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Mobile#-mobile-https-proxy-trust-flow) |
+
 ---
 
 ## 📑 All Pages in Illustrations &amp; Visual Resources
