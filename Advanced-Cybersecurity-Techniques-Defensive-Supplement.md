@@ -196,7 +196,7 @@ For web applications:
 ## Related Files
 
 - [README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) — repository index
-- [advanced_techniques_part2.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Advanced-Cybersecurity-Techniques-Part-2) — exploit-development concepts; use isolated training environments
+- [advanced_techniques_part2.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Advanced-Cybersecurity-Techniques-Memory-Identity-Mobile-and-Web-Defense) — exploit-development concepts; use isolated training environments
 - [Tradecraft/active-directory.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Active-Directory-Attacks-and-Defense-Deep-Dive) — Active Directory security
 - [Tradecraft/c2-frameworks.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/C2-Frameworks-Deep-Dive) — command-and-control detection and defense
 - [LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice) — legal and responsible-use notice

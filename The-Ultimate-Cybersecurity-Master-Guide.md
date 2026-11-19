@@ -791,7 +791,7 @@ run -j
 
 > [!NOTE]
 > **Canonical reference:** in-depth exploit development lives in
-> [advanced_techniques_part2.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Advanced-Cybersecurity-Techniques-Part-2#buffer-overflow-exploitation).
+> [advanced_techniques_part2.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Advanced-Cybersecurity-Techniques-Memory-Identity-Mobile-and-Web-Defense#memory-safety-and-secure-builds).
 > Keep major updates there; this section is a foundational summary.
 
 ### Stack Buffer Overflow Basics
@@ -1026,7 +1026,7 @@ aws ec2 describe-instances
 > [!NOTE]
 > **Canonical reference:** the dedicated mobile section is [Mobile/](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Mobile);
 > deeper mobile pentesting is in
-> [advanced_techniques_part2.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Advanced-Cybersecurity-Techniques-Part-2#mobile-device-penetration-testing).
+> [advanced_techniques_part2.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Advanced-Cybersecurity-Techniques-Memory-Identity-Mobile-and-Web-Defense#mobile-application-security).
 > This section is a foundational summary.
 
 ### Android Security Testing
