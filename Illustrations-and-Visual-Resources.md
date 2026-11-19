@@ -687,6 +687,14 @@ Original conceptual wiring map. Pin labels depend on hardware revision and adapt
 |---|---|
 | [Bus Pirate SPI signal mapping](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/buspirate-spi-signal-mapping.svg) | [Bus Pirate guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bus-Pirate#conceptual-spi-wiring) |
 
+## JTAGulator Discovery Visual
+
+Original conceptual process map. It separates target power from VADJ level translation and treats scan output as a candidate requiring validation.
+
+| Diagram | Embedded guide |
+|---|---|
+| [JTAGulator discovery and validation flow](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/jtagulator-discovery-validation-flow.svg) | [JTAGulator guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/JTAGulator#discovery-and-validation-flow) |
+
 ---
 
 ## 📑 All Pages in Illustrations &amp; Visual Resources
