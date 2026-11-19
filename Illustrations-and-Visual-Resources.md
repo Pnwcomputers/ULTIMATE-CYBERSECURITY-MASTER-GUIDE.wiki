@@ -94,6 +94,15 @@ These original accessible diagrams are embedded in their canonical chapters and 
 | [ESP32-C5 Normal, Node & Core](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/esp32-c5-wardriver-normal-node-core.svg) | [ESP32-C5 Wardriver](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ESP32-C5-Wardriver-Setup-Modes-and-Log-Validation) | Device roles, GNSS/SD logging, Node observations and Core aggregation |
 | [Hardware Bench Diagnostic & Write Safety](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/hardware-bench-inventory-stress-storage-safety.svg) | [Manjaro Intel Hardware Test Bench](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Manjaro-Linux-Dedicated-Hardware-Testing-and-Benchmarking-PC-Intel-CPU) | Baseline, telemetry, bounded stress, write-test permission and reproducible results |
 
+## VoIP Call Paths, Linux Privilege Risk, Arduino IDE & Threat Intelligence
+
+| New Diagram | Embedded Guide | Fact-Checked Scope |
+|---|---|---|
+| [SIP Signaling vs RTP Media](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/voip-sip-signaling-vs-rtp-media-security.svg) | [VoIP Assessment Checklist](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/VoIP-Checklist) | Asterisk TLS-protected signaling versus separately negotiated SRTP media and PBX/SBC routing |
+| [Linux Privilege & Vendor Patch Triage](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/linux-privilege-risk-and-vendor-patch-triage.svg) | [Linux Privilege Escalation Checklist](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Linux-Privilege-Escalation) | Versioned vendor CVEs, distro backports, effective sudo/SUID/cron checks and safe remediation |
+| [Arduino Board, Port & Bootloader Diagnostics](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/arduino-ide-board-port-bootloader-diagnostics.svg) | [Arduino IDE Multi-Platform Setup](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Arduino-IDE-Multi-Platform-Setup-Guide) | Installed board core, physical USB interface and upload protocol must be diagnosed separately |
+| [OSINT/CTI Source Quality to Detection](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/osint-cti-source-quality-to-detection.svg) | [OSINT & Threat Intelligence Deep Dive](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OSINT-and-Threat-Intelligence-A-Deep-Dive) | Source provenance, corroboration, time-sensitive IOCs, behavior mapping and detected-outcome evidence |
+
 ## Repository-Wide Audit & Evidence Diagram
 
 | Diagram | Embedded Guide | Scope |
