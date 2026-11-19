@@ -82,6 +82,18 @@ These are editable SVG reference diagrams embedded within the relevant chapter. 
 | [Social Account Source Provenance](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/social-osint-account-provenance-verification.svg) | [Social Media OSINT](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Social-Media-OSINT) | Matching handles and profile images are leads until independently corroborated |
 | [uConsole CM5 Display Recovery](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/uconsole-cm5-display-diagnostic-recovery.svg) | [CM5 Display Recovery](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/uConsole-CM5-Rotated-Screen-and-Blank-Desktop-Recovery) | Exact image, session versus rotation diagnosis, package side effects and hardware validation |
 
+## Network Monitoring, Locksport, WPA Evidence, C5 Wardriving & Hardware Test Bench
+
+These original accessible diagrams are embedded in their canonical chapters and include explicit limitations on capture modes, physical measurements, protocol scope or test evidence.
+
+| Image | Embedded Guide | Visual Purpose |
+|---|---|---|
+| [Network Sensor Placement & Evidence](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/network-detection-sensor-coverage-and-evidence.svg) | [Network Detection & Packet Analysis](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Detection-and-Packet-Analysis-Deep-Dive) | WAN/DMZ/east-west vantage points, packet acquisition, Zeek/Suricata processing, SIEM validation |
+| [Pin-Tumbler Shear Line Cutaway](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/locksport-pin-tumbler-shear-line.svg) | [Locksport Mechanical Fundamentals](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Locksport) | Side-by-side locked/appropriately keyed pin-stack alignment |
+| [WPA-PBKDF2 PMKID/EAPOL Audit Boundaries](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/wpa-pmkid-eapol-hc22000-protocol-boundaries.svg) | [HCXTools & Hashcat Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HCXTools-and-Hashcat-Cheat-Sheet) | RF active/passive mode gates, original PCAPNG, offline conversion and Hashcat 22000 applicability |
+| [ESP32-C5 Normal, Node & Core](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/esp32-c5-wardriver-normal-node-core.svg) | [ESP32-C5 Wardriver](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ESP32-C5-Wardriver-Setup-Modes-and-Log-Validation) | Device roles, GNSS/SD logging, Node observations and Core aggregation |
+| [Hardware Bench Diagnostic & Write Safety](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/hardware-bench-inventory-stress-storage-safety.svg) | [Manjaro Intel Hardware Test Bench](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Manjaro-Linux-Dedicated-Hardware-Testing-and-Benchmarking-PC-Intel-CPU) | Baseline, telemetry, bounded stress, write-test permission and reproducible results |
+
 ## Repository-Wide Audit & Evidence Diagram
 
 | Diagram | Embedded Guide | Scope |
