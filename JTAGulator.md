@@ -61,7 +61,7 @@ Use only on a target you own or have written authorization to assess. This examp
 - [README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hardware-Hacking) - HardwareHacking section index and chapter guide
 - [BusPirate.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bus-Pirate) - USB serial protocol tool; not a JTAG debugger
 - [BitPirate.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bit-Pirate) - UART adapter guidance for a separately confirmed serial console
-- [HiLetgo.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HiLetgo-24MHz-8CH-USB-Logic-Analyzer) - Logic analyzer reference for observing digital signals
+- [HiLetgo.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HiLetgo-USB-Logic-Analyzer-Model-Dependent) - Logic analyzer reference for observing digital signals
 - [Chapter1.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Chapter-1-Threat-Modeling-for-Hardware-Security) - Threat modeling for physical and debug-interface access
 - [Chapter2.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Chapter-2-Electrical-Fundamentals) - Electrical fundamentals, logic levels, and interface basics
 

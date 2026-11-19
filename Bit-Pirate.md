@@ -60,7 +60,7 @@ The starred [ESP32 Bit Pirate firmware](https://github.com/geo-tp/ESP32-Bit-Pira
 - [README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hardware-Hacking) - HardwareHacking section index: all tools and chapter guide
 - [BusPirate.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bus-Pirate) - More capable multi-protocol tool (SPI/I2C/UART/JTAG) when UART access alone isn't enough
 - [JTAGulator.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/JTAGulator) - Identifies which pins are UART/JTAG before connecting a Bit Pirate or Bus Pirate
-- [HiLetgo.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HiLetgo-24MHz-8CH-USB-Logic-Analyzer) - Logic analyzer to verify TX/RX signals and identify baud rate before connecting
+- [HiLetgo.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HiLetgo-USB-Logic-Analyzer-Model-Dependent) - Logic analyzer to verify TX/RX signals and identify baud rate before connecting
 - [Chapter2.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Chapter-2-Electrical-Fundamentals) - Electrical fundamentals: UART signal levels, voltage compatibility, and baud rate concepts
 
 ---

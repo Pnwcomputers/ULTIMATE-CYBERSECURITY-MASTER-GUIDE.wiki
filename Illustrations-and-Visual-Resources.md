@@ -695,6 +695,14 @@ Original conceptual process map. It separates target power from VADJ level trans
 |---|---|
 | [JTAGulator discovery and validation flow](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/jtagulator-discovery-validation-flow.svg) | [JTAGulator guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/JTAGulator#discovery-and-validation-flow) |
 
+## Digital Logic Capture Visual
+
+Original conceptual workflow. Device specifications, input limits, supported drivers, capture rates, and thresholds vary by hardware; decoded protocol annotations depend on configuration.
+
+| Diagram | Embedded guide |
+|---|---|
+| [Digital logic capture boundaries](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/digital-logic-capture-boundaries.svg) | [HiLetgo logic-analyzer guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HiLetgo-USB-Logic-Analyzer-Model-Dependent#capture-and-interpretation-boundaries) |
+
 ---
 
 ## 📑 All Pages in Illustrations &amp; Visual Resources

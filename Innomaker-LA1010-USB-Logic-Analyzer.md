@@ -49,7 +49,7 @@ The Innomaker LA1010 is a high-performance USB logic analyzer with up to 100MHz 
 
 ## Related Files
 - [README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hardware-Hacking) - HardwareHacking section index: all tools and chapter guide
-- [HiLetgo.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HiLetgo-24MHz-8CH-USB-Logic-Analyzer) - Alternative logic analyzer (24MHz/8ch, sigrok/PulseView); use LA1010 for higher-speed or more-channel captures
+- [HiLetgo.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HiLetgo-USB-Logic-Analyzer-Model-Dependent) - Alternative logic analyzer (24MHz/8ch, sigrok/PulseView); use LA1010 for higher-speed or more-channel captures
 - [BusPirate.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bus-Pirate) - Verify Bus Pirate SPI/I2C transactions by simultaneously probing the same pins with LA1010
 - [Chapter2.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Chapter-2-Electrical-Fundamentals) - Electrical fundamentals: SPI/I2C protocol timing and sampling rate requirements explained
 
