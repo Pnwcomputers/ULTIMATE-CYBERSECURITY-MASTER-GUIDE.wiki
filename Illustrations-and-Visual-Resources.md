@@ -44,6 +44,17 @@ New original technical reference diagrams appear **inside their canonical guides
 | [Portable Cyberdeck Device Roles & Artifacts](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/cyberdeck-portable-device-roles-and-artifacts.svg) | [Cyberdeck Portable Wireless Field Devices](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Portable-Wireless-and-Field-Device-Operations-for-the-PNWC-Cyberdeck) | Flipper external Marauder, standalone boards, alternate Plus2 firmware and separate Pineapple interface |
 | [Virtual Lab Network Isolation Paths](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/homelab-virtual-network-isolation-paths.svg) | [Complete Homelab Setup](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Penetration-Testing-Home-Lab-Guide) | Virtual internal versus host-only and routed networks; host access, egress and production-risk boundaries |
 
+## AI Project Operations, OSINT Investigations & Wireless Survey Quality
+
+These original SVGs are embedded in the corresponding procedural chapter and distinguish planned actions from completed, observed or independently accepted outcomes.
+
+| Diagram | Embedded Guide | Technical Boundary |
+|---|---|---|
+| [AI Notes, Hooks & Evidence](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/ai-notes-hooks-evidence-boundaries.svg) | [Notes, Memory, Hooks & Automation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Notes-Memory-Hooks-and-Automation-in-AI-Projects) | Reference context cannot execute; host events require permissions and independent result checks |
+| [AI Milestone Independent Acceptance](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/ai-milestone-independent-acceptance-gate.svg) | [Milestones & Acceptance Criteria](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Project-Milestones-Acceptance-Criteria-and-Evidence-Driven-Progress) | Tasks and commits are not accepted outcomes without real test evidence and review |
+| [OSINT Fraud Case Source Confidence](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/osint-fraud-investigation-source-confidence.svg) | [OSINT Investigation Procedures](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OSINT-Investigation-Procedures-Guide) | Registration is not geolocation; search output is not identity; reposts require provenance |
+| [Wardriving Field Quality & Acceptance](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/wardriving-field-quality-acceptance.svg) | [Wardriving Field Procedure](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wardriving-Field-Procedure-and-Acceptance-Checklist) | Calibration, passive behavior, GPS evidence, explicit STOP and per-case acceptance |
+
 ## New Workflow & Evidence Visuals
 
 Original, accessible SVGs for workflow comprehension. They are **conceptual only**: none certify a specific deployment, vendor rule, collection interface, or completed lab exercise.
