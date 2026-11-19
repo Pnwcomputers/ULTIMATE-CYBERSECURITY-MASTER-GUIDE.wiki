@@ -719,6 +719,14 @@ Original conceptual comparison of Android and iOS trust gates for a controlled H
 |---|---|
 | [Mobile TLS proxy trust path](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/mobile-tls-proxy-trust-path.svg) | [Mobile guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Mobile#-mobile-https-proxy-trust-flow) |
 
+## ETL Reconciliation Visual
+
+Original conceptual flow separating extraction and transactional checkpoints from post-commit validation. The diagram distinguishes key-coverage checks from optional row-content comparison and shows the bounded-lateness limitation of a fixed overlap window.
+
+| Diagram | Embedded guide |
+|---|---|
+| [ETL key-coverage reconciliation flow](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/etl-key-coverage-reconciliation-flow.svg) | [Incremental ETL/ELT pipeline design](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ETL-and-ELT-Pipeline-Design#8-reconciliation) |
+
 ---
 
 ## 📑 All Pages in Illustrations &amp; Visual Resources
