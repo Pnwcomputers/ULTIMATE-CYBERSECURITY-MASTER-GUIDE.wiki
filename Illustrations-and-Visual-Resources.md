@@ -19,6 +19,14 @@ These are editable SVG reference diagrams embedded within the relevant chapter. 
 | [RPO/RTO & Recovery Timeline](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/recovery-point-rpo-rto-replay-timeline.svg) | [Backup, Replay & Disaster Recovery](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Backup-Replay-and-Disaster-Recovery) | Distinguish trusted backup point, retained changes, restore time and verified cutover |
 | [Web Application Authorization Matrix](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/webapp-object-authorization-role-matrix.svg) | [Web Application Testing Methodology](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Web-Application-Penetration-Testing-Methodology) | Horizontal ownership checks, vertical privileges and server-side subject-object-action decisions |
 
+## Proxmox Honeynet, Endpoint Telemetry & Lineage Diagrams
+
+| Diagram | Embedded Guide | Why It Helps |
+|---|---|---|
+| [Proxmox Honeynet Trust Zones](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/proxmox-honeynet-vm-trust-boundaries.svg) | [Proxmox VM Honeynet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Proxmox-VM-Honeynet-Isolation-Decoys-and-Wazuh) | Shows restricted decoy ingress, agent telemetry path and protected management plane |
+| [osquery Interactive vs Scheduled Results](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/osquery-interactive-scheduled-siem-flow.svg) | [Linux osquery Deployment](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Osquery-Deployment-Guide) | Differentiates interactive snapshots, scheduled differential results, logger and SIEM visibility |
+| [Dataset / Job / Run Lineage & Access](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/data-lineage-job-run-access-boundaries.svg) | [Data Governance & Lineage](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Data-Governance-Lineage-and-Access) | Multi-input transformations, run provenance, restricted outputs and controls outside graph |
+
 ## Repository-Wide Audit & Evidence Diagram
 
 | Diagram | Embedded Guide | Scope |
