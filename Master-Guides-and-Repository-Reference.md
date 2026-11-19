@@ -7,7 +7,7 @@ Every guide in **Master Guides &amp; Repository Reference**, one page each.
 ## 📑 All Pages in Master Guides &amp; Repository Reference
 
 - [Advanced Cybersecurity Techniques - Part 2](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Advanced-Cybersecurity-Techniques-Part-2)
-- [Advanced Cybersecurity Techniques - Professional Supplement](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Advanced-Cybersecurity-Techniques-Professional-Supplement)
+- [Advanced Cybersecurity Techniques: Defensive Supplement](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Advanced-Cybersecurity-Techniques-Defensive-Supplement)
 - [Cybersecurity Comprehensive Cliff Notes](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cybersecurity-Comprehensive-Cliff-Notes)
 - [ENHANCED CYBERSECURITY MASTER GUIDE](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ENHANCED-CYBERSECURITY-MASTER-GUIDE)
 - [FIRMWARE &amp; HARDWARE COMPATIBILITY CHART](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/FIRMWARE-and-HARDWARE-COMPATIBILITY-CHART)

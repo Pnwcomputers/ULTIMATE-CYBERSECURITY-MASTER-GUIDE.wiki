@@ -35,7 +35,7 @@ Choose your goal, follow the linked guides, and return here for the next stage. 
 | **Preparing for OSCP** | [Ultimate Master Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-Ultimate-Cybersecurity-Master-Guide) + [Enhanced Master Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ENHANCED-CYBERSECURITY-MASTER-GUIDE) + [Advanced Techniques Part 2](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Advanced-Cybersecurity-Techniques-Part-2) (Buffer Overflows; CRITICAL) + [Playbooks](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cybersecurity-Operational-Playbooks) |
 | **Professional Pentester** | [Pentoo Linux workstation and assessment workflow](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Pentoo-Linux-Installation-and-Penetration-Testing-Field-Guide) + [Network Audit Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/WIRELESS-and-NETWORK-SECURITY-AUDIT-PLAYBOOK) + the other master guides as reference |
 | **OSINT Investigator** | [OSINT Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OSINT-Open-Source-Intelligence-Basic-General-Guide) + [Tradecraft/OSINT Threat Intel](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OSINT-and-Threat-Intelligence-A-Deep-Dive) |
-| **Red Team Operator** | [Tradecraft](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tradecraft) + [Advanced Techniques](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Advanced-Cybersecurity-Techniques-Professional-Supplement) + [Scripts](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Scripts) |
+| **Red Team Operator** | [Tradecraft](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tradecraft) + [Advanced Techniques](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Advanced-Cybersecurity-Techniques-Defensive-Supplement) + [Scripts](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Scripts) |
 | **Using AI for research, coding or longer projects** | [Practical AI Usage](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Practical-AI-Usage-and-Interaction-Guide) → [Agent/Project Lanes and Resume](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Project-and-Agent-Workflows-Goals-Milestones-Lanes-and-Resuming-Work) → [Independent Verification and AI Audits](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Fact-Checking-Independent-Verification-and-AI-Agent-Audits) → [Projects, Notebooks and Plugins](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Projects-Notebooks-GPTs-Plugins-and-Reusable-Assistants). |
 | **AI / LLM Security** | [Specialized Topics Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SPECIALIZED-TOPICS-GUIDE) (Part I) + [AI Resources](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Artificial-Intelligence) |
 
@@ -133,7 +133,7 @@ Choose your goal, follow the linked guides, and return here for the next stage. 
 
 | Guide | Description |
 |-------|-------------|
-| **[Advanced Cybersecurity Techniques - Part 1](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Advanced-Cybersecurity-Techniques-Professional-Supplement)** | Advanced Metasploit, cloud pentesting, lateral movement, pivoting |
+| **[Advanced Cybersecurity Techniques - Part 1](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Advanced-Cybersecurity-Techniques-Defensive-Supplement)** | Advanced Metasploit, cloud pentesting, lateral movement, pivoting |
 | **[Advanced Cybersecurity Techniques - Part 2](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Advanced-Cybersecurity-Techniques-Part-2)** | Exploit development, buffer overflows, shellcode, custom payloads |
 
 ---
@@ -186,7 +186,7 @@ Choose your goal, follow the linked guides, and return here for the next stage. 
 | 2 | [Enhanced Master Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ENHANCED-CYBERSECURITY-MASTER-GUIDE); Operational context |
 | 3 | [Tradecraft](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tradecraft); AD, C2, evasion, LOLBins |
 | 4 | [Operational Playbooks](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cybersecurity-Operational-Playbooks); Field procedures |
-| 5 | [Advanced Techniques; Part 1](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Advanced-Cybersecurity-Techniques-Professional-Supplement) |
+| 5 | [Advanced Techniques; Part 1](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Advanced-Cybersecurity-Techniques-Defensive-Supplement) |
 | 6 | [Advanced Techniques; Part 2](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Advanced-Cybersecurity-Techniques-Part-2) |
 | 7 | [Scripts](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Scripts); Automate everything |
 | 8 | Use entire repo as daily reference |
@@ -217,7 +217,7 @@ Choose your goal, follow the linked guides, and return here for the next stage. 
 |---|---|
 | 1 | [Ultimate Master Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-Ultimate-Cybersecurity-Master-Guide); Part IV (Exploitation) |
 | 2 | [Tradecraft](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tradecraft); AD attacks, C2 frameworks, AV/EDR evasion, LOLBins |
-| 3 | [Advanced Techniques; Part 1 & 2](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Advanced-Cybersecurity-Techniques-Professional-Supplement) |
+| 3 | [Advanced Techniques; Part 1 & 2](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Advanced-Cybersecurity-Techniques-Defensive-Supplement) |
 | 4 | [OPSEC](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Operations-Security-OPSEC); Stay invisible |
 | 5 | [Scripts](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Scripts); Offensive automation |
 

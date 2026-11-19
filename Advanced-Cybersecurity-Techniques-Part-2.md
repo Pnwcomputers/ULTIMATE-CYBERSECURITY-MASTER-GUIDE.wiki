@@ -27,7 +27,7 @@
 "Advanced Techniques - Part 2": low-level exploit development content (memory layout, buffer overflows, SEH overwrites, mobile pentesting, AV evasion) sourced from Georgia Weidman's *Penetration Testing* and Metasploit 2E - the OSCP-critical material the core master guides don't cover at this depth.
 
 ## ⚙️ Function
-7 sections progressing from exploit-dev fundamentals (memory/registers) through buffer overflows, SEH overwrites, mobile pentesting, advanced password attacks, AV evasion, and advanced web app attacks. Differs from [advanced_techniques_supplement.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Advanced-Cybersecurity-Techniques-Professional-Supplement) (Part 1), which is tooling/automation-focused (Metasploit scripting, cloud, IoT) rather than low-level exploit-development-focused.
+7 sections progressing from exploit-dev fundamentals (memory/registers) through buffer overflows, SEH overwrites, mobile pentesting, advanced password attacks, AV evasion, and advanced web app attacks. Differs from [advanced_techniques_supplement.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Advanced-Cybersecurity-Techniques-Defensive-Supplement) (Part 1), which is tooling/automation-focused (Metasploit scripting, cloud, IoT) rather than low-level exploit-development-focused.
 
 ## 🏆 Goal
 A reader can write a working buffer-overflow exploit from scratch (bad-char analysis through EIP control through shellcode execution) using only this file - the single most OSCP-critical skill this repository documents.
@@ -1300,7 +1300,7 @@ int main(int argc, char **argv) {
 
 ## Related Files
 - [README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) - Repo index
-- [advanced_techniques_supplement.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Advanced-Cybersecurity-Techniques-Professional-Supplement) - Part 1: Metasploit, cloud, lateral movement
+- [advanced_techniques_supplement.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Advanced-Cybersecurity-Techniques-Defensive-Supplement) - Part 1: Metasploit, cloud, lateral movement
 - [ultimate_cybersecurity_master_guide.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-Ultimate-Cybersecurity-Master-Guide) - Foundational context
 - [Tradecraft/av-edr-evasion.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AV-EDR-Evasion-Detection-and-Defense-Deep-Dive) - Using custom payloads for AV/EDR evasion
 
