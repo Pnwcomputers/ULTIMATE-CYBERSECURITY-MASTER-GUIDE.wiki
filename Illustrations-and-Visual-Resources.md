@@ -652,6 +652,15 @@ Original conceptual evidence flow for authorized, controlled assessments. It doe
 |---|---|
 | [Fault-injection evaluation evidence flow](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/fault-injection-evaluation-flow.svg) | [Fault Injection Attacks](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Chapter-3-Fault-Injection-Attacks#concept) |
 
+
+## Side-Channel Evidence Visual
+
+Original conceptual analysis flow separating physical observation, leakage modeling, statistical analysis, and independent validation. It does not represent a measured trace or proven key recovery.
+
+| Diagram | Embedded guide |
+|---|---|
+| [Side-channel evidence analysis](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/side-channel-evidence-analysis.svg) | [Timing and Power Analysis](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Chapter-4-Timing-and-Power-Analysis-Attacks#introduction-to-side-channel-analysis) |
+
 ---
 
 ## 📑 All Pages in Illustrations &amp; Visual Resources
