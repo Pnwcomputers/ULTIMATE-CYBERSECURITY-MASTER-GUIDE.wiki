@@ -385,6 +385,10 @@ Reviewed `Cryptography/Classical/mary-queen-of-scots.md` against the National Ar
 
 Reviewed `Cryptography/Classical/deciphering-workbook.md` as a focused workflow and example pass. Manually checked the displayed Caesar/affine, transposition, Vigenère, Hill, and reused-pad examples; no arithmetic or explanation errors were found. Added a Mermaid overview that branches between representation decoding and cipher analysis, then carries known-key and unknown-key paths through full-text consistency and uncertainty reporting. No solver or toolkit code was run. The diagram is an overview of the existing numbered method, not a claim of automatic detection or unique recovery.
 
+## Classical Cipher Reference Review — 2026-11-20
+
+Reviewed `Cryptography/Classical/ciphers.md` as a focused historical-claim and explanation pass. Added a CIA Museum reference for the Vietnam POW tap-code statement, and removed an over-specific Washington–Moscow hotline/courier example that lacked a primary source in the cited account; the key-distribution explanation now states the operational constraint directly. The existing cipher-family diagram already covers the distinctions discussed, so no additional visual was needed. Rechecked the displayed cipher table, transposition examples, Playfair example, Vigenère calculation, and OTP reuse equations; no errors were found. No cipher tool was run. No tests were run. Source: [CIA Museum, The Coded Ceiling](https://www.cia.gov/legacy/museum/exhibit/the-coded-ceiling/).
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
