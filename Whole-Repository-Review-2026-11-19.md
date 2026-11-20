@@ -141,6 +141,11 @@ The AnythingLLM Nmap Analyzer mixed scan observations with unverified CVE claims
 
 Added an accessible conceptual flow diagram to the AnythingLLM breach exposure check. The figure highlights documented consent or verified-domain authorization, metadata-only results, data minimization, limits on what a match or no-match means, and account-owner actions. Updated the summarization prompt to treat API response fields as untrusted data and ignore embedded instructions. The guide already included scope, privacy, credential-safety, and HIBP source references; no credentials were tested or breach lookups performed.
 
+
+## Email Account Exposure Review authorization boundary — 2026-11-20
+
+Reused the HIBP metadata privacy workflow figure in the related email-account guide rather than creating a duplicate. Clarified that consent or written scope must be checked outside the AgentFlow because model input and API calls do not establish authorization; removed the example's authorization prompt field; added an instruction to treat API response fields as untrusted data. No real addresses were queried.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
