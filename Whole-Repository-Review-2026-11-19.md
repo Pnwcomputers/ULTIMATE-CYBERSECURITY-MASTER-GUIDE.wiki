@@ -146,6 +146,11 @@ Added an accessible conceptual flow diagram to the AnythingLLM breach exposure c
 
 Reused the HIBP metadata privacy workflow figure in the related email-account guide rather than creating a duplicate. Clarified that consent or written scope must be checked outside the AgentFlow because model input and API calls do not establish authorization; removed the example's authorization prompt field; added an instruction to treat API response fields as untrusted data. No real addresses were queried.
 
+
+## CompanyOSINT scope and source verification — 2026-11-20
+
+Replaced LinkedIn scraping and employee/email-format profiling with authorized, organization-level public-source review. Removed misleading claims that technology discovery establishes vulnerabilities; added provenance, source freshness, untrusted-input handling, secret-value minimization, and separate human scope confirmation. Added an accessible source-confidence diagram and official GitHub Code Search, rate-limit, and secret-scanning references. No systems were scanned and no credentials were searched or tested.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)

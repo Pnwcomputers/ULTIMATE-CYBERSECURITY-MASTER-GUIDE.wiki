@@ -85,6 +85,12 @@ These are editable SVG reference diagrams embedded within the relevant chapter. 
 |---|---|---|
 | [HIBP metadata privacy workflow](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/hibp-breach-metadata-privacy-workflow.svg) | [Breach Exposure Check AgentFlow](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Breach-Exposure-Check-AgentFlow#suggested-flow); [Email Account Exposure Review](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Email-Account-Exposure-Review#authorized-use-and-privacy) | Shows consent, metadata minimization, interpretation limits, and owner-directed next steps for related HIBP account checks |
 
+## Company OSINT Source Confidence & Scope
+
+| Diagram | Embedded guide | Why it belongs |
+|---|---|---|
+| [Company OSINT source confidence and scope](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/company-osint-source-confidence-scope.svg) | [CompanyOSINT AgentFlow](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CompanyOSINT-AgentFlow#scope-and-safeguards) | Separates permitted sources, provenance, organization-only analysis, independent verification, and human scope review |
+
 ## AI Agent Lanes, Durable Handoffs & Data Execution Gates
 
 | Visual | Embedded Guide | Source-Aligned Concepts |
