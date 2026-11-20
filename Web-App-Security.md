@@ -18,10 +18,9 @@
 
 **Related application security references:** [OWASP Cheat Sheet Series](https://github.com/OWASP/CheatSheetSeries), [awesome-appsec](https://github.com/paragonie/awesome-appsec) and [the PNWC source map](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Curated-GitHub-cybersecurity-collections-source-map-and-integration-decisions).
 
-**External developer docs:**
-**Older web-vulnerability examples:** [Cypherpunk toolkit curation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cypherpunk-Symposium-security-pentesting-toolkit-curated-integration) links the archived SQLi/browser/HTTP exercises as history; use current OWASP testing standards for assessments.
+**Historical testing examples:** [Cypherpunk toolkit curation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cypherpunk-Symposium-security-pentesting-toolkit-curated-integration) links archived SQLi, browser, and HTTP exercises for context; use current OWASP testing standards for assessments.
 
- [Beautiful Docs-derived reference index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Curated-Technical-Documentation-and-Documentation-Authoring-Resources) links to [FastAPI](https://fastapi.tiangolo.com/) and [Django](https://docs.djangoproject.com/en/) documentation for owned API labs. Pair implementation details with [OWASP API Security](https://owasp.org/API-Security/), not framework docs alone.
+**Owned API labs:** [Developer documentation index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Curated-Technical-Documentation-and-Documentation-Authoring-Resources) links to [FastAPI](https://fastapi.tiangolo.com/) and [Django](https://docs.djangoproject.com/) docs. Pair framework-specific implementation details with [OWASP API Security](https://owasp.org/API-Security/).
 
 **API inventory and safe testing references:** [Curated Security API Catalog](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Security-API-Catalog-and-Integration-Cookbook) includes APIs.guru, Postman Echo, GitGuardian and disclosure-management services. Use synthetic data and written scope; public OpenAPI specifications do not confer testing authorization.
 
@@ -82,6 +81,7 @@ it), mirroring the [Tradecraft](https://github.com/Pnwcomputers/ULTIMATE-CYBERSE
 |------|-------------|--------|
 | **[owasp-top-10.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OWASP-Top-10-Deep-Dive)** | OWASP Top 10:2025 final-edition deep-dive - each category with exploitation, testing, and defense, plus a 2021→2025 mapping | ✅ Complete |
 | **[methodology.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Web-Application-Penetration-Testing-Methodology)** | Web app pentest methodology: recon, mapping, Burp Suite workflow, injection/access-control/business-logic testing, API & GraphQL testing, reporting | ✅ Complete |
+| **[owasp-assessment-and-nuclei.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OWASP-Standards-Test-Cases-and-Nuclei-Template-Review)** | Versioned ASVS requirements, WSTG test methods, reviewed Nuclei templates, evidence and retesting workflow | ✅ Reference |
 
 ---
 
@@ -109,10 +109,10 @@ A web assessment generally proceeds in phases (detailed in
 
 > [!CAUTION]
 > **Authorized use only.** The techniques here are for authorized penetration
-> testing, education, and defensive research. Testing a web application you do not
-> own or lack **explicit written permission** to assess is illegal (e.g. the U.S.
-> Computer Fraud and Abuse Act and equivalents elsewhere). Always work within a
-> signed scope and rules of engagement. See [LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice).
+> testing, education, and defensive research. Testing without authorization may
+> violate applicable laws, contracts, or policies; the legal analysis depends on
+> jurisdiction and facts. Obtain written permission, follow the signed scope and
+> rules of engagement, and see [LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice).
 
 ---
 
@@ -153,6 +153,7 @@ A web assessment generally proceeds in phases (detailed in
 ## Related Files
 - [owasp-top-10.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OWASP-Top-10-Deep-Dive) - OWASP Top 10:2025 deep-dive with testing and defense
 - [methodology.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Web-Application-Penetration-Testing-Methodology) - Web application penetration testing methodology
+- [owasp-assessment-and-nuclei.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OWASP-Standards-Test-Cases-and-Nuclei-Template-Review) - ASVS/WSTG mapping and safe Nuclei review
 - [../GLOSSARY.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Glossary) - Acronyms and terms (OWASP, CWE, SSRF, XSS…)
 - [../LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice) - Legal notice and authorized-use terms
 
