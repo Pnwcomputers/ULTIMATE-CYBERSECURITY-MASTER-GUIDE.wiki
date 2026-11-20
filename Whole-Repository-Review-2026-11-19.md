@@ -166,6 +166,11 @@ Added an accessible diagram that separates written scope, restricted scanning, l
 
 Replaced an outdated Apache/CVE example containing an exploit payload and removed unsupported business-impact estimates, fixed scoring assumptions, and unverified remediation commands. Reframed the flow as a report-drafting aid that distinguishes observation, hypothesis, and independently confirmed results; preserves CVSS version/vector and source; avoids inventing impact; and requires human verification before publication. Added an accessible evidence-review diagram and current FIRST/NVD/CWE references. No vulnerability testing was performed.
 
+
+## DomainRecon scope, privacy, and evidence boundaries — 2026-11-20
+
+Replaced the claim of a complete attack-surface map with an attributed, incomplete lead list. Clarified that third-party lookups disclose queried domains, reverse-IP can include shared tenants, and security-header requests are active HTTP contacts that need separate exact-host approval. Removed employee/registrant profiling and target-prioritization advice, constrained output to source-backed observations, and added an accessible scope/evidence diagram. No domains were queried or hosts contacted.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
