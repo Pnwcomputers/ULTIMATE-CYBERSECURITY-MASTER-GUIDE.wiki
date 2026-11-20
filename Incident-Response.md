@@ -40,7 +40,7 @@ Capture scope and evidence interpretation are separate from Wazuh detection rule
 | [Kismet + Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kismet-Wazuh-Hands-on-Wireless-Intrusion-Detection-Lab) | Correlate wireless findings with SIEM alerts |
 | [nzyme + Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/nzyme-Wazuh-Wireless-Detection-and-Alert-Integration) | Wireless monitoring and log correlation |
 
-**Threat-intelligence and vulnerability API reference:** [Security API Catalog](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Security-API-Catalog-and-Integration-Cookbook) covers NVD CVE 2.0, the official CISA KEV feed, GHSA, URLhaus, VirusTotal, GreyNoise and safe enrichment workflows. See the [OSINT threat-feed script](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OSINT/Playbook/scripts/threat_feed_check.sh) for existing provider integrations, with the documented URLhaus authentication review still outstanding.
+**Threat-intelligence and vulnerability API reference:** [Security API Catalog](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Security-API-Catalog-and-Integration-Cookbook) covers NVD CVE 2.0, the official CISA KEV feed, GHSA, URLhaus, VirusTotal, GreyNoise and safe enrichment workflows. See the [OSINT threat-feed script](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OSINT/Playbook/scripts/threat_feed_check.sh) for existing provider integrations. The current checker sends configured Auth-Key credentials to URLhaus, ThreatFox and MalwareBazaar; a missing key or failed request leaves that feed unverified.
 
 **Evidence Collection & Detection Validation**
 
