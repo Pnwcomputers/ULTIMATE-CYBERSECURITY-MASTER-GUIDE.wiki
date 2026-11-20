@@ -487,6 +487,11 @@ Reviewed the detection-rule pipeline subsection in `ENHANCED_MASTER_GUIDE.md`. R
 
 Reviewed the SIEM ingestion subsection in `ENHANCED_MASTER_GUIDE.md` against current Elastic documentation. Replaced disconnected sample configurations with a vendor-neutral ingestion diagram and source-planning table. The previous fragments mixed Winlogbeat direct-to-Elasticsearch and Filebeat-to-Logstash paths, classified an Application event under the System channel, used a deprecated Filebeat `log` input, omitted reliable source/field assumptions, and set an “ingestion” timestamp from the already-parsed event timestamp. The new guidance emphasizes a single documented route per source, preservation of event and arrival times, pipeline health, TLS, managed secrets, least privilege, and safe predeployment validation. Added links to current Winlogbeat, Filebeat, Logstash date, and Logstash connection-security documentation. No SIEM or host was accessed; no tests were run.
 
+
+## Enhanced Guide Vulnerable VM Lab Design Review and Visual — 2026-11-20
+
+Reviewed the vulnerable-lab subsection in `ENHANCED_MASTER_GUIDE.md`. Removed a shell block that modified host bridges, forwarding, and NAT; downloaded unverified files; and launched vulnerable guests with weak/default credentials and unspecified VNC exposure while claiming the environment was isolated. Replaced it with an isolation-first topology diagram and a verification checklist covering egress, host reachability, shared devices, console exposure, image provenance, snapshots, synthetic credentials, and cleanup. Clarified that NAT permits guest-initiated access beyond the lab and that an isolated libvirt network may still allow host communication. Linked official libvirt and DVWA guidance. No host or virtual machine was configured; no commands were run.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
