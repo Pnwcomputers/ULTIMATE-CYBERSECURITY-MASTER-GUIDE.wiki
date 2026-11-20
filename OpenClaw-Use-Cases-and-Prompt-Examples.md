@@ -381,7 +381,7 @@ A local model can keep model inference on a machine you control, but that alone 
 
 - [README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenClaw-On-Truenas-Scale-Complete-Setup-Guide) — OpenClaw setup context
 - [agent_skill_config.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenClaw-Agent-Configurations-and-Skill-Setups) — agent workspace and configuration examples
-- [../ai_prompts.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Ultimate-AI-Prompt-Engineering-2026-Edition) — general prompt-writing patterns
+- [../ai_prompts.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Practical-AI-Prompting-Techniques-Evaluation-and-Limits) — general prompt-writing patterns
 - [../README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Artificial-Intelligence) — AI section index
 
 * * *

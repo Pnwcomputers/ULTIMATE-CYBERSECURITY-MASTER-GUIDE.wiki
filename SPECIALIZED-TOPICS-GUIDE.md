@@ -564,7 +564,7 @@ Agentic attack chain:
 
 ## 6. AI Prompt Engineering for Security Operations
 
-> Full reference: [`AI/ai_prompts.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Ultimate-AI-Prompt-Engineering-2026-Edition)
+> Full reference: [`AI/ai_prompts.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Practical-AI-Prompting-Techniques-Evaluation-and-Limits)
 
 ### Security Operations System Prompt Template
 

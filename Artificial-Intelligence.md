@@ -132,7 +132,7 @@ These detailed chapters turn a working AI chat or self-hosted model into a **mea
 | Goal | Suggested Sequence |
 |---|---|
 | Build a complete AI security-operations workflow | [Engineering Handbook](#ai-engineering--agent-operations-handbook) → [Security Operations](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Augmented-Security-Operations-Authorized-Auditable-Workflows) → [Testing & Evals](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Evaluation-Regression-Testing-and-Quality-Gates) |
-| Get useful, verifiable AI answers | [AI Usage](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Practical-AI-Usage-and-Interaction-Guide) → [Prompt Engineering](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Ultimate-AI-Prompt-Engineering-2026-Edition) → [AI Audits](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Fact-Checking-Independent-Verification-and-AI-Agent-Audits) |
+| Get useful, verifiable AI answers | [AI Usage](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Practical-AI-Usage-and-Interaction-Guide) → [Prompt Engineering](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Practical-AI-Prompting-Techniques-Evaluation-and-Limits) → [AI Audits](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Fact-Checking-Independent-Verification-and-AI-Agent-Audits) |
 | Understand notes, memory, hooks and automation | [Notes, Memory, Hooks & Automation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Notes-Memory-Hooks-and-Automation-in-AI-Projects) → [OpenClaw Hooks](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenClaw-Agent-Configurations-and-Skill-Setups#hooks--triggers) |
 | Develop a secure agent integration | [MCP Permissions](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/MCP-Tool-Integration-and-Secure-Agent-Permissions) → [Structured Outputs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Structured-AI-Outputs-JSON-Schema-and-Workflow-Contracts) → [Agent Security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Agent-Threat-Modeling-Guardrails-and-Defense-in-Depth) |
 | Build a long-running AI project | [Milestones & Acceptance Criteria](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Project-Milestones-Acceptance-Criteria-and-Evidence-Driven-Progress) → [Project & Agent Workflows](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Project-and-Agent-Workflows-Goals-Milestones-Lanes-and-Resuming-Work) → [Projects & Notebooks](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Projects-Notebooks-GPTs-Plugins-and-Reusable-Assistants) |
@@ -144,7 +144,7 @@ These detailed chapters turn a working AI chat or self-hosted model into a **mea
 | File/Folder | Description |
 |-------------|-------------|
 | **[offline-llm.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Build-a-Local-LLM-System-with-Dolphin-Ollama-and-AnythingLLM)** | Create a completely offline LLM system - hardware selection, model deployment, air-gapped setup, and operational security for sensitive environments |
-| **[ai_prompts.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Ultimate-AI-Prompt-Engineering-2026-Edition)** | Master resource and cheat sheet for high-performance AI prompting - templates, patterns, and techniques for security and IT workflows |
+| **[ai_prompts.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Practical-AI-Prompting-Techniques-Evaluation-and-Limits)** | Master resource and cheat sheet for high-performance AI prompting - templates, patterns, and techniques for security and IT workflows |
 | **[AnythingLLM/](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AnythingLLM-Agentflow-Documentation)** | Generative AI configuration and AgentFlows for automating incident response, OSINT data collection, and security audits using a self-hosted AnythingLLM instance |
 | **[OpenClaw/](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenClaw-On-Truenas-Scale-Complete-Setup-Guide)** | Complete setup guide and configurations for deploying OpenClaw on TrueNAS SCALE - multi-provider LLM routing, homelab integration, and cybersecurity agent workflows |
 | └ [README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenClaw-On-Truenas-Scale-Complete-Setup-Guide) | TrueNAS SCALE installation guide - ixVolume setup, provider config, NPMplus HTTPS proxy, device pairing, and troubleshooting |
@@ -348,7 +348,7 @@ Always comply with:
 ## Related Files
 - [offensive_ai.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Offensive-AI) - Adversarial ML and offensive AI techniques
 - [offline-llm.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Build-a-Local-LLM-System-with-Dolphin-Ollama-and-AnythingLLM) - Air-gapped LLM deployment with Ollama + AnythingLLM
-- [ai_prompts.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Ultimate-AI-Prompt-Engineering-2026-Edition) - Prompt engineering cheat sheet for security workflows
+- [ai_prompts.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Practical-AI-Prompting-Techniques-Evaluation-and-Limits) - Prompt engineering cheat sheet for security workflows
 - [OpenClaw/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenClaw-On-Truenas-Scale-Complete-Setup-Guide) - OpenClaw agent framework on TrueNAS SCALE
 - [AnythingLLM/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AnythingLLM-Agentflow-Documentation) - AnythingLLM AgentFlow configurations
 - [../OSINT/OSINT_GUIDE.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OSINT-Open-Source-Intelligence-Basic-General-Guide) - OSINT workflows that AI automates
@@ -406,14 +406,11 @@ Always comply with:
 
 - [Notes, Memory, Hooks &amp; Automation in AI Projects](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Notes-Memory-Hooks-and-Automation-in-AI-Projects)
 - [Offensive AI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Offensive-AI)
+- [🚀 Practical AI Prompting: Techniques, Evaluation, and Limits](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Practical-AI-Prompting-Techniques-Evaluation-and-Limits)
 - [Practical AI Usage and Interaction Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Practical-AI-Usage-and-Interaction-Guide)
 - [Project and Agent Workflows: Goals, Milestones, Lanes and Resuming Work](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Project-and-Agent-Workflows-Goals-Milestones-Lanes-and-Resuming-Work)
 - [Retrieval-Augmented Generation (RAG) &amp; Knowledge Engineering](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Retrieval-Augmented-Generation-RAG-and-Knowledge-Engineering)
 - [Structured AI Outputs, JSON Schema &amp; Workflow Contracts](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Structured-AI-Outputs-JSON-Schema-and-Workflow-Contracts)
-
-### Guides &amp; Reference · T–Z
-
-- [🚀 Ultimate AI Prompt Engineering (2026 Edition)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Ultimate-AI-Prompt-Engineering-2026-Edition)
 
 ### Anything LLM
 

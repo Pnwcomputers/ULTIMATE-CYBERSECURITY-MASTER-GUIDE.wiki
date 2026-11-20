@@ -920,7 +920,7 @@ A: While this guide focuses on inference, you can fine-tune models using tools l
 ## Related Files
 - [README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Artificial-Intelligence) - AI/ section index
 - [AnythingLLM/anything_llm_agentflows.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AnythingLLM-AgentFlow-Workflow-Examples) - AgentFlow automation built on top of the AnythingLLM instance this guide installs
-- [ai_prompts.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Ultimate-AI-Prompt-Engineering-2026-Edition) - Prompt engineering techniques that apply directly to locally-hosted Dolphin models
+- [ai_prompts.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Practical-AI-Prompting-Techniques-Evaluation-and-Limits) - Prompt engineering techniques that apply directly to locally-hosted Dolphin models
 - [../Homelab/HomeLab_Setup.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Penetration-Testing-Home-Lab-Guide) - Homelab hardware this offline LLM stack is typically deployed on
 - [../OSINT/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Open-Source-Intelligence-OSINT) - OSINT workflows that may benefit from verified local inference
 - [AnythingLLM/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AnythingLLM-Agentflow-Documentation) - AnythingLLM AgentFlows that run on top of this offline stack

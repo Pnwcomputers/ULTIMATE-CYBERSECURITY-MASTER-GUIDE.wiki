@@ -256,7 +256,7 @@ Client presentation preparation
 - [README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AnythingLLM-Agentflow-Documentation) - AnythingLLM AgentFlow documentation index
 - [flow-domain_recon.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/DomainRecon-AgentFlow) - First flow in the standard recon chain
 - [flow-vulnreport_gen.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/VulnReportGenerator-AgentFlow) - Final output flow for report generation
-- [../ai_prompts.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Ultimate-AI-Prompt-Engineering-2026-Edition) - Prompt patterns used within each flow
+- [../ai_prompts.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Practical-AI-Prompting-Techniques-Evaluation-and-Limits) - Prompt patterns used within each flow
 
 ## Analyst-Gated Workflow Map
 
