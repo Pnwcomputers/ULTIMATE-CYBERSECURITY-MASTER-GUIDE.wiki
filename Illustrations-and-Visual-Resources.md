@@ -109,6 +109,12 @@ These are editable SVG reference diagrams embedded within the relevant chapter. 
 |---|---|---|
 | [Domain reconnaissance scope and evidence flow](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/domain-recon-scope-evidence-flow.svg) | [DomainRecon AgentFlow](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/DomainRecon-AgentFlow#purpose) | Separates third-party public-source queries, unverified leads, an optional active HTTP check, and human scope confirmation |
 
+## OpenClaw Use-Case Safety Workflow
+
+| Diagram | Embedded guide | Why it belongs |
+|---|---|---|
+| [OpenClaw use-case safety workflow](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/openclaw-use-case-safety-workflow.svg) | [OpenClaw Use Cases](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenClaw-Use-Cases-and-Prompt-Examples#before-using-a-prompt) | Connects data minimization, channel/scope checks, least-privilege tools, verification, and human approval |
+
 ## AI Agent Lanes, Durable Handoffs & Data Execution Gates
 
 | Visual | Embedded Guide | Source-Aligned Concepts |

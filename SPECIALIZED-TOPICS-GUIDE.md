@@ -407,7 +407,7 @@ Remote (requires HTTPS via NPMplus):
   → NPMplus reverse proxy → TrueNAS OpenClaw container
 ```
 
-### Use Cases (see [`AI/OpenClaw/use_cases.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenClaw-Use-Cases-and-Real-World-Examples))
+### Use Cases (see [`AI/OpenClaw/use_cases.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenClaw-Use-Cases-and-Prompt-Examples))
 
 - Multi-provider comparison for security research (Claude vs Gemini vs Groq)
 - Private AI assistant for sensitive client work (data never leaves network)

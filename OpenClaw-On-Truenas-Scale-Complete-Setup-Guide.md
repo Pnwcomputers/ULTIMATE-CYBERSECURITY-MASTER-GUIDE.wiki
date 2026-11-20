@@ -18,7 +18,7 @@
 ---
 
 ## 🎯 Purpose
-Complete installation and configuration guide for deploying OpenClaw (a self-hosted, multi-provider AI agent framework) on TrueNAS SCALE, including known TrueNAS-Community-app-specific bugs and their workarounds. First of three companion OpenClaw guides - see [use_cases.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenClaw-Use-Cases-and-Real-World-Examples) for prompt examples and [agent_skill_config.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenClaw-Agent-Configurations-and-Skill-Setups) for ready-to-apply agent personas once this install is complete.
+Complete installation and configuration guide for deploying OpenClaw (a self-hosted, multi-provider AI agent framework) on TrueNAS SCALE, including known TrueNAS-Community-app-specific bugs and their workarounds. First of three companion OpenClaw guides - see [use_cases.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenClaw-Use-Cases-and-Prompt-Examples) for prompt examples and [agent_skill_config.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenClaw-Agent-Configurations-and-Skill-Setups) for ready-to-apply agent personas once this install is complete.
 
 ## ⚙️ Function
 Eight parts covering app-catalog installation, the provider onboarding wizard (Anthropic/Gemini/Groq/Ollama), manual config fixes for wizard bugs (Groq model registration, Ollama API key), security hardening, NPMplus HTTPS reverse-proxy setup with local DNS override, and device pairing - followed by a troubleshooting section documenting specific failure modes and their exact fixes.
@@ -57,7 +57,7 @@ This repository includes three guides. Start here, then refer to the others once
 | File | Description |
 |------|-------------|
 | **README.md** *(this file)* | Full installation and configuration guide for TrueNAS SCALE |
-| **[use_cases.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenClaw-Use-Cases-and-Real-World-Examples)** | Real-world example prompts organized by workflow - personal, IT support, blue team, red team, purple team, OSINT, and more |
+| **[use_cases.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenClaw-Use-Cases-and-Prompt-Examples)** | Real-world example prompts organized by workflow - personal, IT support, blue team, red team, purple team, OSINT, and more |
 | **[agent_skill_config.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenClaw-Agent-Configurations-and-Skill-Setups)** | Pre-built agent personas, skill configurations, cron jobs, and automation setups ready to apply to your instance |
 
 ---
@@ -619,7 +619,7 @@ The OpenClaw guides contain historical, environment-specific commands. **Inspect
 
 ## Related Files
 - [../README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Artificial-Intelligence) - AI section index
-- [use_cases.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenClaw-Use-Cases-and-Real-World-Examples) - 50+ ready-to-use OpenClaw prompts for security workflows
+- [use_cases.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenClaw-Use-Cases-and-Prompt-Examples) - 50+ ready-to-use OpenClaw prompts for security workflows
 - [agent_skill_config.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenClaw-Agent-Configurations-and-Skill-Setups) - Pre-built agent personas and skill configs
 - [../offline-llm.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Build-a-Local-LLM-System-with-Dolphin-Ollama-and-AnythingLLM) - Setting up the Ollama backend that OpenClaw routes to
 - [../../Homelab/HomeLab_Setup.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Penetration-Testing-Home-Lab-Guide) - TrueNAS SCALE homelab context where OpenClaw runs

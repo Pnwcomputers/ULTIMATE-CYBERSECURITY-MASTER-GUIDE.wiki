@@ -148,7 +148,7 @@ These detailed chapters turn a working AI chat or self-hosted model into a **mea
 | **[AnythingLLM/](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AnythingLLM-Agentflow-Documentation)** | Generative AI configuration and AgentFlows for automating incident response, OSINT data collection, and security audits using a self-hosted AnythingLLM instance |
 | **[OpenClaw/](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenClaw-On-Truenas-Scale-Complete-Setup-Guide)** | Complete setup guide and configurations for deploying OpenClaw on TrueNAS SCALE - multi-provider LLM routing, homelab integration, and cybersecurity agent workflows |
 | └ [README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenClaw-On-Truenas-Scale-Complete-Setup-Guide) | TrueNAS SCALE installation guide - ixVolume setup, provider config, NPMplus HTTPS proxy, device pairing, and troubleshooting |
-| └ [use_cases.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenClaw-Use-Cases-and-Real-World-Examples) | Real-world prompt examples for IT support, blue team, red team, purple team, OSINT, homelab, and business operations |
+| └ [use_cases.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenClaw-Use-Cases-and-Prompt-Examples) | Real-world prompt examples for IT support, blue team, red team, purple team, OSINT, homelab, and business operations |
 | └ [agent_skill_config.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenClaw-Agent-Configurations-and-Skill-Setups) | Pre-built agent personas, skill configurations, cron jobs, and multi-agent workflow setups |
 
 ---
@@ -433,7 +433,7 @@ Always comply with:
 
 - [OpenClaw Agent Configurations &amp; Skill Setups](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenClaw-Agent-Configurations-and-Skill-Setups)
 - [🦞 OpenClaw On Truenas Scale - Complete Setup Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenClaw-On-Truenas-Scale-Complete-Setup-Guide)
-- [OpenClaw Use Cases &amp; Real-World Examples](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenClaw-Use-Cases-and-Real-World-Examples)
+- [OpenClaw Use Cases and Prompt Examples](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenClaw-Use-Cases-and-Prompt-Examples)
 
 * * *
 
