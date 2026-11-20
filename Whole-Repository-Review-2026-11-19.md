@@ -214,6 +214,10 @@ Reviewed the vx-underground intake workflow. Replaced the ambiguous recommendati
 
 Replaced the broad printer-accuracy expectation with printer-, material-, geometry-, orientation-, settings-, and calibration-specific guidance; directed readers to coupons and physical prototype checks. Added an accessible conceptual design-to-fit workflow diagram and indexed it. Checked current OpenSCAD rendering/export documentation and Prusa's modeling guidance; software rendering and clash checks do not establish physical fit. Sources: [Prusa modeling guidance](https://help.prusa3d.com/article/modeling-with-3d-printing-in-mind_164135), [OpenSCAD User Manual](https://files.openscad.org/documentation/manual/OpenSCAD_User_Manual.html).
 
+## Mobile MobSF Docker Exposure Follow-up — 2026-11-20
+
+Changed the MobSF example to bind port 8000 to loopback and documented the default MobSF credentials and analysis-data sensitivity. Confirmed the default login in the MobSF Docker guide and that Docker publishes unspecified host addresses on all interfaces. No container was started and no APKs were analyzed. Sources: [MobSF Docker guide](https://github.com/MobSF/docs/blob/master/running_mobsf_docker.md), [Docker port-publishing documentation](https://docs.docker.com/engine/network/port-publishing/).
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
