@@ -115,6 +115,12 @@ These are editable SVG reference diagrams embedded within the relevant chapter. 
 |---|---|---|
 | [OpenClaw use-case safety workflow](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/openclaw-use-case-safety-workflow.svg) | [OpenClaw Use Cases](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenClaw-Use-Cases-and-Prompt-Examples#before-using-a-prompt) | Connects data minimization, channel/scope checks, least-privilege tools, verification, and human approval |
 
+## Context Authority, Evidence & Freshness
+
+| Diagram | Embedded guide | Why it belongs |
+|---|---|---|
+| [Context authority, evidence, and freshness](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/ai-context-authority-evidence-freshness.svg) | [Context Engineering & Memory Management](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Context-Engineering-and-Memory-Management-for-AI-Agents#1-understand-the-context-layers) | Separates trusted host policy, untrusted retrieved material, live state, model output, and verified handoff |
+
 ## AI Project Workspace Trust and Evidence Boundaries
 
 | Diagram | Embedded guide | Why it belongs |
