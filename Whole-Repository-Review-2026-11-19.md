@@ -222,6 +222,10 @@ Changed the MobSF example to bind port 8000 to loopback and documented the defau
 
 Corrected the Mobile README to identify the iPhone finder and message extraction files as retired, inert tombstones and removed the unsupported claim that the finder scans Wi-Fi/Bluetooth. Verified the current stub contents and matched the status already listed in Scripts/README.md. No device data or radios were accessed.
 
+## uConsole CM5 Recovery Guide Reconciliation — 2026-11-20
+
+Compared the CM5 display-recovery guide's claims with the current v1.5 setup script header and usage. The guide already distinguishes confirmed script behavior from unverified device causes and explicitly leaves physical CM5 validation pending; refreshed its review note to make that status current. No hardware was operated and no commands were run on a device.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
