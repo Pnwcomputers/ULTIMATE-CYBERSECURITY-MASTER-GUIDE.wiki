@@ -115,6 +115,12 @@ These are editable SVG reference diagrams embedded within the relevant chapter. 
 |---|---|---|
 | [OpenClaw use-case safety workflow](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/openclaw-use-case-safety-workflow.svg) | [OpenClaw Use Cases](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenClaw-Use-Cases-and-Prompt-Examples#before-using-a-prompt) | Connects data minimization, channel/scope checks, least-privilege tools, verification, and human approval |
 
+## Five-Layer Prompt to Evidence Handoff
+
+| Diagram | Embedded guide | Why it belongs |
+|---|---|---|
+| [Five-layer prompt to evidence handoff](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/ai-five-layer-prompt-to-evidence-handoff.svg) | [Practical AI Usage and Interaction Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Practical-AI-Usage-and-Interaction-Guide#the-five-instruction-layers) | Shows how mission, context, boundaries, execution, and evidence connect to verification, approval, and handoff |
+
 ## AI Agent Lanes, Durable Handoffs & Data Execution Gates
 
 | Visual | Embedded Guide | Source-Aligned Concepts |

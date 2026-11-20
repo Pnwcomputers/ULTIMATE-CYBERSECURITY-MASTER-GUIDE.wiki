@@ -176,6 +176,11 @@ Replaced the claim of a complete attack-surface map with an attributed, incomple
 
 Replaced unsafe or privacy-invasive prompt examples for individual background checks, employee profiling, social-engineering pretexts, EDR evasion, broad subnet scanning, credential/privilege-escalation operations, and unbounded purple-team tests. Removed stale model recommendations and unsupported provider aliases; corrected the claim that local inference alone keeps data local. Added safer prompts for support, defensive response, scoped assessments, organization-level OSINT, and owner-reviewed actions, plus an accessible request-to-approval diagram and official OpenClaw security/model references. No OpenClaw instance or integrations were invoked.
 
+
+## Practical AI usage and prompt workflow visual — 2026-11-20
+
+Added an accessible diagram for the guide's five instruction layers, verification, human approval, and durable handoff. Clarified that local inference does not make connected tools, message channels, logs, memory, telemetry, and backups local. Updated the review date; no external model or integration was invoked.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
