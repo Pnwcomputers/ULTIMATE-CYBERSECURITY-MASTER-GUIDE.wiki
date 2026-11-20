@@ -928,6 +928,14 @@ Original conceptual flow separating extraction and transactional checkpoints fro
 |---|---|
 | [ETL key-coverage reconciliation flow](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/etl-key-coverage-reconciliation-flow.svg) | [Incremental ETL/ELT pipeline design](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ETL-and-ELT-Pipeline-Design#8-reconciliation) |
 
+## AI Routing and OpenSCAD Export Visuals
+
+| Diagram | Embedded guide |
+|---|---|
+| [AI model routing and fallback](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/ai-model-routing-policy.svg) | [Model routing and cost management](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Model-Selection-Routing-Privacy-and-Cost-Management#3-routing-policy--safe-fallback) |
+| [OpenSCAD preset to print file](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/openscad-preset-to-export.svg) | [OpenSCAD project structure](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenSCAD-Project-Structure-Parameters-and-Libraries#command-line-export--automation) |
+| [OpenSCAD shortcuts cheat sheet](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/CAD/OpenSCAD/images/openscad-shortcuts-cheatsheet.svg) | [OpenSCAD keyboard shortcuts](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenSCAD-Keyboard-and-Mouse-Cheat-Sheet#-purpose) |
+
 ---
 
 ## 📑 All Pages in Illustrations &amp; Visual Resources
