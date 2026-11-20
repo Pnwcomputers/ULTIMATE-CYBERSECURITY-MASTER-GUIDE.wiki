@@ -401,6 +401,10 @@ Reviewed `Cryptography/Classical/alphabets.md` as a focused character-table and 
 
 Reviewed `Cryptography/Classical/leetspeak.md` as a focused example and rendering pass. Fixed malformed Markdown code spans in both Y rows, and added a short transformation diagram showing that common leet substitutions produce readable variants without a key or encryption. The existing substitution tables remain the right detailed reference; the new diagram adds a quick conceptual overview. Updated the review date. No cracking command or toolkit was run. No tests were run.
 
+## Classical Cipher Toolkit Small-Caps Fallback Review — 2026-11-20
+
+Reviewed the Unicode-style fallback in `Cryptography/Classical/cipher_toolkit.py` against the Alternative Alphabets reference. When the small-caps style has no encoded glyph for X, the helper previously returned uppercase `X`, while the reference table specifies lowercase `x`; the fallback now matches the documented output. No toolkit command or tests were run locally. CI will check the change.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
