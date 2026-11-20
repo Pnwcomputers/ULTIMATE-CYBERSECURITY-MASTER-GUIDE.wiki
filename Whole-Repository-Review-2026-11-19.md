@@ -127,6 +127,11 @@ A standards-table check found that the wording around CCSDS TC authentication at
 
 No spacecraft design, radio transmission, or deployment was performed.
 
+
+## Hardware Testing Python guide visual follow-up — 2026-11-20
+
+The Python test-script reference listed full-suite, GPU-only, RAM and soak workflows, including different privilege requirements, but did not link the parent hardware guide's inventory, telemetry, bounded-load, storage approval and evidence flow. Embedded the existing workflow illustration with a note that it is a planning aid, not a script call graph. Linked the image index to both guides. The scripts were not executed as part of this visual pass.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
