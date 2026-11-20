@@ -409,6 +409,10 @@ Reviewed the Unicode-style fallback in `Cryptography/Classical/cipher_toolkit.py
 
 Reviewed `Cryptography/Classical/build-your-own.md` as a focused instructional-flow pass. Added a Mermaid workflow that puts token boundaries, round-trip decoding, rendering, and Unicode handling in sequence, and explicitly labels the exercise as representation design rather than cryptographic security. Rechecked the ZEBRAS keyed-alphabet mapping and `ATTACK AT DAWN` example; the mapping is consistent. The existing construction-method table and numbered checklist remain the detailed reference. No code or tests were run.
 
+## Classical Ciphers Index Example Review — 2026-11-20
+
+Reviewed `Cryptography/Classical/README.md` as a focused command-example and navigation pass. Fixed the Index-of-Coincidence examples: the Python snippet previously referenced an undefined `ciphertext`, and the CLI scanned a quoted placeholder rather than useful sample text. Both now use `LXFOPVEFRNHR`, the Vigenère ciphertext of `ATTACKATDAWN` with key `LEMON`. Manually checked the sample mapping and the other displayed toolkit examples; no errors were found. The quick-reference table is already a suitable compact overview, so no additional visual was needed. No code or tests were run.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
