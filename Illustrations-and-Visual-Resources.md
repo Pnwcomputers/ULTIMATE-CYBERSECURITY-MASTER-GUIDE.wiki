@@ -127,6 +127,17 @@ These editable original SVGs are embedded in their explanatory chapters and pair
 | [Safe Bash Execution Gates](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/bash-script-input-validation-and-dry-run-gates.svg) | [Bash Scripting Cheat Sheet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bash-Scripting-Cheat-Sheet) | Validate optional args, quoting, syntax checks, side-effect boundaries |
 | [ESP32 Firmware Acceptance Gates](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/esp32-firmware-board-build-flash-acceptance.svg) | [ESP32 Security Firmware Catalog](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ESP32-and-Related-Security-Firmware-Master-Catalog) | Chip/board-specific builds, flash layouts, recovery and post-boot qualification |
 
+## Python Reference Safety, Classical Ciphers, Pentoo & Incident Casebook
+
+Original, editable diagrams embedded directly into the related technical chapters. Their captions distinguish educational models from any untested device/runtime scenario.
+
+| Diagram | Embedded Guide | Core Limit |
+|---|---|---|
+| [Python Security Example Qualification](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/python-security-snippet-platform-scope-test-gates.svg) | [Python Security Cheat Sheet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Python-Pen-Testing-Cheat-Sheet) | Windows native prototypes, legacy API versions, safe local probes and observed outcomes |
+| [Classical Cipher Family Comparison](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/classical-cipher-swap-position-and-one-time-pad.svg) | [Classical Ciphers](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Classical-Ciphers) | Distinguishes codes, substitution, transposition, periodic shifts and OTP requirements |
+| [Pentoo Deployment & Portage Gates](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/pentoo-gentoo-deployment-profile-safety.svg) | [Pentoo Linux Field Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Pentoo-Linux-Installation-and-Penetration-Testing-Field-Guide) | Distinguishes live image, installed system, Gentoo overlay and hardware validation |
+| [Incident Casebook Evidence and Approval](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/incident-casebook-scope-evidence-action-approval.svg) | [Operational Playbook Library](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cybersecurity-Operational-Playbooks) | Correlate event evidence and authority before containment, recovery and notification |
+
 ## Repository-Wide Audit & Evidence Diagram
 
 | Diagram | Embedded Guide | Scope |
