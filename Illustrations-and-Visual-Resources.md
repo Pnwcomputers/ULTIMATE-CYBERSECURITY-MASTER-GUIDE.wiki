@@ -115,6 +115,18 @@ Original, editable SVG figures are placed in the relevant guides. Captions disti
 | [Identity Alert Investigation](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/identity-alert-investigation-evidence-containment.svg) | [Unauthorized Access Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Unauthorized-Access-Investigation-Playbook) | Corroborate access events and contextual identity risk before containment |
 | [Cyberdeck Trust Boundaries](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/cyberdeck-zone-policy-logical-architecture.svg) | [Cyberdeck Public Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/PNWC-Cyberdeck) | Logical GL.iNet/MikroTik path, intended zones and hardware validation caveat |
 
+## Incident Response Revision 3, AI Auditing, Cryptanalysis, Bash & Firmware
+
+These editable original SVGs are embedded in their explanatory chapters and paired with appropriate source references and caveats.
+
+| Diagram | Embedded Guide | Verified Scope |
+|---|---|---|
+| [NIST 800-61 Rev. 3 & CSF 2.0 Incident Response](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/incident-response-nist-800-61r3-csf2-operations.svg) | [Enhanced Incident Response Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Incident-Response-Playbook-Enhanced) | Current NIST framework, locally defined operating steps and explicit non-certification |
+| [Independent AI Evidence Audit](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/ai-audit-claims-tools-and-outcomes.svg) | [Verification & AI Audits](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Fact-Checking-Independent-Verification-and-AI-Agent-Audits) | Distinguish source claims, actual tool receipts and confirmed end state |
+| [Historical Cipher Analysis](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/classical-cipher-frequency-vigenere-ic-analysis.svg) | [Classical Cryptanalysis](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cryptanalysis) | Substitution versus repeating-key tests, misleading peaks and ambiguity |
+| [Safe Bash Execution Gates](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/bash-script-input-validation-and-dry-run-gates.svg) | [Bash Scripting Cheat Sheet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bash-Scripting-Cheat-Sheet) | Validate optional args, quoting, syntax checks, side-effect boundaries |
+| [ESP32 Firmware Acceptance Gates](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/esp32-firmware-board-build-flash-acceptance.svg) | [ESP32 Security Firmware Catalog](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ESP32-and-Related-Security-Firmware-Master-Catalog) | Chip/board-specific builds, flash layouts, recovery and post-boot qualification |
+
 ## Repository-Wide Audit & Evidence Diagram
 
 | Diagram | Embedded Guide | Scope |
