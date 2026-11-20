@@ -343,6 +343,12 @@ Original conceptual figures; source links and evidence limits appear in the guid
 | [docker operations image review](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/docker-operations-image-review.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Docker-Operations-Diagnostics-and-Hardening-Cheat-Sheet) |
 | [docker operations context control](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/docker-operations-context-control.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Docker-Operations-Diagnostics-and-Hardening-Cheat-Sheet) |
 
+## Memory Forensics Visual
+
+| Diagram | Embedded guide |
+|---|---|
+| [Volatility evidence triage](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/volatility-evidence-triage.svg) | [Volatility 3 memory forensics](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Volatility-3-Memory-Forensics-Guide#validation-before-triage) |
+
 ## Applied Cryptography Visuals
 
 Original conceptual figures; source links and evidence limits appear in the guide captions.
