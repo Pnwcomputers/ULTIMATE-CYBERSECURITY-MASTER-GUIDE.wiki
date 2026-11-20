@@ -156,6 +156,11 @@ Replaced LinkedIn scraping and employee/email-format profiling with authorized, 
 
 The substantive configuration guide revision proposed in PR #423 is already present on `main`; PR #423 was closed without merging. This entry restores the missing review record. The guide replaces unsupported per-agent JSON keys with the version-supported `agents.list` approach, places persona and operating guidance in workspace files, distinguishes skills from gateway configuration, and explains that a workspace is not a sandbox. A Mermaid diagram shows the config-to-workspace-to-runtime relationship. The historical schema was verified against the upstream OpenClaw v2026.4.15 configuration and multi-agent documentation. No OpenClaw instance was modified or tested.
 
+
+## GitHubSecrets redaction and owner-response workflow — 2026-11-20
+
+Added an accessible diagram that separates written scope, restricted scanning, local redaction, metadata-only LLM review, owner verification, and response. Reworked the guide to remove discovery-oriented usage, clarify that this AgentFlow does not scan repositories, require local redaction because scanner/API exports may include sensitive fields, and prevent severity, impact, or urgency from being inferred from a pattern match. Updated history-cleanup guidance to defer to GitHub's coordinated sensitive-data-removal process and added official API, pattern-coverage, history-removal, and rate-limit references. No repositories were scanned and no credentials were handled.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
