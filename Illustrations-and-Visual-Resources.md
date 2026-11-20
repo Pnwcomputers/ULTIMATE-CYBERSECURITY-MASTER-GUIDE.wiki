@@ -73,6 +73,12 @@ These are editable SVG reference diagrams embedded within the relevant chapter. 
 | [UserLAnd Android Permission Boundary](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/userland-android-proot-capability-boundaries.svg) | [UserLAnd Linux on Android](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Userland-Linux-On-Android) | Distinguishes no-root Linux userspace tools from unavailable host kernel/raw-radio privileges |
 | [ETL Versus ELT Data Paths](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/etl-vs-elt-transform-privacy-and-replay.svg) | [ETL & ELT Pipeline Design](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ETL-and-ELT-Pipeline-Design) | Preload vs in-destination transforms, and why raw retention and security are independent choices |
 
+## Nmap AgentFlow Evidence Gates
+
+| Diagram | Embedded guide |
+|---|---|
+| [Nmap analysis evidence gates](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/nmap-agentflow-evidence-gates.svg) | [AnythingLLM Nmap Analyzer](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/NmapAnalyzer-AgentFlow#flow-information) |
+
 ## AI Agent Lanes, Durable Handoffs & Data Execution Gates
 
 | Visual | Embedded Guide | Source-Aligned Concepts |
