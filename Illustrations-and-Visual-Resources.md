@@ -919,6 +919,12 @@ Manufacturer-published sampling limits by active-channel count. Use the detailed
 |---|---|
 | [LA1010 active-channel sample-rate tradeoff](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/la1010-active-channel-sample-rate.svg) | [LA1010 guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/InnoMaker-LA1010-USB-Logic-Analyzer#active-channel-tradeoff) |
 
+## PCI DSS Scope Worksheet Visual
+
+| Diagram | Embedded guide |
+|---|---|
+| [PCI DSS scoping evidence trail](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/pci-scope-evidence-trail.svg) | [PCI DSS scope review worksheet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/PCI-DSS-Scope-Review-Reusable-Evidence-Worksheet#how-to-use-the-worksheet) |
+
 ## Mobile TLS Proxy Trust Visual
 
 Original conceptual comparison of Android and iOS trust gates for a controlled HTTPS proxy test. CA installation, platform trust, app-specific trust, and pinning are separate checks.
