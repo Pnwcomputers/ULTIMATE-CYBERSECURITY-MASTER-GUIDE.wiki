@@ -350,6 +350,11 @@ Reviewed `Cryptography/algorithms.md` as a focused transition-reference pass. Re
 
 Reviewed the TLS portion of `Cryptography/applied-crypto.md` as a focused subsection pass. Removed a fixed RSA-2048 certificate-size example that could be mistaken for a universal current baseline. Replaced it with direction to follow applicable policy and highlighted that NIST's announced SP 800-52 revision plan includes a 128-bit minimum but is not yet final. The existing TLS-boundary diagram remains sufficient; no duplicate visual was added. No live TLS endpoint, identity provider, key or hardware authenticator was tested. No tests were run. Source: [NIST SP 800-52 Rev. 2, including its current revision plan](https://csrc.nist.gov/pubs/sp/800/52/r2/final).
 
+
+## Applied Cryptography MFA Review — 2026-11-20
+
+Reviewed the MFA methods in `Cryptography/applied-crypto.md` as a focused subsection pass. Clarified that NIST classifies PSTN-delivered out-of-band authentication as restricted, that acceptance requires risk assessment and user notice, and that an unrestricted alternative at the required assurance level must be available. Added examples of SIM/device-change and number-porting risk signals. The existing authentication-record diagram remains useful for the storage distinctions; no new diagram was needed. No identity provider, authenticator, or account was tested. No tests were run. Source: [NIST SP 800-63B-4, PSTN and restricted authenticator requirements](https://pages.nist.gov/800-63-4/sp800-63b.html).
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
