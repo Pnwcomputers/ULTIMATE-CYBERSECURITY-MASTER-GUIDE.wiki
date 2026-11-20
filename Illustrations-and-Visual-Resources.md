@@ -553,6 +553,7 @@ Original conceptual figures; source links and evidence limits appear in the guid
 |---|---|
 | [aws request policy evaluation](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/aws-request-policy-evaluation.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AWS-Security) |
 | [aws s3 independent controls](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/aws-s3-independent-controls.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AWS-Security) |
+| [AWS CloudTrail event coverage](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/aws-cloudtrail-event-coverage.svg) | [AWS Hardening & Detection](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AWS-Security#hardening--detection) |
 | [aws imdsv2 token boundary](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/aws-imdsv2-token-boundary.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AWS-Security) |
 
 ## YARA-X Rule Lab Visuals
@@ -805,6 +806,7 @@ Original conceptual diagram separating the Tails system area, volatile live sess
 
 | Diagram | Embedded guide |
 |---|---|
+| [Tails Persistent Storage backup](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/tails-persistent-storage-backup.svg) | [Tails USB setup guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tails-OS-USB-Operating-System-Setup-Guide) |
 | [Tails storage and network boundaries](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/tails-storage-and-network-boundaries.svg) | [Tails USB setup guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tails-OS-USB-Operating-System-Setup-Guide) |
 
 ## Journalist Device, Account And Network Boundaries Visual
