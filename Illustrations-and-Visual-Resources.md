@@ -1044,6 +1044,7 @@ Original conceptual flow separating extraction and transactional checkpoints fro
 |---|---|
 | [AI model routing and fallback](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/ai-model-routing-policy.svg) | [Model routing and cost management](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Model-Selection-Routing-Privacy-and-Cost-Management#3-routing-policy--safe-fallback) |
 | [OpenSCAD preset to print file](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/openscad-preset-to-export.svg) | [OpenSCAD project structure](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenSCAD-Project-Structure-Parameters-and-Libraries#command-line-export--automation) |
+| [CAD design to verified fit loop](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/cad-design-to-fit-verification-loop.svg) | [CAD & 3D Printing](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CAD#cad-design-to-fit-loop) |
 | [OpenSCAD shortcuts cheat sheet](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/CAD/OpenSCAD/images/openscad-shortcuts-cheatsheet.svg) | [OpenSCAD keyboard shortcuts](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenSCAD-Keyboard-and-Mouse-Cheat-Sheet#-purpose) |
 
 ---
