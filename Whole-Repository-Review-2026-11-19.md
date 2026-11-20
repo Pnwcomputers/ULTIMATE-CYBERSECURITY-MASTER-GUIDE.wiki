@@ -397,6 +397,10 @@ Reviewed `Cryptography/Classical/security.md` as a focused command and Unicode-r
 
 Reviewed `Cryptography/Classical/alphabets.md` as a focused character-table and Unicode-semantics pass. Added a comparison diagram showing that NFKC folds a mathematical styled letter to its compatibility character while a visually similar character from another script remains distinct; clarified that confusable skeletons are comparison signals and linked the Unicode character chart and standards. Rechecked the displayed Morse, ICAO/NATO, Braille, ASCII, homoglyph and cipher-adjacent examples; no table errors were found. The diagram fills a distinct teaching gap in this reference page and complements, rather than duplicates, the IDN response flow in `security.md`. No tests were run. Sources: [Unicode Mathematical Alphanumeric chart](https://www.unicode.org/Public/18.0.0/charts/nameslist/1d400/), [UAX #15](https://www.unicode.org/reports/tr15/), and [UTS #39](https://www.unicode.org/reports/tr39/).
 
+## Leetspeak Reference and Diagram Review — 2026-11-20
+
+Reviewed `Cryptography/Classical/leetspeak.md` as a focused example and rendering pass. Fixed malformed Markdown code spans in both Y rows, and added a short transformation diagram showing that common leet substitutions produce readable variants without a key or encryption. The existing substitution tables remain the right detailed reference; the new diagram adds a quick conceptual overview. Updated the review date. No cracking command or toolkit was run. No tests were run.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
