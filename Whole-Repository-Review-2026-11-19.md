@@ -405,6 +405,10 @@ Reviewed `Cryptography/Classical/leetspeak.md` as a focused example and renderin
 
 Reviewed the Unicode-style fallback in `Cryptography/Classical/cipher_toolkit.py` against the Alternative Alphabets reference. When the small-caps style has no encoded glyph for X, the helper previously returned uppercase `X`, while the reference table specifies lowercase `x`; the fallback now matches the documented output. No toolkit command or tests were run locally. CI will check the change.
 
+## Build-Your-Own Alphabet Workflow Review — 2026-11-20
+
+Reviewed `Cryptography/Classical/build-your-own.md` as a focused instructional-flow pass. Added a Mermaid workflow that puts token boundaries, round-trip decoding, rendering, and Unicode handling in sequence, and explicitly labels the exercise as representation design rather than cryptographic security. Rechecked the ZEBRAS keyed-alphabet mapping and `ATTACK AT DAWN` example; the mapping is consistent. The existing construction-method table and numbered checklist remain the detailed reference. No code or tests were run.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
