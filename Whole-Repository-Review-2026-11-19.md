@@ -380,6 +380,11 @@ Reviewed `Cryptography/solokeys-guide.md` against the current Solo 2 upstream RE
 
 Reviewed `Cryptography/Classical/mary-queen-of-scots.md` against the National Archives, British Library, National Museums Scotland, the 2023 `Cryptologia` paper and CrypTool's research summary. The central distinctions were supported: the 1586 Babington correspondence and the 1578–1584 Castelnau letters are separate corpora, and the 2023 paper concerns the latter. Added a two-lane timeline to make that separation and the archival handling easier to follow. The guide's invented miniature nomenclator remains clearly labeled as original teaching material; no historical key was reconstructed or independently transcribed. No tests were run. Sources: [The National Archives' cipher-sheet account](https://www.nationalarchives.gov.uk/education/teaching-resources/elizabeth-i-monarchy-part-two/), [British Library, The Gallows Letter](https://www.bl.uk/stories/blogs/posts/the-gallows-letter), [National Museums Scotland chronology](https://www.nms.ac.uk/discover-catalogue/life-and-deathline-of-mary-queen-of-scots), [2023 Cryptologia article](https://doi.org/10.1080/01611194.2022.2160677), and [CrypTool research summary](https://www.cryptool.org/en/posts/marystuartciphers/).
 
+
+## Deciphering Workbook Visual and Arithmetic Review — 2026-11-20
+
+Reviewed `Cryptography/Classical/deciphering-workbook.md` as a focused workflow and example pass. Manually checked the displayed Caesar/affine, transposition, Vigenère, Hill, and reused-pad examples; no arithmetic or explanation errors were found. Added a Mermaid overview that branches between representation decoding and cipher analysis, then carries known-key and unknown-key paths through full-text consistency and uncertainty reporting. No solver or toolkit code was run. The diagram is an overview of the existing numbered method, not a claim of automatic detection or unique recovery.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
