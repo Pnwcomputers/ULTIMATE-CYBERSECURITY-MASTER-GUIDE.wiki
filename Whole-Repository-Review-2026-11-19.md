@@ -355,6 +355,11 @@ Reviewed the TLS portion of `Cryptography/applied-crypto.md` as a focused subsec
 
 Reviewed the MFA methods in `Cryptography/applied-crypto.md` as a focused subsection pass. Clarified that NIST classifies PSTN-delivered out-of-band authentication as restricted, that acceptance requires risk assessment and user notice, and that an unrestricted alternative at the required assurance level must be available. Added examples of SIM/device-change and number-porting risk signals. The existing authentication-record diagram remains useful for the storage distinctions; no new diagram was needed. No identity provider, authenticator, or account was tested. No tests were run. Source: [NIST SP 800-63B-4, PSTN and restricted authenticator requirements](https://pages.nist.gov/800-63-4/sp800-63b.html).
 
+
+## Security Keys and Passkeys Guide Review — 2026-11-20
+
+Reviewed `Cryptography/security-keys-passkeys.md` as a focused terminology and certification pass. Checked its FIDO L1/L1+/L2/L3/L3+ distinctions against the current FIDO Alliance security-level overview and certification references, and its NIST assurance-level distinction against SP 800-63B-4. The page already has separate authentication-flow, recovery-path, and protocol-boundary diagrams; they cover these claims, so no new visual was needed. Updated its review date. No device or identity service was tested. No tests were run. Sources: [FIDO Authenticator Security Levels](https://fidoalliance.org/security-certification-authenticator-security-levels/), [FIDO certification requirements](https://fidoalliance.org/certification/authenticator-certification-levels/), and [NIST SP 800-63B-4](https://pages.nist.gov/800-63-4/sp800-63b.html).
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
