@@ -161,6 +161,11 @@ The substantive configuration guide revision proposed in PR #423 is already pres
 
 Added an accessible diagram that separates written scope, restricted scanning, local redaction, metadata-only LLM review, owner verification, and response. Reworked the guide to remove discovery-oriented usage, clarify that this AgentFlow does not scan repositories, require local redaction because scanner/API exports may include sensitive fields, and prevent severity, impact, or urgency from being inferred from a pattern match. Updated history-cleanup guidance to defer to GitHub's coordinated sensitive-data-removal process and added official API, pattern-coverage, history-removal, and rate-limit references. No repositories were scanned and no credentials were handled.
 
+
+## Vulnerability Report Generator evidence review — 2026-11-20
+
+Replaced an outdated Apache/CVE example containing an exploit payload and removed unsupported business-impact estimates, fixed scoring assumptions, and unverified remediation commands. Reframed the flow as a report-drafting aid that distinguishes observation, hypothesis, and independently confirmed results; preserves CVSS version/vector and source; avoids inventing impact; and requires human verification before publication. Added an accessible evidence-review diagram and current FIRST/NVD/CWE references. No vulnerability testing was performed.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)

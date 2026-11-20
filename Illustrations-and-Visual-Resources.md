@@ -97,6 +97,12 @@ These are editable SVG reference diagrams embedded within the relevant chapter. 
 |---|---|---|
 | [GitHub secret alert redaction workflow](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/github-secrets-redaction-owner-response.svg) | [GitHubSecrets AgentFlow](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/GitHubSecrets-AgentFlow#scope-and-safety) | Keeps credential values in restricted scanner systems, separates the metadata-only AgentFlow, and leaves verification and response with the authorized owner |
 
+## Vulnerability Report Evidence Review
+
+| Diagram | Embedded guide | Why it belongs |
+|---|---|---|
+| [Vulnerability report evidence review](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/vulnerability-report-evidence-review.svg) | [VulnReportGenerator AgentFlow](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/VulnReportGenerator-AgentFlow#purpose) | Separates evidence status, scoring sources, impact bounds, remediation review, and human approval |
+
 ## AI Agent Lanes, Durable Handoffs & Data Execution Gates
 
 | Visual | Embedded Guide | Source-Aligned Concepts |
