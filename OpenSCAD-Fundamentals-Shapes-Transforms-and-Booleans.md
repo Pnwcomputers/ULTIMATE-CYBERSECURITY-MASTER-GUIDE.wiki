@@ -47,7 +47,7 @@ Full list: [Keyboard & Mouse Cheat Sheet](https://github.com/Pnwcomputers/ULTIMA
 > Turn on **Design → Automatic Reload and Preview** and edit in your own editor (VS Code, Neovim). OpenSCAD re-previews every time you save.
 
 > [!NOTE]
-> **Which version?** The last formal release is still **2021.01**. The project's download page offers **development snapshots** (nightly builds) and recommends enabling the newer **Manifold** geometry engine in Preferences for a large speed-up; in recent snapshots it is already the default (Preferences → Advanced → 3D Rendering → Backend; `--backend=manifold` on the command line). Everything in this guide works on both. On Linux the nightly package (`openscad-nightly`) installs alongside the release. As of mid-November 2026 the OpenSCAD repository also carries a **2026.11 release-candidate** tag, so a new stable release may be close; check the downloads page.
+> **Which version?** The last formal release is still **2021.01**. The project's download page offers **development snapshots** (nightly builds) and recommends enabling the newer **Manifold** geometry engine in Preferences for a large speed-up; in recent snapshots it is already the default (Preferences → Advanced → 3D Rendering → Backend; `--backend=manifold` on the command line). Everything in this guide works on both. On Linux the nightly package (`openscad-nightly`) installs alongside the release. As of November 2026, the project download site lists **OpenSCAD 2026.11-RC0** as a release candidate. A release candidate is for wider testing, not a stable release; check the [official downloads page](https://openscad.org/downloads.html) for current stable and prerelease builds.
 
 ---
 
@@ -309,7 +309,8 @@ echo(str("Tab strain = ", round(strain * 1000) / 10, " %"));
 - [Project Structure & Parameters](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenSCAD-Project-Structure-Parameters-and-Libraries): files, Customizer, libraries and command-line exports
 - [Mockups & Fit Checks](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Mocking-Up-Hardware-and-Proving-It-Fits): modeling hardware and proving it fits
 - [GPS Cradle Tutorial](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tutorial-T-Embed-CC1101-Sleeve-With-GT-U7-GPS-Pod): every technique on this page used in one real part
-- [OpenSCAD Cheat Sheet](https://openscad.org/cheatsheet/) and [User Manual](https://en.wikibooks.org/wiki/OpenSCAD_User_Manual) (official)
+- [OpenSCAD Cheat Sheet](https://openscad.org/cheatsheet/) and [OpenSCAD documentation downloads](https://files.openscad.org/documentation/)
+- [OpenSCAD User Manual](https://en.wikibooks.org/wiki/OpenSCAD_User_Manual) (community-maintained on Wikibooks)
 
 ---
 [⬅️ Back to Master Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) | [🎯 Role Navigation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Start-Here-Your-Complete-Cybersecurity-Guide-Collection) | [Legal Notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice)

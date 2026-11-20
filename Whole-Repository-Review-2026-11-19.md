@@ -112,6 +112,12 @@ A focused visual review found two explanations that benefit from diagrams: PRoot
 
 The OpenSCAD fundamentals page already described inside-out transform evaluation accurately, but its two code examples left the spatial difference implicit. Added an accessible vector diagram showing the rotate-then-translate result beside translate-then-rotate, including the origin and the cube's path. The transform sequence was checked against the OpenSCAD manual; no model was executed.
 
+
+
+## OpenSCAD release and reference attribution follow-up — 2026-11-20
+
+Checked the release statement against the project's download page and release-candidate directory: the stable download remains distinct from the listed 2026.11-RC0 prerelease. The guide now links to that official status page and labels the Wikibooks User Manual as community-maintained, while also linking the project's documentation downloads. No software was installed.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
