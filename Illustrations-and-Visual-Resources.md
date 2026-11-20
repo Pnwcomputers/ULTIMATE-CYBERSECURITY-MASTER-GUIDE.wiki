@@ -79,6 +79,12 @@ These are editable SVG reference diagrams embedded within the relevant chapter. 
 |---|---|
 | [Nmap analysis evidence gates](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/nmap-agentflow-evidence-gates.svg) | [AnythingLLM Nmap Analyzer](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/NmapAnalyzer-AgentFlow#flow-information) |
 
+## Breach Exposure Metadata Privacy
+
+| Diagram | Embedded guide | Why it belongs |
+|---|---|---|
+| [HIBP metadata privacy workflow](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/hibp-breach-metadata-privacy-workflow.svg) | [Breach Exposure Check AgentFlow](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Breach-Exposure-Check-AgentFlow#suggested-flow) | Shows consent, metadata minimization, interpretation limits, and owner-directed next steps |
+
 ## AI Agent Lanes, Durable Handoffs & Data Execution Gates
 
 | Visual | Embedded Guide | Source-Aligned Concepts |
