@@ -258,6 +258,25 @@ Client presentation preparation
 - [flow-vulnreport_gen.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/VulnReportGenerator-AgentFlow) - Final output flow for report generation
 - [../ai_prompts.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Ultimate-AI-Prompt-Engineering-2026-Edition) - Prompt patterns used within each flow
 
+## Analyst-Gated Workflow Map
+
+Chaining flows should not silently expand scope. Treat outputs from one flow as unverified inputs to the next; require a human scope and evidence review at each handoff.
+
+```mermaid
+flowchart LR
+    A[Written scope and approved data] --> B[DomainRecon]
+    B --> C[Analyst verifies ownership and asset scope]
+    C --> D[EmailOSINT or BreachChecker]
+    D --> E[Analyst reviews privacy and provider disclosures]
+    E --> F[ThreatIntelCheck]
+    F --> G[Vulnerability research]
+    G --> H[Analyst validates source claims and impact]
+    H --> I[Report with provenance, uncertainty, and evidence]
+    C -. out of scope .-> X[Stop and document]
+    E -. unapproved disclosure .-> X
+    H -. unverified claim .-> X
+```
+
 * * *
 
 📄 **Source:** [`AI/AnythingLLM/anything_llm_agentflows.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/AI/AnythingLLM/anything_llm_agentflows.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/AI/AnythingLLM/anything_llm_agentflows.md) | ⬅️ [Back to Artificial Intelligence](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Artificial-Intelligence)

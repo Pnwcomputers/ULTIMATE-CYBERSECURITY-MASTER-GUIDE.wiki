@@ -614,6 +614,22 @@ Ubuntu: https://ubuntu.com/security/${cve_id}
 - [flow-vulnreport_gen.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/VulnReportGenerator-AgentFlow) - CVE data feeds into vulnerability reports
 - [flow-threat_intel.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ThreatIntelCheck-AgentFlow) - Threat intel on active CVE exploitation
 
+## Evidence Path at a Glance
+
+The documented flow retrieves an NVD page and asks the model to draft an analysis. The model output is a research aid; confirm each consequential claim against authoritative advisories before using it.
+
+```mermaid
+flowchart LR
+    A[Analyst enters CVE or product/version] --> B{Input valid?}
+    B -- no --> C[Request correction]
+    B -- yes --> D[Fetch NVD page]
+    D --> E[LLM drafts structured summary]
+    D -- unavailable, throttled, or empty --> F[Mark evidence unavailable]
+    E --> G[Analyst checks NVD, CISA KEV, and vendor advisory]
+    F --> G
+    G --> H[Record sources, retrieval time, and verified findings]
+```
+
 * * *
 
 📄 **Source:** [`AI/AnythingLLM/flow-cve_lookup.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/AI/AnythingLLM/flow-cve_lookup.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/AI/AnythingLLM/flow-cve_lookup.md) | ⬅️ [Back to Artificial Intelligence](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Artificial-Intelligence)

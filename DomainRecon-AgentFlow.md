@@ -367,6 +367,22 @@ Use the vendor’s current documented API operation through an approved server-s
 - [flow-email_osint.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Email-Account-Exposure-Review) - Email OSINT on contacts from this domain
 - [anything_llm_agentflows.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AnythingLLM-AgentFlow-Workflow-Examples) - DomainRecon is the standard first step in the recon chain
 
+## Data Path & Scope Boundary
+
+Certificate-transparency, WHOIS, reverse-IP, and DNS results are leads, not proof of ownership. The security-header request is an active web request; run it only when that specific host is in scope.
+
+```mermaid
+flowchart LR
+    A[Authorized domain] --> B[Passive CT, WHOIS, DNS, and reverse-IP sources]
+    B --> C[Normalize and deduplicate candidate assets]
+    C --> D{Is active HTTP checking approved for this host?}
+    D -- no --> E[Keep as passive lead; do not probe]
+    D -- yes --> F[Fetch security headers]
+    E --> G[Analyst verifies ownership and provenance]
+    F --> G
+    G --> H[Report evidence, timestamps, and unresolved leads]
+```
+
 * * *
 
 📄 **Source:** [`AI/AnythingLLM/flow-domain_recon.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/AI/AnythingLLM/flow-domain_recon.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/AI/AnythingLLM/flow-domain_recon.md) | ⬅️ [Back to Artificial Intelligence](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Artificial-Intelligence)

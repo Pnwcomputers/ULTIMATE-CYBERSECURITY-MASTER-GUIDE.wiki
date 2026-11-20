@@ -489,6 +489,32 @@ docker compose up -d
 - [graylog.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Graylog-SIEM-Deployment-Guide) - Graylog alternative
 - [../Endpoint-Visibility/Windows/sysmon.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Windows-Sysmon-Deployment-Guide) - Sysmon data source for Wazuh agents
 
+## Data Flow & Trust Boundaries
+
+This logical view reflects the single-node deployment described on this page. Restrict enrollment, agent, API, and dashboard access to their intended endpoint or administrator networks, and use the release-specific TLS configuration.
+
+```mermaid
+flowchart LR
+    subgraph Endpoints
+        A[Windows/Linux agents]
+    end
+    subgraph Wazuh host or isolated stack
+        B[Manager: collection and analysis]
+        C[Indexer: alert storage and search]
+        D[Dashboard: analyst interface]
+        E[Wazuh API]
+    end
+    A -->|1514 agent events| B
+    A -.->|1515 enrollment, restricted| B
+    B -->|authenticated/TLS forwarding| C
+    C --> D
+    E --> D
+    F[Administrator on VPN or management subnet] -->|HTTPS| D
+    F -->|restricted API| E
+    G[Untrusted networks] -. blocked .-> D
+    G -. blocked .-> E
+```
+
 * * *
 
 📄 **Source:** [`IncidentResponse/SIEM/wazuh.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/SIEM/wazuh.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/IncidentResponse/SIEM/wazuh.md) | ⬅️ [Back to Incident Response](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Incident-Response)
