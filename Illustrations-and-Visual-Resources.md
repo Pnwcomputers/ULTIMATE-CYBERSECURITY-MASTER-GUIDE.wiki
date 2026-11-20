@@ -2,7 +2,7 @@
 
 <a id="diagram-and-image-asset-index"></a>
 
-_Visual placements updated: 2026-11-18. Historical visual content has not been re-authenticated against live equipment._
+_Visual placements updated: 2026-11-19. Historical visual content has not been re-authenticated against live equipment._
 
 Return to [the main guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) or [the visual reference notes](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Visual-Reference-Notes-and-Original-Captions).
 
@@ -102,6 +102,18 @@ These original accessible diagrams are embedded in their canonical chapters and 
 | [Linux Privilege & Vendor Patch Triage](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/linux-privilege-risk-and-vendor-patch-triage.svg) | [Linux Privilege Escalation Checklist](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Linux-Privilege-Escalation) | Versioned vendor CVEs, distro backports, effective sudo/SUID/cron checks and safe remediation |
 | [Arduino Board, Port & Bootloader Diagnostics](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/arduino-ide-board-port-bootloader-diagnostics.svg) | [Arduino IDE Multi-Platform Setup](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Arduino-IDE-Multi-Platform-Setup-Guide) | Installed board core, physical USB interface and upload protocol must be diagnosed separately |
 | [OSINT/CTI Source Quality to Detection](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/osint-cti-source-quality-to-detection.svg) | [OSINT & Threat Intelligence Deep Dive](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OSINT-and-Threat-Intelligence-A-Deep-Dive) | Source provenance, corroboration, time-sensitive IOCs, behavior mapping and detected-outcome evidence |
+
+## Reverse Engineering, Wireless Survey, Account Response & Cyberdeck Diagrams
+
+Original, editable SVG figures are placed in the relevant guides. Captions distinguish conceptual design from live evidence and link to official sources where available.
+
+| Diagram | Embedded Guide | What the Diagram Clarifies |
+|---|---|---|
+| [Ghidra Analysis and Validation](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/ghidra-analysis-hypothesis-validation.svg) | [Ghidra Master Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Ghidra-Master-Guide) | Inferred control flow and decompilation are hypotheses requiring independent analyst checks |
+| [REMnux Isolation Boundaries](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/remnux-malware-analysis-network-isolation.svg) | [REMnux Malware Analysis](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/REMnux-Malware-Analysis-Reverse-Engineering-and-DFIR-Workstation-Guide) | Evidence intake, static-analysis guest, optional isolated execution VM and safe export |
+| [Kismet GPS and Log Retention](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/kismet-wardrive-gps-log-retention-flow.svg) | [Kismet Wireless Survey](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kismet-Linux-Wireless-Surveys-and-Wardrive-Mode) | Wireless observations, location-fix gate, additive log types and sharing approval |
+| [Identity Alert Investigation](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/identity-alert-investigation-evidence-containment.svg) | [Unauthorized Access Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Unauthorized-Access-Investigation-Playbook) | Corroborate access events and contextual identity risk before containment |
+| [Cyberdeck Trust Boundaries](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/cyberdeck-zone-policy-logical-architecture.svg) | [Cyberdeck Public Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/PNWC-Cyberdeck) | Logical GL.iNet/MikroTik path, intended zones and hardware validation caveat |
 
 ## Repository-Wide Audit & Evidence Diagram
 
