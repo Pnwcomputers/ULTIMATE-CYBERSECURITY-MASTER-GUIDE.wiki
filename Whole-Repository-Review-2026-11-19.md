@@ -73,6 +73,12 @@ The PDFs are imported reference material, so the review adds warnings and dispos
 - Source and documentation files were screened broadly, but not every technical claim was revalidated against primary sources. This review is not a penetration test, a legal/license opinion, or a runtime certification of the archive.
 - Local tests were not run. The pull request's existing CI checks should be used to validate the changed files before merge.
 
+## Checklists follow-up — 2026-11-19
+
+A targeted read of the AppLocker and on-premises Exchange checklists found that the existing historic material needed current defensive context. AppLocker now has a staged audit-to-enforcement diagram with event review and rollback, and notes that a collection marked Not configured may still enforce existing rules; effective policy and explicit collection modes must be checked. Exchange now distinguishes shared and split Active Directory permissions, directs reviewers to effective ACL evidence, and separates server compromise from conditional domain-level impact. It also notes that Exchange 2016 and 2019 reached end of support in October 2025 and points to current Exchange SE/build information.
+
+The AppLocker and Exchange legacy links remain labeled historical; these pages are not current offensive runbooks. Microsoft documentation was used for the current policy and Exchange claims. This is a targeted Checklists pass, not validation of every checklist or every claim in the section.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
