@@ -115,6 +115,12 @@ These are editable SVG reference diagrams embedded within the relevant chapter. 
 |---|---|---|
 | [OpenClaw use-case safety workflow](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/openclaw-use-case-safety-workflow.svg) | [OpenClaw Use Cases](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenClaw-Use-Cases-and-Prompt-Examples#before-using-a-prompt) | Connects data minimization, channel/scope checks, least-privilege tools, verification, and human approval |
 
+## AI Project Workspace Trust and Evidence Boundaries
+
+| Diagram | Embedded guide | Why it belongs |
+|---|---|---|
+| [AI project workspace trust boundaries](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/ai-project-workspace-trust-boundaries.svg) | [AI Projects, Notebooks, GPTs, Plugins and Reusable Assistants](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Projects-Notebooks-GPTs-Plugins-and-Reusable-Assistants#step-1--establish-the-trust-boundary) | Separates project context from host permissions, connected tools, provider data paths, human verification, and evidence handoff |
+
 ## Five-Layer Prompt to Evidence Handoff
 
 | Diagram | Embedded guide | Why it belongs |

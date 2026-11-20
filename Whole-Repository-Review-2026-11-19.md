@@ -181,6 +181,11 @@ Replaced unsafe or privacy-invasive prompt examples for individual background ch
 
 Added an accessible diagram for the guide's five instruction layers, verification, human approval, and durable handoff. Clarified that local inference does not make connected tools, message channels, logs, memory, telemetry, and backups local. Updated the review date; no external model or integration was invoked.
 
+
+## AI project workspace trust-boundary follow-up — 2026-11-20
+
+Added an accessible conceptual diagram separating approved project files, AI host permissions, connected tools/providers, human verification, and evidence handoff. Clarified that a project workspace does not automatically cover connected services, provider processing, logs, or backups. Corrected the custom GPT retirement deferral date from February 11 to February 28, 2027, and clarified that the later date only applies to qualifying approved workspaces. Checked current OpenAI Projects and GPT retirement guidance; actual account dates and controls remain workspace-specific. No external models, integrations, or user data were accessed. Sources: [ChatGPT Projects](https://help.openai.com/en/articles/10169521-projects-in-chatgpt), [Custom GPT retirement and migration FAQ](https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq).
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
