@@ -115,6 +115,12 @@ These are editable SVG reference diagrams embedded within the relevant chapter. 
 |---|---|---|
 | [Domain reconnaissance scope and evidence flow](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/domain-recon-scope-evidence-flow.svg) | [DomainRecon AgentFlow](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/DomainRecon-AgentFlow#purpose) | Separates third-party public-source queries, unverified leads, an optional active HTTP check, and human scope confirmation |
 
+## Offensive AI Engagement Scope and Stop Gates
+
+| Diagram | Embedded guide | Why it belongs |
+|---|---|---|
+| [Authorized AI red-team engagement gates](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/offensive-ai-authorized-engagement-gates.svg) | [Offensive AI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Offensive-AI#chapter-2-the-engagement---an-ai-red-teamers-methodology) | Connects written scope, bounded synthetic tests, stop conditions, safe validation, and reporting |
+
 ## OpenClaw Use-Case Safety Workflow
 
 | Diagram | Embedded guide | Why it belongs |
