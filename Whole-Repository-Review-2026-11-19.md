@@ -196,6 +196,11 @@ Replaced categorical claims about role prompting, “lost in the middle,” mode
 
 Updated the review date and added an accessible conceptual diagram to distinguish host policy and project scope, retrieved reference data, live system readbacks, model output, and verified handoff. The existing guide already stated that untrusted retrieved text remains data, authorization should filter retrieval before ranking, and live state outranks cached notes; those core recommendations were retained. No platform-specific permissions or retrieval behavior is claimed by the diagram.
 
+
+## Promptfoo red-team evaluation data-path follow-up — 2026-11-20
+
+Added an accessible conceptual diagram distinguishing attack generation, target-under-test calls, grading, human review, telemetry, and stored artifacts. Updated the privacy note to explain that the attack-generation/grading provider is separate from the target; a local target does not make generation local, and Promptfoo documents remote generation/proxy behavior plus `PROMPTFOO_DISABLE_REDTEAM_REMOTE_GENERATION=true` for disabling remote generation. Requires checking all configured endpoints, logs, and artifacts for the installed version. No evaluation was run. Source: [Promptfoo red-team configuration](https://www.promptfoo.dev/docs/red-team/configuration/).
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
