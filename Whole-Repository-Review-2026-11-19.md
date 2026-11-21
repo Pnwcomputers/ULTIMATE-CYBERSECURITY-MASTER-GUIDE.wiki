@@ -985,6 +985,18 @@ lab assertions run. All eight Phase 2 and 3 labs passed with Windows Python
 the run before starting a lab. This evidence covers the local synthetic labs;
 broker, external service and Phase 1 walkthrough validation are separate.
 
+## Publisher reference and timeout follow-up — 2026-11-21
+
+Corrected three NanoRFE occurrences that failed certificate validation on
+the old hostname. The publisher's calibration note and V2 manual loaded on
+the canonical domain. Updated SatDump, NFC and PlutoSDR references to
+reachable upstream material. Recorded the CRXcavator documentation timeout
+without asserting current service availability. Replaced the timeout-prone
+public NIDS test with an offline Suricata procedure and checked its Bash
+syntax and documented flags. No capture was replayed. Direct checks of the
+Kingst and EM Microelectronic publisher URLs returned HTTP 200. The XGecu
+host and device-list request still timed out and need independent follow-up.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
