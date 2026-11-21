@@ -1100,6 +1100,23 @@ observation. The recheck found zero candidates in the public-HTTP
 category. Lab and documentation addresses remain in other categories.
 This review did not measure live link availability.
 
+## Worksheet completeness and source checks — 2026-11-21
+
+Reviewed the 122 empty-table candidates against the November 11 record and
+current headings. Of the ten unmatched rows, nine are operator-input fields
+in two worksheets. The remaining row was spacing in the OpenSCAD camera table.
+The three general incompleteness markers are two references to past findings
+and a UserLAnd package-privilege instruction. None requires a missing guide.
+
+Compared OpenSCAD GUI rendering and shortcuts with the 2021.01 publisher
+source and checked mesh export through the local 2021.01 command. The GPS
+cradle default checks exported three parts and reported an empty clash.
+Recalculated the NanoVNA worksheet's impedance, SWR, reflection phase and
+sweep spacing examples. All 14 synthetic Touchstone fixture cases passed.
+Reconciled descriptions of four historical C files with their source. The
+two command-lookup examples and two wait examples are pairs that differ
+only by trailing newline. These C examples were inspected without execution.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
