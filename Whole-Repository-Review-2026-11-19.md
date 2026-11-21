@@ -1088,6 +1088,18 @@ cannot silently replace each other. All 11 evaluator tests and the
 documented positive and benign-negative fixture passed locally. The tool
 still evaluates supplied records without contacting any SIEM.
 
+## Public HTTP reference and claim consistency — 2026-11-21
+
+Reviewed all 11 public-HTTP candidates from the local Markdown triage
+tool. Replaced five BlueZ occurrences with the upstream GitHub project.
+Reconciled claims about the disabled ip-api adapter and retired online
+IDS exercise with the current source and offline procedure. Described
+the historical RainbowCrack reference without a live download claim
+and revised the captive-portal reference to focus on defensive
+observation. The recheck found zero candidates in the public-HTTP
+category. Lab and documentation addresses remain in other categories.
+This review did not measure live link availability.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)

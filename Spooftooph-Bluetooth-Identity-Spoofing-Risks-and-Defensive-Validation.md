@@ -68,7 +68,7 @@ Some controllers support name changes but not address changes. Newer Bluetooth i
 - [Bluetooth/BLE & Radio Adapter Comparison](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bluetooth-BLE-and-Adjacent-RF-Hardware-Adapter-Comparison-and-Compatibility)
 - [BlueMaho Historical Toolkit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/BlueMaho-Legacy-Bluetooth-Toolkit-Source-Review-and-Modern-Alternatives)
 - [Kali Spooftooph Tool Reference](https://www.kali.org/tools/spooftooph/)
-- [BlueZ](http://www.bluez.org/) and [Linux Bluetooth Security](https://www.bluetooth.com/learn-about-bluetooth/key-attributes/bluetooth-security/)
+- [BlueZ](https://github.com/bluez/bluez) and [Linux Bluetooth Security](https://www.bluetooth.com/learn-about-bluetooth/key-attributes/bluetooth-security/)
 
 ---
 
