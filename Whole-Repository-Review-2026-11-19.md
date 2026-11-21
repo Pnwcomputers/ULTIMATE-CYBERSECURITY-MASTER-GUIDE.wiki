@@ -1022,6 +1022,21 @@ checks. Removed obsolete OSCP scoring advice and linked the current exam
 guide. The syntax recheck passed on 193 executable blocks across the changed
 guides. No actual device, agent, evidence image or remote connection was used.
 
+## Data Engineering Phase 1 walkthroughs — 2026-11-21
+
+Executed all five local walkthroughs from the guides in temporary storage on
+Windows with Python 3.14.3 and SQLite 3.50.4. Verified three asset records and
+repeat-run counts, the schema lab rejecting seven of ten rows and failing its
+batch gate, ETL reload and reconciliation, 11 distinct model facts, and the
+assetpipe tests plus two accepted and two quarantined rows. Invoked the
+package entry point from its extracted source without fetching dependencies.
+
+Reproduced an older observation overwriting current asset fields while
+retaining the newer timestamp. Updated the SQLite condition to gate the whole
+record, including provenance. Replayed the regression fixture and verified
+the row stayed unchanged. Documented the separately appended quarantine file
+and the distinction between a valid input and an applied update.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
