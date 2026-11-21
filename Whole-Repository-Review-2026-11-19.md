@@ -757,6 +757,11 @@ Reworked Phase 1 in `WebAppSecurity/methodology.md` with a scope-first discovery
 
 Updated Phase 2 in `WebAppSecurity/methodology.md` with scoped setup and safer operational guidance for Burp's CA certificate, redirects, manual replay, Intruder rates, active scanning, extensions, and captured-data handling. Kept the existing authorization/scope diagram because it directly illustrates this workflow. Checked current [PortSwigger scope](https://portswigger.net/burp/documentation/desktop/tools/target/scope), [out-of-scope request](https://portswigger.net/burp/documentation/desktop/settings/project/scope), [CA certificate](https://portswigger.net/burp/documentation/desktop/external-browser-config/certificate), and [Intruder resource-pool](https://portswigger.net/burp/documentation/desktop/tools/intruder/configure-attack/resource-pool) guidance. No application traffic was intercepted.
 
+
+## Security API Enrichment Workflow Visual — 2026-11-20
+
+Updated `Documentation/security-public-api-catalog.md`'s suggested integration flow with a diagram showing scope and data minimization, passive context, vulnerability/reputation lookups, provenance validation, unknown/error handling, and analyst review. Kept the existing no-deployment, privacy, and provider-limit caveats, and refreshed the review date. No API call, account, key, or integration was used.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
