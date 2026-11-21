@@ -647,6 +647,11 @@ Reviewed S3 Storage Exposure in `Cloud/aws.md`. Replaced blanket versioning and 
 
 Reviewed Enumeration & Assessment in `Cloud/azure.md`. Added a scope-to-report diagram and clarified tenant/subscription selection, approval, collector identity and release, sensitive exports, API coverage, skipped checks, and point-in-time limitations. Removed a historical note about formerly bare commands that no longer appears in the section. No tenant or subscription was queried.
 
+
+## GCP Enumeration and Assessment Review and Visual — 2026-11-20
+
+Reviewed Enumeration & Assessment in `Cloud/gcp.md`. Retained the limited, read-only examples and their caveats, then added a diagram for scope, identity/configuration verification, policy evidence collection, denied/skipped checks, export handling, and result validation. Clarified that project policy output does not provide an organization-wide or effective-permission inventory. No GCP project or organization was queried.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
