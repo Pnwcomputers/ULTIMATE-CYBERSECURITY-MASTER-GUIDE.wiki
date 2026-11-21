@@ -737,6 +737,11 @@ Reworked Phase 7 in `WebAppSecurity/methodology.md` with a diagram for modeling 
 
 Reworked Phase 8 in `WebAppSecurity/methodology.md` with an API assessment diagram and scoped checks for inventory, authentication, function/object/property authorization, data exposure, and resource controls. Clarified that schema/introspection availability alone is not a vulnerability and constrained depth/batching/resource tests to bounded environments. Replaced older introspection-tool name suggestions with approved proxy/client evidence guidance. Checked the [OWASP API Security Top 10:2023](https://api-security.owasp.org/editions/2023/en/0x11-t10/) and [GraphQL security guidance](https://graphql.org/learn/security/). No API was tested.
 
+
+## Web Assessment Reporting Methodology Review and Visual — 2026-11-20
+
+Expanded Phase 9 in `WebAppSecurity/methodology.md` with a finding-to-retest diagram and guidance for reproducible evidence, sensitive-data redaction, observed versus inferred impact, severity rationale, scope limitations, ownership, and residual-risk follow-up. Linked the repository's assessment findings lifecycle. No engagement report or customer evidence was processed.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
