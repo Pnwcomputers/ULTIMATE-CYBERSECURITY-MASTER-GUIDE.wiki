@@ -777,6 +777,11 @@ Added a change-to-deployment diagram in the Git subsection of `Data-Engineering/
 
 Added a parser-flow diagram to the event-contract subsection in `Data-Engineering/data_pipelines.md`, showing validation, normalized JSON Lines output, restricted quarantine, and counters. Clarified visually that schema-valid parsing does not establish source-event truth and that quarantined previews may still be sensitive. Reviewed the existing code and documented limits; no parser execution or production log processing was performed.
 
+
+## Secure Data Pipelines Cache Enrichment Visual — 2026-11-20
+
+Added a cache-enrichment diagram to the Redis/Memcached subsection in `Data-Engineering/data_pipelines.md`, showing feed validation, authoritative snapshots, cache lookup, fresh matches, misses/expiry, and unavailable outcomes. Preserved the distinction between cache absence and a completed authoritative no-match result. No cache or provider was queried.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
