@@ -53,6 +53,14 @@ This folder stores diagrams as shared assets. Embed them in the **topic guide wh
 | [Processing cadence timeline](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/data-processing-cadence-timeline.svg) | [Data engineering fundamentals](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Data-Engineering-Fundamentals#5-batch-micro-batch-and-streaming) | Compares how the same arrivals are grouped and processed |
 | [Assessment finding and retest decisions](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/assessment-finding-retest-disposition.svg) | [Assessment findings lifecycle](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Client-Assessment-Findings-DefectDojo-and-Retesting-Workflow#end-to-end-case-process) | Separates retest evidence from acceptance of residual risk |
 
+## Sampling, Memory and Evidence Handling
+
+| Diagram | Where embedded | Why it belongs |
+|---|---|---|
+| [NanoVNA segmented sweep sampling](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/nanovna-segmented-sweep-sampling.svg) | [NanoVNA-Saver guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/nanovna-08-PC-Software-Data-Export-and-Firmware#the-segmented-sweep--the-killer-feature) | Shows the effect of denser frequency sampling on a narrow dip |
+| [Python processing and memory bounds](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/python-processing-memory-bounds.svg) | [Python data processing](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Python-for-Data-Processing#1-stream-do-not-load) | Shows where records accumulate and where incremental processing releases them |
+| [Dionaea event and sample boundaries](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/dionaea-event-and-sample-boundaries.svg) | [Dionaea](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Dionaea-Malware-Capturing-Honeypot) | Separates monitoring metadata from quarantined untrusted files |
+
 ## Setup and Capability Readback
 
 | Diagram | Where embedded | Why it belongs |
@@ -919,9 +927,9 @@ Original conceptual figures; source links and evidence limits appear in the guid
 | [scuba configuration assessment](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/scuba-configuration-assessment.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Microsoft-365-and-Entra-Configuration-Assessment-with-CISA-ScubaGear) |
 | [scuba findings to controlled change](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/scuba-findings-to-controlled-change.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Microsoft-365-and-Entra-Configuration-Assessment-with-CISA-ScubaGear) |
 
-## Additional Asset Awaiting Placement
+## Historical Asset With Cropped Labels
 
-- [advnacedflows.jpg](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/advnacedflows.jpg) — a large image with an ambiguous filename. **Not embedded automatically** because its intended subject has not been visually verified; avoid mismatched or misleading placement. Review the image and rename or document its subject before assigning it.
+- [advnacedflows.jpg](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/advnacedflows.jpg) is a simplified CPU, RAM and storage illustration. The right edge cuts through the storage node and its labels. The [Python data processing guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Python-for-Data-Processing#1-stream-do-not-load) uses an original, complete illustration to explain how file reading affects memory.
 
 ## rtl_433 Telemetry Lab Visuals
 

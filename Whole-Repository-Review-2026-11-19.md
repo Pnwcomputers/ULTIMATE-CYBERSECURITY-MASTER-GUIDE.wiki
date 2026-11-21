@@ -913,6 +913,15 @@ Added a calculated 50 Ω Smith chart, a processing cadence timeline and a findin
 disposition flow. Each shows a relationship that the adjacent reference tables
 leave implicit. The chart, events and assessment decisions are illustrative.
 
+## Manual visual review, sampling and evidence boundaries — 2026-11-21
+
+Compared the NanoVNA software and calibration pages, Python processing and
+schema guides, and the honeypot and incident-response references. Added figures
+for segmented sweep sampling, memory retained by eager and incremental
+processing, and monitoring records versus quarantined files. Reviewed the
+unplaced historical CPU/RAM/storage image and documented its cropped labels.
+Rendered the new figures and checked each with its guide and the visual index.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
