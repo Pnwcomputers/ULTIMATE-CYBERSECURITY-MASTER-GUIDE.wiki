@@ -8,6 +8,28 @@ Return to [the main guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURIT
 
 This folder stores diagrams as shared assets. Embed them in the **topic guide where they clarify a specific procedure** rather than repeating the same figure across multiple unrelated README pages. Captions should identify a diagram as conceptual when it does not describe a validated PNWC deployment.
 
+## Additional Guide Diagrams
+
+| Diagram | Where embedded | Why it belongs |
+|---|---|---|
+| [AUR package review](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/aur-package-review-build-install.svg) | [Arch Linux cheat sheet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Arch-Linux-Command-Cheat-Sheet-and-Reference) | Source and build review before installation |
+| [Persistence validation safety](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/authorized-persistence-validation.svg) | [Domain persistence checklist](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Domain-Persistence), [persistence checklist](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Persistence) | Authorization, cleanup, and verifying restored state |
+| [GreatFET I2C observation](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/greatfet-authorized-i2c-workflow.svg) | [GreatFET One](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/GreatFET-One-with-Add-On-Boards) | Bus ownership, voltage, and observation gates |
+| [Local LLM data paths](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/local-llm-data-paths.svg) | [Offline LLMs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Build-a-Local-LLM-System-with-Dolphin-Ollama-and-AnythingLLM) | Local, remote, and optional network data paths |
+| [Marauder firmware selection](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/marauder-firmware-selection.svg) | [Wi-Fi Marauder guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/WiFi-Marauder-Guide) | Board compatibility and firmware verification |
+| [OPNsense rules and SPAN visibility](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/opnsense-rules-and-span-visibility.svg) | [Homelab setup](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Penetration-Testing-Home-Lab-Guide) | Distinguishes firewall enforcement from sensor visibility |
+| [OSINT evidence publication](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/osint-evidence-publication-decision.svg) | [OSINT guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OSINT-Open-Source-Intelligence-Basic-General-Guide) | Source corroboration and release review |
+| [OSINT scope and collection](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/osint-opsec-scope-decision.svg) | [Linux cheat sheet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Linux-Command-Cheat-Sheet-and-Reference-Debian-Based), [OSINT index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Open-Source-Intelligence-OSINT) | Scope checks and permitted collection |
+| [OWASP Top 10 category changes](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/owasp-top10-2021-to-2025-changes.svg) | [OWASP Top 10](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OWASP-Top-10-Deep-Dive) | Category changes between editions |
+| [PCI DSS scope and validation](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/pci-dss-scope-and-validation.svg) | [Compliance overview](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Compliance) | Scope, applicability, and validation evidence |
+| [Raspberry Pi onboard Wi-Fi support](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/raspberry-pi-onboard-wifi-support.svg) | [Specialized Topics](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SPECIALIZED-TOPICS-GUIDE), [CM5 setup](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/uConsole-Setup-Guide-CM5-Configuration) | Board, chipset, and driver compatibility checks |
+| [Space RF testing authorization](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/space-rf-transmission-authorization-flow.svg) | [Space Security Part I](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Part-I-Foundations-of-Space-Security) | Boundaries for receive-only observation and authorized transmission |
+| [Suricata NFQUEUE failure modes](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/suricata-nfqueue-failure-modes.svg) | [Suricata and Zeek](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Intrusion-Detection-and-Intrusion-Prevention-with-Suricata-and-Zeek) | Packet handling when the inspection path is unavailable |
+| [T48 supported chip reading](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/t48-supported-chip-read-workflow.svg) | [T48 programmer](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/T48-TL866-3G-IC-Programmer) | Part identification, voltage, and readback verification |
+| [Unicode and IDN risk assessment](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/unicode-idn-risk-assessment.svg) | [Classical cryptography security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Security-Relevance) | Interpretation of visual similarity in identifiers |
+| [USB-to-UART safe observation](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/usb-uart-safe-observation.svg) | [BitPirate](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/USB-to-UART-Adapter-CH340-FT232R) | Voltage checks and receive-only observation |
+| [Passive and active wireless scope](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/wireless-passive-active-boundary.svg) | [Network audit playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/WIRELESS-and-NETWORK-SECURITY-AUDIT-PLAYBOOK) | Separates passive observations from actions requiring approval |
+
 ## Secure Data Pipeline Operations
 
 | Diagram | Where embedded | Why it belongs |
@@ -554,7 +576,9 @@ Original conceptual figures; source links and evidence limits appear in the guid
 | Diagram | Embedded guide |
 |---|---|
 | [frameworks evidence reuse](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/frameworks-evidence-reuse.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Security-Control-Frameworks) |
-| [privacy breach notification decision paths](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/privacy-breach-notification-decision-path.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Data-Protection-Regulations) | Distinct GDPR, HIPAA, and state-law triggers |
+| [privacy breach notification decision paths](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/privacy-breach-notification-decision-path.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Data-Protection-Regulations) |
+
+Distinct GDPR, HIPAA, and state-law triggers.
 
 ## Kubernetes Security Visuals
 
@@ -627,9 +651,11 @@ Original conceptual figures; source links and evidence limits appear in the guid
 | Diagram | Embedded guide |
 |---|---|
 | [agent security evaluation evidence](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/agent-security-evaluation-evidence.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Agent-Threat-Modeling-Guardrails-and-Defense-in-Depth) |
-| [agent threat-modeling evaluation loop](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/agent-threat-modeling-evaluation-loop.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Agent-Threat-Modeling-Guardrails-and-Defense-in-Depth) | Scope, map, test, review and re-scope |
+| [agent threat-modeling evaluation loop](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/agent-threat-modeling-evaluation-loop.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Agent-Threat-Modeling-Guardrails-and-Defense-in-Depth) |
 | [agent security trust boundaries](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/agent-security-trust-boundaries.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Agent-Threat-Modeling-Guardrails-and-Defense-in-Depth) |
 | [agent security action gate](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/agent-security-action-gate.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Agent-Threat-Modeling-Guardrails-and-Defense-in-Depth) |
+
+Scope, map, test, review and re-scope.
 
 ## AWS Security Guide Visuals
 
@@ -794,9 +820,11 @@ Original conceptual figures; source links and evidence limits appear in the guid
 | Diagram | Embedded guide |
 |---|---|
 | [container security image runtime host](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/container-security-image-runtime-host.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Container-Image-and-Runtime-Security) |
-| [container escape evidence paths](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/container-escape-evidence-paths.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Container-Image-and-Runtime-Security) | Distinguish direct authority exposure from software escape paths |
+| [container escape evidence paths](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/container-escape-evidence-paths.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Container-Image-and-Runtime-Security) |
 | [container security isolation controls](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/container-security-isolation-controls.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Container-Image-and-Runtime-Security) |
 | [container security secrets lifecycle](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/container-security-secrets-lifecycle.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Container-Image-and-Runtime-Security) |
+
+Distinguish direct authority exposure from software escape paths.
 
 ## Sub-GHz RF Guide Visuals
 
@@ -934,7 +962,9 @@ Original conceptual decision map separating task intent, network-path choices, o
 | Diagram | Embedded guide |
 |---|---|
 | [Anonymity layering decision map](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/opsec-anonymity-layering-decisions.svg) | [Anonymity layering for OSINT and authorized engagements](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Anonymity-Layering-for-OSINT-and-Active-Engagements) |
-| [VPS tunnel health checks](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/opsec-vps-tunnel-health-checks.svg) | [Anonymity layering for OSINT and authorized engagements](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Anonymity-Layering-for-OSINT-and-Active-Engagements) | Separate listener, SSH, destination, and bypass checks |
+| [VPS tunnel health checks](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/opsec-vps-tunnel-health-checks.svg) | [Anonymity layering for OSINT and authorized engagements](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Anonymity-Layering-for-OSINT-and-Active-Engagements) |
+
+Separate listener, SSH, destination, and bypass checks.
 
 ## Whonix And Kicksecure USB Boundaries Visual
 
