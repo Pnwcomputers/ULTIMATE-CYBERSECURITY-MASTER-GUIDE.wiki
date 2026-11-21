@@ -37,6 +37,14 @@ This folder stores diagrams as shared assets. Embed them in the **topic guide wh
 | [USB-to-UART safe observation](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/usb-uart-safe-observation.svg) | [BitPirate](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/USB-to-UART-Adapter-CH340-FT232R) | Voltage checks and receive-only observation |
 | [Passive and active wireless scope](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/wireless-passive-active-boundary.svg) | [Network audit playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/WIRELESS-and-NETWORK-SECURITY-AUDIT-PLAYBOOK) | Separates passive observations from actions requiring approval |
 
+## Evidence Collection and Release Verification
+
+| Diagram | Where embedded | Why it belongs |
+|---|---|---|
+| [Bento evidence media boundaries](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/bento-live-response-media-boundaries.svg) | [Bento portable DFIR guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tsurugi-Bento-Portable-DFIR-and-Live-Response-Field-Guide) | Separates tools, the live source, and the protected evidence destination |
+| [Pipeline CI trust and promotion](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/data-pipeline-ci-trust-and-promotion.svg) | [Pipeline testing and CI/CD](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Pipeline-Testing-and-CI-CD) | Connects test scope, trusted artifact identity and deployment approval |
+| [Unified visibility evidence sources](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/unified-visibility-evidence-sources.svg) | [Unified network visibility](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Unified-Network-Visibility-Wazuh-Snort-3-nzyme-NetAlertX-Kismet-and-Wireshark#reference-topology) | Compares wireless observations, wired traffic and device inventory before correlation |
+
 ## Setup and Capability Readback
 
 | Diagram | Where embedded | Why it belongs |
