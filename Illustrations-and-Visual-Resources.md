@@ -2,7 +2,7 @@
 
 <a id="diagram-and-image-asset-index"></a>
 
-_Visual placements updated: 2026-11-19. Historical visual content has not been re-authenticated against live equipment._
+_Visual placements updated 2026-11-21. Figures show conceptual examples unless their captions identify live evidence._
 
 Return to [the main guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) or [the visual reference notes](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Visual-Reference-Notes-and-Original-Captions).
 
@@ -60,6 +60,13 @@ This folder stores diagrams as shared assets. Embed them in the **topic guide wh
 | [NanoVNA segmented sweep sampling](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/nanovna-segmented-sweep-sampling.svg) | [NanoVNA-Saver guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/nanovna-08-PC-Software-Data-Export-and-Firmware#the-segmented-sweep--the-killer-feature) | Shows the effect of denser frequency sampling on a narrow dip |
 | [Python processing and memory bounds](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/python-processing-memory-bounds.svg) | [Python data processing](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Python-for-Data-Processing#1-stream-do-not-load) | Shows where records accumulate and where incremental processing releases them |
 | [Dionaea event and sample boundaries](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/dionaea-event-and-sample-boundaries.svg) | [Dionaea](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Dionaea-Malware-Capturing-Honeypot) | Separates monitoring metadata from quarantined untrusted files |
+
+## Wireless Observation and Rule Verification
+
+| Diagram | Where embedded | Why it belongs |
+|---|---|---|
+| [BLE passive and active scanning](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/ble-passive-and-active-scan-evidence.svg) | [BLE scanning and privacy](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Passive-Bluetooth-and-BLE-Scanning-Packet-Sniffing-and-Privacy#ble-advertising-vs-scan-responses) | Shows when a scanner may transmit and receive additional advertising data |
+| [Wazuh rule validation stages](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/wazuh-synthetic-rule-validation-stages.svg) | [Wazuh synthetic rule validation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wazuh-Synthetic-Rule-Validation-and-Recovery) | Connects the offline, manager and end-to-end tests to the evidence each provides |
 
 ## Setup and Capability Readback
 
@@ -684,16 +691,22 @@ Original conceptual figures; source links and evidence limits appear in the guid
 | [osint investigation request scope](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/osint-investigation-request-scope.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OSINT-Open-Source-Intelligence-Basic-General-Guide) |
 | [osint investigation identity evidence](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/osint-investigation-identity-evidence.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OSINT-Open-Source-Intelligence-Basic-General-Guide) |
 
-## Already Embedded In Hardware Chapters
+## Raster Illustrations in the Hardware Chapters
 
 | Asset | Chapter |
 |---|---|
-| [Trust boundary](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/CollapsingtheTrustBoundary.jpg) | [Hardware Hacking — Chapter 1](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Chapter-1-Threat-Modeling-for-Hardware-Security) |
-| [UART](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/UART.jpg), [SPI](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/SPI.jpg), [I²C](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/i2c.jpg), [JTAG](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/JTAG.jpg), [Shunt setup](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/ShuntSetup.jpg) | [Hardware Hacking — Chapter 2](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Chapter-2-Electrical-Fundamentals) |
+| [UART](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/UART.jpg), [SPI](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/SPI.jpg), [I²C](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/i2c.jpg), [JTAG](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/JTAG.jpg) | [Hardware Hacking — Chapter 2](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Chapter-2-Electrical-Fundamentals) |
 | [Clock/voltage glitch](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/ClockvsVoltage.jpg), [EMFI](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/ElectromagneticFaultInjection.jpg), [Laser FI](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/LaserFaultInjection.jpg) | [Hardware Hacking — Chapter 3](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Chapter-3-Fault-Injection-Attacks) |
 | [SPA on RSA](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/SPAonRSA.jpg) | [Hardware Hacking — Chapter 4](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Chapter-4-Timing-and-Power-Analysis-Attacks) |
-| [CPA correlation](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/CPACorrelationProcess.jpg) | [Hardware Hacking — Chapter 5](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Chapter-5-Power-Analysis-Practical-Techniques) |
 | [Master guide banner](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/cybersecurityguide.png) | [Master README](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) and [START HERE](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Start-Here-Your-Complete-Cybersecurity-Guide-Collection) |
+
+## Historical Hardware Illustrations
+
+| Historical asset | Current guide illustration |
+|---|---|
+| [Trust boundary](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/CollapsingtheTrustBoundary.jpg) | [Hardware threat-model figure](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Chapter-1-Threat-Modeling-for-Hardware-Security) |
+| [Shunt setup](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/ShuntSetup.jpg) | [Shunt-current figure](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Chapter-2-Electrical-Fundamentals) |
+| [CPA correlation](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/CPACorrelationProcess.jpg) | [Power measurement and evidence flow](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Chapter-5-Power-Analysis-Practical-Techniques) |
 
 ## Phishing Response Visuals
 
@@ -929,7 +942,7 @@ Original conceptual figures; source links and evidence limits appear in the guid
 
 ## Historical Asset With Cropped Labels
 
-- [advnacedflows.jpg](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/advnacedflows.jpg) is a simplified CPU, RAM and storage illustration. The right edge cuts through the storage node and its labels. The [Python data processing guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Python-for-Data-Processing#1-stream-do-not-load) uses an original, complete illustration to explain how file reading affects memory.
+- [advnacedflows.jpg](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/advnacedflows.jpg) is a simplified CPU, RAM and storage illustration. The right edge cuts through the storage node and its labels. The [Manjaro test bench guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Manjaro-Linux-Dedicated-Hardware-Testing-and-Benchmarking-PC-Intel-CPU#5-memory-and-storage-diagnostics) already embeds a complete CPU, RAM and storage comparison.
 
 ## rtl_433 Telemetry Lab Visuals
 
