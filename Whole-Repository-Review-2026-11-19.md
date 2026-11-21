@@ -953,6 +953,17 @@ have their figures and the template calls for evidence from the user's case. Thi
 the guides. It does not establish the results of live device, radio, Wazuh or
 production network tests.
 
+
+## Follow-up on six recorded HTTP 404s — 2026-11-21
+
+Matched the six open occurrences to the November 20 Actions log. The same
+crt.sh home page appeared in four guides and returned HTTP 200 in direct
+checks, so those links were retained. Both old Hak5 URLs still returned 404.
+Replaced the LAN Turtle store listing with the publisher's model support
+page and the obsolete DuckyScript quick reference with the current comments
+section. Verified that both replacement pages returned HTTP 200. The
+remaining errors and timeouts from the wider online sweep need follow-up.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
