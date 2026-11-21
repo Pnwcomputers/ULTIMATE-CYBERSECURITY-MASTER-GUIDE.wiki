@@ -742,6 +742,11 @@ Reworked Phase 8 in `WebAppSecurity/methodology.md` with an API assessment diagr
 
 Expanded Phase 9 in `WebAppSecurity/methodology.md` with a finding-to-retest diagram and guidance for reproducible evidence, sensitive-data redaction, observed versus inferred impact, severity rationale, scope limitations, ownership, and residual-risk follow-up. Linked the repository's assessment findings lifecycle. No engagement report or customer evidence was processed.
 
+
+## Web Assessment Pre-Engagement Scope Review and Visual — 2026-11-20
+
+Reworked Phase 0 in `WebAppSecurity/methodology.md` with a go/no-go scope diagram and clearer pre-traffic checks for authorization, included/excluded assets, third-party constraints, allowed methods, data handling, and stop conditions. Corrected the claim that scope alone defines legality; the guide now treats scope as the agreed engagement boundary and directs the team to pause on ambiguity. No engagement was initiated.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
