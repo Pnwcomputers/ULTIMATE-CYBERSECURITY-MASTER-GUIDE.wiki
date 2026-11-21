@@ -883,6 +883,17 @@ archive contains selected configuration files. An isolated Bash fixture using st
 OS, backup and package functions confirmed the dry-run path. The illustrated Bash pipeline
 produced statuses 0 and 7 as documented. No hardware configuration or package changes ran.
 
+
+## Manual visual review, setup and qualification — 2026-11-21
+
+Reviewed the existing figures and primary workflows in the uConsole and Cyberdeck
+indexes and their setup and qualification guides. The CM4/CM5 safety cross-reference,
+script catalog and fictional Cyberdeck templates already refer to setup or qualification
+material. Added figures for Parrot package-plan readback, Cyberdeck qualification
+evidence and OpenClaw dashboard access. Corrected the Parrot run examples to address
+the tracked script from the repository root. Checked figure placement and rendering,
+Parrot example syntax and script help. No device, gateway or package installation was tested.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)

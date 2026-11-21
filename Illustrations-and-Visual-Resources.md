@@ -37,6 +37,14 @@ This folder stores diagrams as shared assets. Embed them in the **topic guide wh
 | [USB-to-UART safe observation](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/usb-uart-safe-observation.svg) | [BitPirate](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/USB-to-UART-Adapter-CH340-FT232R) | Voltage checks and receive-only observation |
 | [Passive and active wireless scope](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/wireless-passive-active-boundary.svg) | [Network audit playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/WIRELESS-and-NETWORK-SECURITY-AUDIT-PLAYBOOK) | Separates passive observations from actions requiring approval |
 
+## Setup and Capability Readback
+
+| Diagram | Where embedded | Why it belongs |
+|---|---|---|
+| [Parrot CM5 plan and readback](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/uconsole-parrot-cm5-plan-and-readback.svg) | [Parrot CM5 setup](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/uConsole-CM5-Parrot-Setup#run) | Separates installed-image checks, cached package simulation and physical validation |
+| [OpenClaw gateway access checks](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/openclaw-gateway-access-checks.svg) | [OpenClaw setup](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenClaw-On-Truenas-Scale-Complete-Setup-Guide#local-access-before-https) | Shows effective exposure, authenticated access and pairing |
+| [Cyberdeck qualification evidence gate](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/cyberdeck-qualification-evidence-gate.svg) | [Cyberdeck acceptance tests](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Acceptance-and-Qualification-Matrix#completion-definitions) | Connects pass criteria and evidence to capability claims |
+
 ## Computing Setup and Shell Verification
 
 | Diagram | Where embedded | Why it belongs |
