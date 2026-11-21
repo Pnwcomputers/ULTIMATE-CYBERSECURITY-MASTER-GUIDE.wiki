@@ -30,6 +30,27 @@ Help practitioners build a carefully segmented, recoverable lab that reduces the
 
 ---
 
+## Network Visibility & Portable Hardware
+
+| Guide | Homelab Application |
+|---|---|
+| [LAN TAPs & SPAN](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/LAN-TAPs-Passive-and-Active-Network-Taps-SPAN-and-Packet-Visibility) | Passive 10/100 Throwing Star, active gigabit/fiber, breakout/aggregation, Snort/Zeek visibility |
+| [Proxmox Security Sensor Visibility](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Proxmox-IDS-Security-Onion-confirm-packet-visibility) | Traffic actually available through vSwitch, switch SPAN or physical TAP |
+| [SBC & Radio Add-On Compatibility](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SBCs-Portable-Security-Devices-Firmware-and-Radio-Add-On-Compatibility) | Pi/uConsole/x86 USB Wi-Fi/BLE, GPS, CC1101/NFC, HATs and power |
+| [Passive Bluetooth Sniffing](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Passive-Bluetooth-and-BLE-Scanning-Packet-Sniffing-and-Privacy) | BlueZ HCI versus Nordic over-the-air BLE capture |
+
+## Device Discovery & Integrated IDS Stack
+
+| Component | Goal & Visibility Boundary |
+|---|---|
+| [NetAlertX](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/NetAlertX-Network-Device-Discovery-Inventory-and-Change-Monitoring) | Asset appearance/disappearance on approved VLANs via ARP, DHCP and controller imports |
+| [Other Inventory Platforms](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Device-Discovery-Asset-Tracking-and-Visibility-Platform-Comparison) | Compare LibreNMS, Zabbix, NetBox, ntopng, arpwatch and WatchYourLAN |
+| [Unified Wazuh/Snort/nzyme/Kismet/NetAlertX](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Unified-Network-Visibility-Wazuh-Snort-3-nzyme-NetAlertX-Kismet-and-Wireshark) | Multi-source evidence path, dashboards and lab validation |
+| [Snort 3](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Snort-Signature-Based-IDS-IPS) | Wired packet signatures from actual TAP/SPAN or vSwitch mirror |
+| [nzyme WIDS](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/DIY-WiFi-Intrusion-Detection-with-Nzyme) | Wi-Fi radio monitoring via qualified tap adapters |
+| [Wazuh SIEM](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wazuh-Deployment-Guide) | Endpoint/collector logs, rules, agent version gates and response |
+| [Wireshark](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireshark-Defensive-Investigations-Wireless-MITM-DNS-VLANs-and-TAPs) | Packet evidence and false-positive analysis |
+
 ## PNWC Cyberdeck — Portable Field Assessments
 
 **[Open The PNWC Cyberdeck Public Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/PNWC-Cyberdeck)** for the GL.iNet/MikroTik zone architecture, staged authorization and offline evidence workflow. The proprietary operator console and live collectors are not published.

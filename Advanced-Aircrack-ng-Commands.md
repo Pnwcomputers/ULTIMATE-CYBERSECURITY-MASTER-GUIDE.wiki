@@ -187,6 +187,20 @@ john --wordlist=wordlist.txt hash.txt
 
 ---
 
+## Toolchain Selection & Adapter Compatibility
+
+| Related Guide | Why Use It |
+|---|---|
+| [Wi-Fi Adapter Selection](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wi-Fi-Adapters-Chipsets-Drivers-Monitor-Mode-and-Compatibility) | Check chipset/revision, driver, 2.4/5/6 GHz and monitor/injection separately |
+| [Kismet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kismet-Linux-Wireless-Surveys-and-Wardrive-Mode) | Receive-focused survey, GPS logs and WIDS rather than attack automation |
+| [Fern WiFi Cracker](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Fern-WiFi-Cracker-GUI-Wireless-Auditing-and-Risk-Assessment) | Historical graphical wrapper, dependent on Aircrack-ng |
+| [Wifite2 & Wifite3](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wifite2-and-Wifite3-Wireless-Audit-Automation-and-Safe-Tool-Selection) | Separate automation projects, active-method risks and hardware matrices |
+| [Pixiewps](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Pixiewps-WPS-Weak-Entropy-Analysis-and-Mitigation) | Specific weak WPS entropy, not generic WPA2 cracking |
+| [Hashcat](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hashcat-Offline-Password-Auditing-and-Recovery) | General offline auditing; see [HCX](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HCXTools-and-Hashcat-Cheat-Sheet) for WPA2 format 22000 |
+| [Wireless Tool Ecosystem](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireless-Security-Tools-Wi-Fi-Bluetooth-BLE-and-Sub-GHz-Reference) | All related Wi-Fi, Bluetooth & radio references |
+
+Note that Aircrack-ng includes both receive-focused capture utilities and tools that **actively transmit**. Monitor mode alone does not prove packet injection works. For WPS, inspect AP configuration and firmware first; the existence of a PIN or WPS advertisement is not proof of a recoverable secret.
+
 ## Additional Resources 📚
 
 - Aircrack-ng documentation: https://www.aircrack-ng.org/documentation.html

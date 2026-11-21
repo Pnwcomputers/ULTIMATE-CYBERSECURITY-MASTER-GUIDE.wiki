@@ -26,6 +26,18 @@
 
 **Other related wireless-survey ecosystems:** [Kismet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kismet-Linux-Wireless-Surveys-and-Wardrive-Mode), [SigRoam / Scout Lite](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SigRoam-Flipper-Zero-PINGEQUA-Scout-Lite), [Biscuit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Biscuit-and-Biscuit-DIY-Phone-Controlled-Wardriving), [AWOK Dual C5](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AWOK-Dynamics-Dual-C5-Biscuit-and-Independent-Firmware-Roles) and [ESP32-C5 Wardriver](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ESP32-C5-Wardriver-Setup-Modes-and-Log-Validation). These have their own firmware, phone/FAP controllers, logging locations and acceptance requirements; they are **not** assumed to plug into or be supported by the Cyberdeck controller.
 
+### External Adapters, GPS, CC1101 & Capture Qualification
+
+| Attachment | Capabilities & Limits |
+|---|---|
+| USB ALFA/Atheros/MediaTek Wi-Fi | Linux host needs supported kernel, USB power, capture driver; **not** native Flipper/ESP32 USB drivers |
+| Nordic nRF52840 BLE sniffer | Separate firmware and Wireshark host; HCI discovery is **not** raw BLE RF capture |
+| CC1101, nRF24, PN532 | Sub-GHz, proprietary 2.4 GHz and 13.56 MHz NFC, respectively; correct 3.3 V pins and firmware |
+| GPS/GNSS | UART/USB NMEA or board-specific GNSS with antenna/fix and gpsd |
+| LAN TAP | 10/100 Throwing Star isolated labs or **rated active gigabit** copper/fiber for actual high-speed links |
+
+Refer to [SBC & Radio Add-Ons](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SBCs-Portable-Security-Devices-Firmware-and-Radio-Add-On-Compatibility), [BLE Scanning & Privacy](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Passive-Bluetooth-and-BLE-Scanning-Packet-Sniffing-and-Privacy) and [LAN TAPs & Network Visibility](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/LAN-TAPs-Passive-and-Active-Network-Taps-SPAN-and-Packet-Visibility). A Flipper FAP, an external ESP32 image and a Linux driver are distinct software systems.
+
 ## 2. Physical Integration With The Cyberdeck
 
 ![Four distinct portable-device configurations showing Flipper FAP controlling an external ESP32 Marauder radio, standalone ESP32, alternative M5StickC Plus2 firmware and independent Pineapple interfaces before controlled evidence export](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/cyberdeck-portable-device-roles-and-artifacts.svg)

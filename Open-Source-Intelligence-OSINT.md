@@ -113,6 +113,7 @@ This directory contains **comprehensive Open Source Intelligence (OSINT) resourc
 | File | Description | Status |
 |------|-------------|--------|
 | **[OSINT Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OSINT-Open-Source-Intelligence-Basic-General-Guide)** | 📘 **Master OSINT Guide** - Comprehensive reference covering methodology, tools, workflows, and best practices | ✅ Complete |
+| **[Sherlock Username OSINT](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Sherlock-Username-OSINT-Verification-and-Ethical-Investigation)** | Self-audit, username discovery, identity uncertainty & evidence verification | Guide |
 | **[OSINT Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OSINT-Investigator-Playbook-Case-Management-and-Evidence-Collection)** | Manual investigation guide plus case management, selected evidence-preserving lookup modules and optional integrations; unfinished report submenu and missing web UI are documented in the feature matrix | Prototype |
 | **[Toolkit FAQ](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OSINT-Investigator-Frequently-Asked-Questions)** | Questions on scope, case state, provider and feature limits | Maintained |
 | **[Toolkit Installation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Installation-Guide)** | Dependencies and installation preflight | Check actual version |
@@ -825,6 +826,7 @@ This OSINT resource collection has **zero tolerance** for misuse. We strongly co
 - [🔍 Comprehensive OSINT Investigator Cheat Sheet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Comprehensive-OSINT-Investigator-Cheat-Sheet)
 - [🛠️ Core OSINT Toolkit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Core-OSINT-Toolkit)
 - [OSINT (Open Source Intelligence) Basic/General Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OSINT-Open-Source-Intelligence-Basic-General-Guide)
+- [Sherlock: Username OSINT, Verification &amp; Ethical Investigation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Sherlock-Username-OSINT-Verification-and-Ethical-Investigation)
 - [🕵️ Social Media OSINT](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Social-Media-OSINT)
 - [Tsurugi Linux OSINT Investigation &amp; Workstation Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tsurugi-Linux-OSINT-Investigation-and-Workstation-Guide)
 

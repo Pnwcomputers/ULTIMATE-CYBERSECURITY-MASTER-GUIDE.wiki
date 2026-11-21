@@ -82,6 +82,7 @@ it), mirroring the [Tradecraft](https://github.com/Pnwcomputers/ULTIMATE-CYBERSE
 | **[owasp-top-10.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OWASP-Top-10-Deep-Dive)** | OWASP Top 10:2025 final-edition deep-dive - each category with exploitation, testing, and defense, plus a 2021→2025 mapping | ✅ Complete |
 | **[methodology.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Web-Application-Penetration-Testing-Methodology)** | Web app pentest methodology: recon, mapping, Burp Suite workflow, injection/access-control/business-logic testing, API & GraphQL testing, reporting | ✅ Complete |
 | **[owasp-assessment-and-nuclei.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OWASP-Standards-Test-Cases-and-Nuclei-Template-Review)** | Versioned ASVS requirements, WSTG test methods, reviewed Nuclei templates, evidence and retesting workflow | ✅ Reference |
+| **[sqlmap-guide.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/sqlmap-SQL-Injection-Assessment-and-Defensive-Validation)** | SQLi detection in synthetic labs, false positives, remediation & evidence | Guide |
 
 ---
 
@@ -163,6 +164,7 @@ A web assessment generally proceeds in phases (detailed in
 
 - [OWASP Standards, Test Cases and Nuclei Template Review](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OWASP-Standards-Test-Cases-and-Nuclei-Template-Review)
 - [🔟 OWASP Top 10 - Deep Dive](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OWASP-Top-10-Deep-Dive)
+- [sqlmap: SQL Injection Assessment &amp; Defensive Validation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/sqlmap-SQL-Injection-Assessment-and-Defensive-Validation)
 - [🧭 Web Application Penetration Testing Methodology](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Web-Application-Penetration-Testing-Methodology)
 
 * * *

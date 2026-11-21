@@ -29,10 +29,10 @@ Operational security tradecraft for red team, blue team, and purple team practit
 _Last reviewed: 2026-11-18 (MITRE ATT&CK Enterprise taxonomy and U.S. computer-crime references checked; legal consequences vary by jurisdiction)_
 
 ## 🎯 Purpose
-The folder-level index for the eight specialized tradecraft guides that complement the master guides with deeper red-team, blue-team, and purple-team material.
+The folder-level index for the 13 specialized tradecraft guides that complement the master guides with deeper red-team, blue-team, and purple-team material.
 
 ## ⚙️ Function
-Lists all eight Tradecraft guides, describes their topics, explains the shared dual-use structure, and links related folders. This index contains navigation and topic labels; use the linked guides for the technical content and [Checklists](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Checklists) for quick-reference workflows.
+Lists all 13 Tradecraft guides, describes their topics, explains the shared dual-use structure, and links related folders. This index contains navigation and topic labels; use the linked guides for the technical content and [Checklists](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Checklists) for quick-reference workflows.
 
 ## 🏆 Goal
 A reader can find the right tradecraft file for a given ATT&CK tactic or technique and sees whether each reference focuses on defensive analysis or authorized lab assessment.
@@ -52,6 +52,11 @@ As the entry point into the Tradecraft/ folder, or when looking up which file co
 | [active-directory.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Active-Directory-Attacks-and-Defense-Deep-Dive) | Active Directory attack-path concepts, detection, and hardening; use only in authorized isolated labs |
 | [av-edr-evasion.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AV-EDR-Evasion-Detection-and-Defense-Deep-Dive) | Evasion behavior, telemetry, and defensive response |
 | [evasion.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Evasion-Engineering-Defensive-Analysis) | Companion evasion-engineering study notes; use alongside the AV/EDR guide |
+| [hydra-guide.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/THC-Hydra-Authentication-Security-and-Controlled-Credential-Auditing) | Credential auditing, lockout controls & telemetry |
+| [zphisher-threat-analysis.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Zphisher-Phishing-Framework-Analysis-Detection-and-Safe-Awareness-Labs) | Phishing framework analysis & safe awareness training |
+| [seeker-geolocation-threat-analysis.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Seeker-Browser-Geolocation-Abuse-Privacy-and-Detection) | Browser geolocation permissions, privacy & detection |
+| [routersploit-guide.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/RouterSploit-Embedded-Device-Security-and-Controlled-Router-Assessments) | Embedded/router firmware & module validation |
+| [metasploit-framework-guide.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Metasploit-Framework-Module-Research-Lab-Workflow-and-Defensive-Validation) | Module research, lab workflow & evidence |
 
 ---
 
@@ -92,6 +97,11 @@ ATT&CK is a living knowledge base. Its tactics and technique relationships chang
 | [Active Directory](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Active-Directory-Attacks-and-Defense-Deep-Dive) | Directory security, identity abuse patterns, detection, and hardening |
 | [AV / EDR Evasion](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AV-EDR-Evasion-Detection-and-Defense-Deep-Dive) | Defensive understanding of endpoint evasion behaviors and telemetry |
 | [Evasion Engineering Notes](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Evasion-Engineering-Defensive-Analysis) | Defensive analysis of evasion concepts and detection limitations |
+| [Hydra](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/THC-Hydra-Authentication-Security-and-Controlled-Credential-Auditing) | Lab authentication validation & defensive monitoring |
+| [Zphisher](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Zphisher-Phishing-Framework-Analysis-Detection-and-Safe-Awareness-Labs) | Phishing campaigns, awareness & incident response |
+| [Seeker](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Seeker-Browser-Geolocation-Abuse-Privacy-and-Detection) | Location permissions & protection |
+| [RouterSploit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/RouterSploit-Embedded-Device-Security-and-Controlled-Router-Assessments) | Embedded security research & firmware checking |
+| [Metasploit Framework](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Metasploit-Framework-Module-Research-Lab-Workflow-and-Defensive-Validation) | Module evaluation & detection evidence |
 ---
 
 ## Related Sections
@@ -138,9 +148,14 @@ ATT&CK is a living knowledge base. Its tactics and technique relationships chang
 - [C2 Frameworks - Deep Dive](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/C2-Frameworks-Deep-Dive)
 - [Evasion Engineering — Defensive Analysis](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Evasion-Engineering-Defensive-Analysis)
 - [Living Off the Land - LOLBins, LOLBAs, LOLScripts](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Living-Off-the-Land-LOLBins-LOLBAs-LOLScripts)
+- [Metasploit Framework: Module Research, Lab Workflow &amp; Defensive Validation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Metasploit-Framework-Module-Research-Lab-Workflow-and-Defensive-Validation)
 - [Network Detection &amp; Packet Analysis - Deep Dive](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Detection-and-Packet-Analysis-Deep-Dive)
 - [OSINT &amp; Threat Intelligence: A Deep Dive](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OSINT-and-Threat-Intelligence-A-Deep-Dive)
 - [🐉 Pentoo Linux — Installation and Penetration-Testing Field Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Pentoo-Linux-Installation-and-Penetration-Testing-Field-Guide)
+- [RouterSploit: Embedded Device Security &amp; Controlled Router Assessments](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/RouterSploit-Embedded-Device-Security-and-Controlled-Router-Assessments)
+- [Seeker: Browser Geolocation Abuse, Privacy &amp; Detection](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Seeker-Browser-Geolocation-Abuse-Privacy-and-Detection)
+- [THC Hydra: Authentication Security &amp; Controlled Credential Auditing](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/THC-Hydra-Authentication-Security-and-Controlled-Credential-Auditing)
+- [Zphisher: Phishing Framework Analysis, Detection &amp; Safe Awareness Labs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Zphisher-Phishing-Framework-Analysis-Detection-and-Safe-Awareness-Labs)
 
 * * *
 

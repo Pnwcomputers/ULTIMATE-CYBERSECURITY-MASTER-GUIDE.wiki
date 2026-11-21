@@ -34,6 +34,14 @@
 | [Evil-M5 Field Labs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-M5Cardputer-and-Evil-M5Project#evil-m5-firmware-qualification--authorized-deployment-labs) | Cardputer/ADV and other M5Stack target setup, eight safe RF/BLE/HID and defensive lab exercises. |
 | [LAB5 MonsterC5 / JanOS](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Microcontroller-Assisted-Wireless-Assessment-Workflow#lab5-c5-monster--projectzero-janos-field-assessment) | Distinct C5 radio, Cardputer/Tab5/Flipper apps, verified update path and eight tests. |
 
+## SBCs, Pi HATs, Radio Modules & Capture Interfaces
+
+| Companion Guide | Purpose |
+|---|---|
+| [SBC, Firmware & Add-On Matrix](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SBCs-Portable-Security-Devices-Firmware-and-Radio-Add-On-Compatibility) | Raspberry Pi/uConsole/ESP32/Flipper, USB Wi-Fi/BT, CC1101, nRF24, PN532, GPS and Pi HATs |
+| [Passive BLE Scanning & Packet Sniffing](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Passive-Bluetooth-and-BLE-Scanning-Packet-Sniffing-and-Privacy) | Passive/active requests, BlueZ HCI vs raw RF, privacy |
+| [LAN TAPs & Network Visibility](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/LAN-TAPs-Passive-and-Active-Network-Taps-SPAN-and-Packet-Visibility) | Great Scott Throwing Star, passive/active copper/fiber and Proxmox IDS capture |
+
 ## Firmware Catalog & Installers
 
 | Resource | Description |

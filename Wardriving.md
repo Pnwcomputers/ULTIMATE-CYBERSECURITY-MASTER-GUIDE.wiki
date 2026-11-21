@@ -21,6 +21,24 @@ _Last reviewed: 2026-11-19 (documentation and internal-link review; no field col
 | [C5 Wardriver](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ESP32-C5-Wardriver-Setup-Modes-and-Log-Validation) | Official installer, board-specific power/wiring, Normal/Node/Core roles and SD log checks. |
 | [Piglet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Piglet-Wardriver-Standalone-and-Mesh-Survey-Setup) | XIAO/T-Dongle builds, standalone versus node logs and opt-in upload configuration. |
 
+## Wi-Fi & Bluetooth Adapter Selection
+
+| Resource | Role & Compatibility Boundary |
+|---|---|
+| [Wi-Fi Adapter / Chipset Matrix](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wi-Fi-Adapters-Chipsets-Drivers-Monitor-Mode-and-Compatibility) | Linux/Kali/Raspberry Pi hardware, 2.4/5/6 GHz, driver, monitor/injection and verification |
+| [Bluetooth, BLE & Adjacent RF Hardware](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bluetooth-BLE-and-Adjacent-RF-Hardware-Adapter-Comparison-and-Compatibility) | True BLE sniffers vs HCI adapters, Ubertooth, nRF52, YARD Stick One and ATtiny |
+| [Wireless Security Tool Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireless-Security-Tools-Wi-Fi-Bluetooth-BLE-and-Sub-GHz-Reference) | Aircrack-ng, Fern, Wifite, Pixiewps and Bluetooth tools, distinct from receive-focused wardriving |
+
+## Radio Monitoring, Device Inventory & SIEM Correlation
+
+| Tool | Best Use |
+|---|---|
+| [nzyme WIDS](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/DIY-WiFi-Intrusion-Detection-with-Nzyme) | Distributed radio taps, SSID/BSSID changes, deauth detection |
+| [Kismet + Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kismet-Wazuh-Hands-on-Wireless-Intrusion-Detection-Lab) | Passive radio alerts, rule testing and dashboard integration |
+| [NetAlertX](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/NetAlertX-Network-Device-Discovery-Inventory-and-Change-Monitoring) | Wired/DHCP/controller device presence **not** raw RF capture |
+| [Unified WIDS / IDS / Inventory Architecture](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Unified-Network-Visibility-Wazuh-Snort-3-nzyme-NetAlertX-Kismet-and-Wireshark) | Correlate without guessing a human/device identity |
+| [Wireshark Defense](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireshark-Defensive-Investigations-Wireless-MITM-DNS-VLANs-and-TAPs) | Actual RF/packet evidence, coverage and false positives |
+
 ## Firmware Catalog & Installers
 
 | Resource | Description |

@@ -63,6 +63,8 @@
 
 **Important:** An ARP reply is not automatically poisoning; a SYN isn't automatically a scan; a deauth isn't automatically spoofed; a long DNS name isn't automatically exfiltration. Encrypted traffic generally reveals metadata, not application contents.
 
+**Cross-domain workflows:** [Wireshark Defensive Investigations](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireshark-Defensive-Investigations-Wireless-MITM-DNS-VLANs-and-TAPs) extends this quick sheet with authorized deauth, rogue AP, MITM, DHCP/ARP, DNS hijack, VLAN, BLE and TAP/SPAN evidence tables. For correct capture hardware, use [Wi-Fi Adapters](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wi-Fi-Adapters-Chipsets-Drivers-Monitor-Mode-and-Compatibility), [Bluetooth RF Sniffers](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bluetooth-BLE-and-Adjacent-RF-Hardware-Adapter-Comparison-and-Compatibility) and [LAN TAPs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/LAN-TAPs-Passive-and-Active-Network-Taps-SPAN-and-Packet-Visibility). This cheat sheet remains the short copy/paste filter reference.
+
 ## In a client visit or blue-team incident
 
 1. **Find device:** `ip.addr == 192.0.2.10` → Statistics → Conversations.

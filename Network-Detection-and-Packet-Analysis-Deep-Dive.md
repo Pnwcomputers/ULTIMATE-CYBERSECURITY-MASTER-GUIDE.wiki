@@ -39,6 +39,8 @@ Enable blue team practitioners to build an effective network detection stack, wr
 
 ---
 
+**Integrated observability:** [Wazuh + Snort 3 + nzyme + Kismet + NetAlertX](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Unified-Network-Visibility-Wazuh-Snort-3-nzyme-NetAlertX-Kismet-and-Wireshark) separates wired packet signatures, wireless management frames, endpoint logs and device-presence changes. Place monitoring interfaces correctly with [LAN TAPs, SPAN & packet mirrors](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/LAN-TAPs-Passive-and-Active-Network-Taps-SPAN-and-Packet-Visibility), validate with [Wireshark's cross-domain playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireshark-Defensive-Investigations-Wireless-MITM-DNS-VLANs-and-TAPs), and treat [NetAlertX](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/NetAlertX-Network-Device-Discovery-Inventory-and-Change-Monitoring) as asset inventory—not a passive packet recorder.
+
 ## Detection Architecture
 
 ![Network monitoring diagram distinguishing edge, DMZ and east-west capture points, source packet evidence, Zeek/Suricata event processing and SIEM review](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/network-detection-sensor-coverage-and-evidence.svg)

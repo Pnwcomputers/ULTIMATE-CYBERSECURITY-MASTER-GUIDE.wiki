@@ -34,6 +34,8 @@ Validate source content and rules before production use.
 
 **Detection engineering:** [Sigma, Elastic and native Wazuh validation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Detection-Engineering-Sigma-Elastic-and-Wazuh) details rule provenance, decoder/field mapping and positive/negative synthetic tests; [Atomic Red Team exercises](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Purple-Team-Detection-Validation-Atomic-Red-Team-Sigma-and-Wazuh) add controlled, explicitly authorized behavioral validation.
 
+**Cross-source monitoring guide:** [Unified Wazuh, Snort 3, nzyme, NetAlertX & Kismet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Unified-Network-Visibility-Wazuh-Snort-3-nzyme-NetAlertX-Kismet-and-Wireshark) combines endpoint logs, IDS rules, wireless WIDS events, device inventory changes and [Wireshark packet evidence](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireshark-Defensive-Investigations-Wireless-MITM-DNS-VLANs-and-TAPs). For deployment details and the 4.x/5.x version boundary, start with the [Wazuh guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wazuh-Deployment-Guide). Device presence from NetAlertX is an inventory observation, not independently an intrusion alert.
+
 ## 🎯 Purpose
 Index for the SIEM sub-section — self-hosted deployment guides for the four most common security log-aggregation platforms (ELK Stack, Wazuh, Splunk, Graylog), so a blue teamer can pick a platform and stand it up for a homelab or small SOC.
 

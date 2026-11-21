@@ -75,6 +75,26 @@ This document provides a **comprehensive Wireshark filter reference** compiled f
 
 For a protocol-level explanation of legitimate 802.11 disconnects versus forged deauthentication/disassociation, PMF, monitor-mode requirements, and passive detection filters, see the [Wi-Fi Deauthentication Detection Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wi-Fi-Deauthentication-and-Disassociation-Protocol-Analysis-and-Defensive-Detection). An Ethernet or managed-mode capture typically cannot show raw 802.11 management frames.
 
+## Integrated Defensive Workflows: Wireless, DNS, MITM, VLANs & LAN TAPs
+
+**Case-oriented companion:** [Wireshark Defensive Investigations](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireshark-Defensive-Investigations-Wireless-MITM-DNS-VLANs-and-TAPs) unifies the capture source, expected evidence, display filters, false positives and corrective controls. Use this page for advanced capture syntax and the [Master Filter List](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireshark-Master-Filter-List-Display-Capture-and-TShark) for the canonical filter library.
+
+| Investigation | Wireshark Evidence | Guide |
+|---|---|---|
+| Deauth, disassociation & rogue AP | `wlan.fc.type_subtype == 0x0c`, beacons, channel and AP event log | [Deauth Detection](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wi-Fi-Deauthentication-and-Disassociation-Protocol-Analysis-and-Defensive-Detection) |
+| Suspected Pwnagotchi/Evil-M5 behavior | SSID/BSSID security changes, AP logs and management frames | [Counter-Surveillance](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Counter-Surveillance-Rogue-Wireless-Devices-and-Defensive-Field-Tactics) |
+| MITM / rogue gateway, DHCP or IPv6 RA | `arp`, `dhcp || bootp`, `icmpv6.type == 134` | [MITM Detection & Prevention](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Man-in-the-Middle-Detection-Prevention-and-Packet-Analysis-Playbook) |
+| DNS hijack and secure DNS | `dns`, `tcp.port == 853 || udp.port == 853` plus endpoint logs | [Secure DNS](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/DNS-Hijacking-Secure-DNS-DNSSEC-DoH-DoT-and-Resolver-Defense) |
+| VLAN/DMZ/ACL test | `vlan.id == 20`, owned positive/negative flows and firewall logs | [Segmentation & VLANs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-DMZs-VLANs-ACLs-802-1Q-Tagging-Port-Mirroring-and-Segmentation) |
+| Copper/fiber link visibility | Both directions, dropped frames, TAP/SPAN metadata | [Network TAPs & SPAN](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/LAN-TAPs-Passive-and-Active-Network-Taps-SPAN-and-Packet-Visibility) |
+| Bluetooth LE packet capture | Nordic/TI/compatible RF PCAP vs BlueZ HCI trace | [Passive/Active BLE Sniffing](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Passive-Bluetooth-and-BLE-Scanning-Packet-Sniffing-and-Privacy) |
+
+**Do not equate filter hits with security verdicts.** Wired TAP/SPAN feeds do not yield arbitrary 802.11 management frames, BlueZ HCI is not over-the-air BLE capture, DoH does not expose plaintext DNS payload, and an unmanaged switch does not automatically mirror neighboring ports.
+
+### Correlating IDS & Asset Inventory
+
+A [unified Wazuh/Snort/nzyme/NetAlertX detection stack](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Unified-Network-Visibility-Wazuh-Snort-3-nzyme-NetAlertX-Kismet-and-Wireshark) produces **different types of evidence**. Snort requires a packet feed from an actual monitor source, nzyme uses compatible RF hardware, NetAlertX uses asset discovery and Wazuh receives normalized endpoint/sensor logs. A raw Wireshark capture should be retained and hashed where authorized, with explicit source/channel/VLAN and event timestamp. The [NetAlertX guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/NetAlertX-Network-Device-Discovery-Inventory-and-Change-Monitoring) and [device-inventory comparison](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Device-Discovery-Asset-Tracking-and-Visibility-Platform-Comparison) explain why a newly observed MAC address is not proof of an intruder.
+
 ## Capture Visibility & Filter Order
 
 ![Wireshark process distinguishing interface or TAP capture visibility, optional capture filters, saved packet evidence, non-destructive display filters and analyst interpretation](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/wireshark-capture-display-boundaries.svg)

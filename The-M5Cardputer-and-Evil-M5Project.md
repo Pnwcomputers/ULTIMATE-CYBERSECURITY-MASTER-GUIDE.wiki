@@ -761,6 +761,21 @@ Capture **authorization ID, scope, exact device/firmware and SD revision, operat
 
 **Adjacent projects:** [Bruce firmware](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bruce-Firmware-A-Multi-Radio-Offensive-Platform-for-ESP32-Hardware), [Standalone Marauder](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/WiFi-Marauder-Guide), [Flipper add-ons](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Flipper-Zero-Ultimate-Field-Guide), [LAB5 C5 Monster / JanOS](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Microcontroller-Assisted-Wireless-Assessment-Workflow#lab5-c5-monster--projectzero-janos-field-assessment), [Biscuit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Biscuit-and-Biscuit-DIY-Phone-Controlled-Wardriving), [Wi-Fi IDS](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kismet-Wazuh-Hands-on-Wireless-Intrusion-Detection-Lab).
 
+## Device-Specific Counter-Surveillance & Evidence Correlation
+
+Evil-M5 firmware is **board/build-dependent**, and the software menu is not proof that an attached radio, USB HID interface or GPS module exists. For a Cardputer/CYD or other ESP32 variant, confirm its supported target, release hash, pins, SD support and radio behavior before drawing conclusions.
+
+| Suspected Behavior | Wireshark / Controller Evidence | Defense |
+|---|---|---|
+| Rogue AP / evil twin | Own SSID compared against BSSID, RSN security suite, controller inventory and certificate validation | Trusted WPA3/EAP-TLS profiles, WIDS and validated server certificates |
+| Deauth bursts | `wlan.fc.type_subtype == 0x0c` plus time/channel, AP log correlation | PMF on supported clients/APs; PMF is **not** a jamming shield |
+| Probe observation | Probe requests visible on monitored RF channels | Limit directed probe leakage via managed profile/OS configuration |
+| Fake portal / DNS redirect | Unexpected DNS resolver, HTTP redirects and TLS certificate anomalies | Secure DNS policy, HTTPS validation and education |
+| BLE advertising | Dedicated sniffer and known owned beacon | Address randomization complicates identity attribution |
+| USB HID misuse | Endpoint USB/EDR/MDM event logs | Locked workstations, endpoint control and user approval |
+
+The same indicator can come from routine AP maintenance or a different device. Never identify hardware merely by a management-frame source MAC. [Wireshark Master Filters](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireshark-Master-Filter-List-Display-Capture-and-TShark), [Counter-Surveillance](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Counter-Surveillance-Rogue-Wireless-Devices-and-Defensive-Field-Tactics), [MITM Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Man-in-the-Middle-Detection-Prevention-and-Packet-Analysis-Playbook), [DNS Security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/DNS-Hijacking-Secure-DNS-DNSSEC-DoH-DoT-and-Resolver-Defense) and [SBC Firmware/Addon Matrix](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SBCs-Portable-Security-Devices-Firmware-and-Radio-Add-On-Compatibility) provide practical validation without an active counterattack.
+
 ## 10. Blue team; defenses that actually work
 
 For each major attack class, the table below names the control that defeats it. This is the table that belongs in your book's defensive chapter and in any client deliverable.

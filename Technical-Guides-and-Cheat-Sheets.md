@@ -109,10 +109,58 @@ This directory contains comprehensive technical documentation, operational proce
 
 ## 📂 Current Documentation
 
+### Dedicated Wireless, Bluetooth & Credential Tool Guides
+
+| Resource | Description | Type |
+|---|---|---|
+| [Wireless Tool Ecosystem](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireless-Security-Tools-Wi-Fi-Bluetooth-BLE-and-Sub-GHz-Reference) | Directory of Wi-Fi/Bluetooth tools and active/passive boundaries | Index |
+| [Wi-Fi Adapter Selection](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wi-Fi-Adapters-Chipsets-Drivers-Monitor-Mode-and-Compatibility) | Chipsets, drivers, bands, monitor mode, injection & Linux/Kali compatibility | Hardware guide |
+| [Bluetooth, BLE & RF Hardware](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bluetooth-BLE-and-Adjacent-RF-Hardware-Adapter-Comparison-and-Compatibility) | Ubertooth, Nordic, TI, Silicon Labs, YARD Stick One, ATtiny & platform matrix | Hardware guide |
+| [Fern WiFi Cracker](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Fern-WiFi-Cracker-GUI-Wireless-Auditing-and-Risk-Assessment) | GUI auditing, dependencies, historical capabilities & defensive labs | Tool guide |
+| [Wifite2 & Wifite3](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wifite2-and-Wifite3-Wireless-Audit-Automation-and-Safe-Tool-Selection) | Toolchain comparison, adapter support, scoped automation & safeguards | Tool guide |
+| [Pixiewps](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Pixiewps-WPS-Weak-Entropy-Analysis-and-Mitigation) | WPS weak-entropy analysis, applicability & remediation | Tool guide |
+| [Spooftooph](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Spooftooph-Bluetooth-Identity-Spoofing-Risks-and-Defensive-Validation) | Bluetooth identifier manipulation threat model, controls & compatibility | Tool guide |
+| [BlueMaho](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/BlueMaho-Legacy-Bluetooth-Toolkit-Source-Review-and-Modern-Alternatives) | Legacy Bluetooth suite, source review & modern equivalents | Historical guide |
+| [Hashcat](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hashcat-Offline-Password-Auditing-and-Recovery) | General offline password auditing with synthetic hashes | Tool guide |
+| [Wordlists & Candidates](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wordlists-Candidate-Generation-and-Ethical-Password-Auditing) | SecLists, Crunch, CeWL, CUPP, John & secure handling | Reference |
+| [Rainbow Tables](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Rainbow-Tables-Precomputed-Lookups-and-Modern-Password-Hash-Protection) | Precomputed chains, salted KDFs & defensive design | Reference |
+
+### Expanded Bluetooth, SBC & Wired Monitoring Guides
+
+| Guide | Focus | Type |
+|---|---|---|
+| [Passive Bluetooth Scanning & Sniffing](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Passive-Bluetooth-and-BLE-Scanning-Packet-Sniffing-and-Privacy) | Passive/active BLE, `bluetoothctl`, `btmon`, raw sniffers, privacy and address rotation | Protocol guide |
+| [SBC, Firmware & Radio Add-Ons](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SBCs-Portable-Security-Devices-Firmware-and-Radio-Add-On-Compatibility) | Raspberry Pi, uConsole, ESP32/Flipper, USB Wi-Fi/BLE, CC1101, PN532, nRF24, GPS & Pi HATs | Compatibility matrix |
+| [LAN TAPs & Network Visibility](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/LAN-TAPs-Passive-and-Active-Network-Taps-SPAN-and-Packet-Visibility) | Great Scott Throwing Star, copper/fiber TAP, 1G+ active, SPAN, breakout and IDS | Network guide |
+
+### Defensive Wireless, DNS, MITM & Segmentation Playbooks
+
+| Guide | Why It Matters | Type |
+|---|---|---|
+| [Counter-Surveillance & Rogue Wireless Devices](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Counter-Surveillance-Rogue-Wireless-Devices-and-Defensive-Field-Tactics) | Detection and controls for Pwnagotchi, FancyGotchi, Bjorn, Piglet, Evil-M5, Flipper/Bruce | Defensive playbook |
+| [MITM Detection & Prevention](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Man-in-the-Middle-Detection-Prevention-and-Packet-Analysis-Playbook) | ARP, DHCP, IPv6 RA, rogue AP, TLS and proxy; Wireshark validation | Defensive playbook |
+| [DNS Hijacking & Secure DNS](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/DNS-Hijacking-Secure-DNS-DNSSEC-DoH-DoT-and-Resolver-Defense) | DNSSEC, DoH, DoT, DoQ, ODoH, protective DNS, incident response | Architecture guide |
+| [Network Segmentation, DMZ, ACLs & VLANs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-DMZs-VLANs-ACLs-802-1Q-Tagging-Port-Mirroring-and-Segmentation) | 802.1Q tagging, guest/IoT isolation, NAC, SPAN/RSPAN/ERSPAN, policy matrix | Network guide |
+| [Wireshark Defensive Investigations](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireshark-Defensive-Investigations-Wireless-MITM-DNS-VLANs-and-TAPs) | Deauth, MITM, DNS, VLAN, BLE & TAP case workflows and evidence handling | Capture playbook |
+
+**Existing comprehensive pages retained:** [Pwnagotchi](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Pwnagotchi-Fork-Aware-Setup-and-Capture-Reference), [FancyGotchi](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/FancyGotchi-and-Pwnagotchi-Image-Theme-and-CYD-Project-Boundaries), [Bjorn](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bjorn-An-Autonomous-Network-Service-Attacker-on-the-Raspberry-Pi), [Evil-M5](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-M5Cardputer-and-Evil-M5Project), [Piglet Wardriver](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Piglet-Wardriver-Standalone-and-Mesh-Survey-Setup), [Aircrack-ng](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Advanced-Aircrack-ng-Commands), [Wireshark](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireshark-Advanced-Capture-and-Protocol-Reference) and [802.11 Deauth](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wi-Fi-Deauthentication-and-Disassociation-Protocol-Analysis-and-Defensive-Detection).
+
+### Device Discovery, Inventory & Sensor Correlation
+
+| Guide | Purpose | Type |
+|---|---|---|
+| [NetAlertX](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/NetAlertX-Network-Device-Discovery-Inventory-and-Change-Monitoring) | Device arrivals/departures, authorized scans, VLAN limits, Docker, protected alerts | Device inventory |
+| [Device Discovery Platform Comparison](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Device-Discovery-Asset-Tracking-and-Visibility-Platform-Comparison) | NetAlertX, LibreNMS, Zabbix, NetBox, ntopng, arpwatch, WatchYourLAN and other tools | Comparison |
+| [Unified Wazuh/Snort/nzyme/Kismet/NetAlertX](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Unified-Network-Visibility-Wazuh-Snort-3-nzyme-NetAlertX-Kismet-and-Wireshark) | Multi-source observability, Wazuh pipeline, Wireshark evidence & blind spots | Operations architecture |
+| [Wazuh Manager & Agents](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wazuh-Deployment-Guide) | SIEM, FIM, event rules and version-specific deployment | SIEM guide |
+| [Snort 3](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Snort-Signature-Based-IDS-IPS) | Packet signatures, rule validation and rated TAP/SPAN sensor paths | IDS/IPS guide |
+| [nzyme](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/DIY-WiFi-Intrusion-Detection-with-Nzyme) | Wi-Fi WIDS, sensor taps, coverage, alerts and false positives | WIDS guide |
+
 ### Wireless Security, WiFi & Network Tools
 | File | Description | Size/Type |
 | :--- | :--- | :--- |
 | [Aircrack-ng_Commands.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Advanced-Aircrack-ng-Commands) | Complete Aircrack-ng command reference | Reference |
+| [nmap-guide.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Nmap-Network-Discovery-Service-Inventory-and-Defensive-Validation) | Scoped Nmap TCP/UDP discovery, scripts, evidence & detection | Guide |
 | [wifi-deauthentication-detection.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wi-Fi-Deauthentication-and-Disassociation-Protocol-Analysis-and-Defensive-Detection) | Legitimate 802.11 disconnects vs spoofing, PMF interpretation, Wireshark/TShark and Kismet detection | Defensive guide |
 | [WiFiMarauder_Guide.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/WiFi-Marauder-Guide) | Standalone Marauder firmware selection, six field assessment labs & Flipper comparison | Guide |
 | [WifiMarauder_CheatSheet.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/WiFi-Marauder-Firmware-Dependent-Cheat-Sheet) | Quick reference for WiFi Marauder commands | Cheat Sheet |
@@ -332,38 +380,55 @@ These are scoped coverage gaps, not nonexistent documents or promises of complet
 - [Bjorn: An Autonomous Network-Service Attacker on the Raspberry Pi](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bjorn-An-Autonomous-Network-Service-Attacker-on-the-Raspberry-Pi)
 - [BlackArch Linux Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/BlackArch-Linux-Reference)
 - [BLE Capture: Sniffle Setup &amp; Scanner Selection](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/BLE-Capture-Sniffle-Setup-and-Scanner-Selection)
+- [BlueMaho: Legacy Bluetooth Toolkit, Source Review &amp; Modern Alternatives](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/BlueMaho-Legacy-Bluetooth-Toolkit-Source-Review-and-Modern-Alternatives)
+- [Bluetooth, BLE &amp; Adjacent RF Hardware: Adapter Comparison &amp; Compatibility](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bluetooth-BLE-and-Adjacent-RF-Hardware-Adapter-Comparison-and-Compatibility)
 - [Bruce Firmware: A Multi-Radio Offensive Platform for ESP32 Hardware](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bruce-Firmware-A-Multi-Radio-Offensive-Platform-for-ESP32-Hardware)
 - [ChimeraBLE: Board Setup &amp; Owned-Device BLE Inspection](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ChimeraBLE-Board-Setup-and-Owned-Device-BLE-Inspection)
 - [CLI Field Cheat Sheet: Devhints-Informed Quick Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CLI-Field-Cheat-Sheet-Devhints-Informed-Quick-Reference)
+- [Counter-Surveillance, Rogue Wireless Devices &amp; Defensive Field Tactics](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Counter-Surveillance-Rogue-Wireless-Devices-and-Defensive-Field-Tactics)
 - [Curated GitHub cybersecurity collections: source map and integration decisions](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Curated-GitHub-cybersecurity-collections-source-map-and-integration-decisions)
 - [Curated Technical Documentation and Documentation-Authoring Resources](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Curated-Technical-Documentation-and-Documentation-Authoring-Resources)
 - [Cybersecurity Virtual Machines and Lab Environments](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cybersecurity-Virtual-Machines-and-Lab-Environments)
 - [Cypherpunk Symposium security-pentesting-toolkit: curated integration](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cypherpunk-Symposium-security-pentesting-toolkit-curated-integration)
 - [Device-First Firmware List](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Device-First-Firmware-List)
+- [DNS Hijacking, Secure DNS, DNSSEC, DoH, DoT &amp; Resolver Defense](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/DNS-Hijacking-Secure-DNS-DNSSEC-DoH-DoT-and-Resolver-Defense)
 - [ESP Terminator: Multi-Device Flasher &amp; Firmware Selection](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ESP-Terminator-Multi-Device-Flasher-and-Firmware-Selection)
 - [ESP32 &amp; Related Security Firmware Master Catalog](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ESP32-and-Related-Security-Firmware-Master-Catalog)
 - [FancyGotchi &amp; Pwnagotchi: Image, Theme &amp; CYD Project Boundaries](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/FancyGotchi-and-Pwnagotchi-Image-Theme-and-CYD-Project-Boundaries)
+- [Fern WiFi Cracker: GUI Wireless Auditing &amp; Risk Assessment](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Fern-WiFi-Cracker-GUI-Wireless-Auditing-and-Risk-Assessment)
 - [Firmware Web Flashers &amp; Installers](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Firmware-Web-Flashers-and-Installers)
 - [🐬 Flipper Zero: Ultimate Field Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Flipper-Zero-Ultimate-Field-Guide)
 
 ### Guides &amp; Reference · G–M
 
 - [GhostESP Revival: Setup &amp; Wireless Observation Lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/GhostESP-Revival-Setup-and-Wireless-Observation-Lab)
+- [Hashcat: Offline Password Auditing &amp; Recovery](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hashcat-Offline-Password-Auditing-and-Recovery)
 - [HCXTools &amp; Hashcat Cheat Sheet ⚡](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HCXTools-and-Hashcat-Cheat-Sheet)
 - [Lab, SIEM/EDR &amp; Hardware Verification Matrix](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Lab-SIEM-EDR-and-Hardware-Verification-Matrix)
+- [LAN TAPs, Passive &amp; Active Network Taps, SPAN &amp; Packet Visibility](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/LAN-TAPs-Passive-and-Active-Network-Taps-SPAN-and-Packet-Visibility)
 - [🐧 Linux Command Cheat Sheet &amp; Reference _(Debian Based)_](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Linux-Command-Cheat-Sheet-and-Reference-Debian-Based)
 - [Locksport](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Locksport)
+- [Man-in-the-Middle Detection, Prevention &amp; Packet-Analysis Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Man-in-the-Middle-Detection-Prevention-and-Packet-Analysis-Playbook)
 - [📡 Microcontroller-Assisted Wireless Assessment Workflow](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Microcontroller-Assisted-Wireless-Assessment-Workflow)
 
 ### Guides &amp; Reference · N–S
 
 - [NEMO Firmware: M5Stack Setup &amp; Observation Lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/NEMO-Firmware-M5Stack-Setup-and-Observation-Lab)
+- [NetAlertX: Network Device Discovery, Inventory &amp; Change Monitoring](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/NetAlertX-Network-Device-Discovery-Inventory-and-Change-Monitoring)
+- [Network Device Discovery, Asset Tracking &amp; Visibility Platform Comparison](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Device-Discovery-Asset-Tracking-and-Visibility-Platform-Comparison)
+- [Network DMZs, VLANs, ACLs, 802.1Q Tagging, Port Mirroring &amp; Segmentation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-DMZs-VLANs-ACLs-802-1Q-Tagging-Port-Mirroring-and-Segmentation)
+- [Nmap: Network Discovery, Service Inventory &amp; Defensive Validation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Nmap-Network-Discovery-Service-Inventory-and-Defensive-Validation)
 - [Offline Canary Detection Evidence Validator](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Offline-Canary-Detection-Evidence-Validator)
+- [Passive Bluetooth &amp; BLE Scanning, Packet Sniffing &amp; Privacy](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Passive-Bluetooth-and-BLE-Scanning-Packet-Sniffing-and-Privacy)
+- [Pixiewps: WPS Weak-Entropy Analysis &amp; Mitigation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Pixiewps-WPS-Weak-Entropy-Analysis-and-Mitigation)
 - [Pwnagotchi Fork-Aware Setup &amp; Capture Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Pwnagotchi-Fork-Aware-Setup-and-Capture-Reference)
 - [Python Pen Testing Cheat Sheet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Python-Pen-Testing-Cheat-Sheet)
+- [Rainbow Tables, Precomputed Lookups &amp; Modern Password-Hash Protection](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Rainbow-Tables-Precomputed-Lookups-and-Modern-Password-Hash-Protection)
+- [SBCs, Portable Security Devices, Firmware &amp; Radio Add-On Compatibility](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SBCs-Portable-Security-Devices-Firmware-and-Radio-Add-On-Compatibility)
 - [📖 Security &amp; Networking Reference Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Security-and-Networking-Reference-Guide)
 - [Security API Catalog and Integration Cookbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Security-API-Catalog-and-Integration-Cookbook)
 - [Security Project Source Register and Integration Coverage](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Security-Project-Source-Register-and-Integration-Coverage)
+- [Spooftooph: Bluetooth Identity Spoofing Risks &amp; Defensive Validation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Spooftooph-Bluetooth-Identity-Spoofing-Risks-and-Defensive-Validation)
 
 ### Guides &amp; Reference · T–Z
 
@@ -372,12 +437,17 @@ These are scoped coverage gaps, not nonexistent documents or promises of complet
 - [Visual Studio Code: The Ultimate Developer Setup Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Visual-Studio-Code-The-Ultimate-Developer-Setup-Guide)
 - [🔒 VPN Security Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/VPN-Security-Guide)
 - [Wazuh Synthetic Rule Validation &amp; Recovery](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wazuh-Synthetic-Rule-Validation-and-Recovery)
+- [Wi-Fi Adapters: Chipsets, Drivers, Monitor Mode &amp; Compatibility](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wi-Fi-Adapters-Chipsets-Drivers-Monitor-Mode-and-Compatibility)
 - [Wi-Fi Deauthentication and Disassociation: Protocol Analysis and Defensive Detection](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wi-Fi-Deauthentication-and-Disassociation-Protocol-Analysis-and-Defensive-Detection)
 - [⚡ WiFi Marauder (Firmware-Dependent) Cheat Sheet 📡](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/WiFi-Marauder-Firmware-Dependent-Cheat-Sheet)
 - [WiFi Marauder Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/WiFi-Marauder-Guide)
+- [Wifite2 &amp; Wifite3: Wireless Audit Automation &amp; Safe Tool Selection](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wifite2-and-Wifite3-Wireless-Audit-Automation-and-Safe-Tool-Selection)
+- [Wireless Security Tools: Wi-Fi, Bluetooth, BLE &amp; Sub-GHz Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireless-Security-Tools-Wi-Fi-Bluetooth-BLE-and-Sub-GHz-Reference)
 - [🦈 Wireshark Advanced Capture &amp; Protocol Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireshark-Advanced-Capture-and-Protocol-Reference)
+- [Wireshark Defensive Investigations: Wireless, MITM, DNS, VLANs &amp; TAPs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireshark-Defensive-Investigations-Wireless-MITM-DNS-VLANs-and-TAPs)
 - [Wireshark Field Cheat Sheet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireshark-Field-Cheat-Sheet)
 - [Wireshark Master Filter List — Display, Capture and TShark](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireshark-Master-Filter-List-Display-Capture-and-TShark)
+- [Wordlists, Candidate Generation &amp; Ethical Password Auditing](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wordlists-Candidate-Generation-and-Ethical-Password-Auditing)
 
 * * *
 

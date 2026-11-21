@@ -413,6 +413,7 @@ We welcome contributions from SOC Analysts, Threat Hunters, and Incident Respond
 - [nzyme + Wazuh: Wireless Detection and Alert Integration](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/nzyme-Wazuh-Wireless-Detection-and-Alert-Integration)
 - [🧅 Security Onion: Turnkey Network Security Monitoring](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Security-Onion-Turnkey-Network-Security-Monitoring)
 - [🐷 Snort: Signature-Based IDS/IPS](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Snort-Signature-Based-IDS-IPS)
+- [Unified Network Visibility: Wazuh, Snort 3, nzyme, NetAlertX, Kismet &amp; Wireshark](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Unified-Network-Visibility-Wazuh-Snort-3-nzyme-NetAlertX-Kismet-and-Wireshark)
 
 ### SIEM
 

@@ -201,6 +201,20 @@ python3 tools/check_wireshark_filters.py
 - **Heuristic alerts:** large packets, DNS name lengths, ARP replies, SYNs and 802.11 deauth frames are evidence to contextualize, not attack confirmation.
 - **Version-specific fields:** confirm in Wireshark's field expression builder or official reference when opening a PCAP with a different Wireshark version; the catalog validator establishes syntax on the TShark build it actually runs.
 
+## Cross-Domain Investigation Playbooks
+
+These **case guides** interpret observations and avoid duplicating the canonical TSV filter catalog.
+
+| Scenario | Reference | Key Capture Distinction |
+|---|---|---|
+| Wireless deauth / rogue AP | [Deauth Detection](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wi-Fi-Deauthentication-and-Disassociation-Protocol-Analysis-and-Defensive-Detection) & [Counter-Surveillance](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Counter-Surveillance-Rogue-Wireless-Devices-and-Defensive-Field-Tactics) | Requires an RF monitor radio on the observed channel |
+| MITM / ARP / DHCP / IPv6 RA | [MITM Detection](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Man-in-the-Middle-Detection-Prevention-and-Packet-Analysis-Playbook) | Endpoint/TAP/SPAN visibility and corroborating switch logs |
+| DNS poisoning, DoH/DoT, DNSSEC | [Secure DNS](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/DNS-Hijacking-Secure-DNS-DNSSEC-DoH-DoT-and-Resolver-Defense) | Encrypted resolver traffic cannot be decoded as plaintext DNS |
+| VLAN tagging / ACL / DMZ | [Segmentation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-DMZs-VLANs-ACLs-802-1Q-Tagging-Port-Mirroring-and-Segmentation) | NIC offload/SPAN may strip VLAN tags |
+| Bluetooth/BLE RF capture | [BLE Passive Scanning](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Passive-Bluetooth-and-BLE-Scanning-Packet-Sniffing-and-Privacy) | BlueZ HCI and Nordic RF sniffers are not interchangeable |
+| Wired sensor placement | [LAN TAPs & SPAN](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/LAN-TAPs-Passive-and-Active-Network-Taps-SPAN-and-Packet-Visibility) | Both link directions and packet loss matter |
+| All scenarios in one checklist | [Wireshark Defensive Investigations](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireshark-Defensive-Investigations-Wireless-MITM-DNS-VLANs-and-TAPs) | Source selection → filter → corroboration → retest |
+
 ## Source of truth and related guides
 
 - [Wireshark display-filter grammar](https://www.wireshark.org/docs/man-pages/wireshark-filter)

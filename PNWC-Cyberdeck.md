@@ -62,6 +62,16 @@ A portable cyberdeck can combine an operator workstation, an upstream connectivi
 
 This is a **logical reference topology**, not an assertion that any user's GL.iNet, MikroTik, ZimaBoard or downstream interfaces have been configured, hardened, wired or validated. See [Device & Platform References](#device--platform-references) for the official hardware and software links. A router only controls traffic that traverses it; an unmanaged switch does not magically give a passive sensor all network traffic.
 
+## Adapter, Add-On & Capture Hardware
+
+| Reference | Cyberdeck Qualification |
+|---|---|
+| [SBC, Firmware & Radio Add-Ons](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SBCs-Portable-Security-Devices-Firmware-and-Radio-Add-On-Compatibility) | Pi/uConsole/Flipper/ESP32, supported modules, CC1101, NFC, GNSS, HATs & USB power |
+| [Passive BLE Scanning & Sniffing](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Passive-Bluetooth-and-BLE-Scanning-Packet-Sniffing-and-Privacy) | BlueZ events vs Nordic over-the-air RF capture |
+| [LAN TAPs, Throwing Star & SPAN](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/LAN-TAPs-Passive-and-Active-Network-Taps-SPAN-and-Packet-Visibility) | Wired capture, gigabit limitations, copper/fiber types and IDS |
+
+These are **hardware qualification references**, not automatically integrated capabilities of the private Cyberdeck prototype.
+
 ## Device & Platform References
 
 The [architecture diagram](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cyberdeck-Architecture-and-Network-Zones) and [hardware status matrix](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hardware-Roles-and-Implementation-Status) use **device families and possible roles**, not a verified bill of materials. The links below go to manufacturer or project documentation; check the exact device model, hardware revision, firmware and interface support before following an installation guide.

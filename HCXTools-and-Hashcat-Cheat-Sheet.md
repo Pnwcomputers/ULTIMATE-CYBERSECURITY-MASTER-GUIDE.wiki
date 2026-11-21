@@ -139,6 +139,10 @@ hcxhashtool -i hash.hc22000 -o unique.hc22000
 ---
 
 ## Related Files
+- [hashcat-guide.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hashcat-Offline-Password-Auditing-and-Recovery) - Canonical general-purpose Hashcat setup, devices and synthetic offline audit
+- [wordlists-password-auditing.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wordlists-Candidate-Generation-and-Ethical-Password-Auditing) - Wordlists, rules, candidate provenance and hygiene
+- [rainbow-tables-guide.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Rainbow-Tables-Precomputed-Lookups-and-Modern-Password-Hash-Protection) - Precomputed lookups vs salts and password KDFs
+- [wifi-adapter-selection-guide.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wi-Fi-Adapters-Chipsets-Drivers-Monitor-Mode-and-Compatibility) - Verified USB chipset, monitor mode and capture compatibility
 - [README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Technical-Guides-and-Cheat-Sheets) - Documentation section index: all guides and cheat sheets in this directory
 - [Aircrack-ng_Commands.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Advanced-Aircrack-ng-Commands) - Traditional active-deauth workflow, WEP, WPS attacks
 - [pwnagotchi_cheatsheet.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Pwnagotchi-Fork-Aware-Setup-and-Capture-Reference) - Automated passive PMKID/handshake capture using hcxtools output

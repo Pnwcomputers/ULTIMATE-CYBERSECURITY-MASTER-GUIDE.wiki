@@ -70,6 +70,22 @@ This sub-section provides **hands-on, from-a-real-build guides**, not vendor doc
 
 ---
 
+## Unified Network Visibility & Asset Discovery
+
+| Guide | Signal & Role |
+|---|---|
+| [Unified Wazuh, Snort, nzyme, Kismet & NetAlertX Architecture](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Unified-Network-Visibility-Wazuh-Snort-3-nzyme-NetAlertX-Kismet-and-Wireshark) | End-to-end sensor placement, event normalization, Wireshark evidence, lab acceptance |
+| [Wazuh Manager, Indexer, Dashboard & Agents](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wazuh-Deployment-Guide) | Central event decoding/correlation, endpoint FIM, alerts & version gates |
+| [Snort 3 IDS/IPS](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Snort-Signature-Based-IDS-IPS) | Wired packet signatures, Lua/rules, offline validation, TAP/SPAN/VM capture |
+| [nzyme WIDS](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/DIY-WiFi-Intrusion-Detection-with-Nzyme) | Wi-Fi monitor radios, taps/nodes, deauth/rogue-AP monitoring |
+| [nzyme → Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/nzyme-Wazuh-Wireless-Detection-and-Alert-Integration) | Native alert events to normalized manager ingestion |
+| [NetAlertX Device Discovery](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/NetAlertX-Network-Device-Discovery-Inventory-and-Change-Monitoring) | Same-L2 and multi-VLAN asset presence and change alerts, **not** packet IDS |
+| [Device Identification Tool Comparison](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Device-Discovery-Asset-Tracking-and-Visibility-Platform-Comparison) | LibreNMS, Zabbix, NetBox, ntopng, arpwatch and alternatives |
+| [Wireshark Defensive Investigations](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireshark-Defensive-Investigations-Wireless-MITM-DNS-VLANs-and-TAPs) | Reproducible deauth, MITM, DNS, VLAN and RF packet analysis |
+| [LAN TAPs & SPAN](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/LAN-TAPs-Passive-and-Active-Network-Taps-SPAN-and-Packet-Visibility) | Capture hardware and sensor-visibility limits |
+
+**Response boundary:** PMF can mitigate certain forged post-association Wi-Fi management frames but not jamming; WIDS detects and correlates. None of the above should automatically retaliate over RF or disconnect production devices on an unverified alert.
+
 ## 🗂️ Guide Comparison
 
 | Guide | Domain | Engine(s) | Blocking (IPS) | Deployment Complexity |

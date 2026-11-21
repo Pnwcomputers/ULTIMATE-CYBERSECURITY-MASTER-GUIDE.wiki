@@ -85,6 +85,19 @@ board.
 
 ---
 
+## External Wi-Fi, BLE, GPS, HATs & LAN Capture
+
+| Accessory | uConsole CM4/CM5 Compatibility Gate |
+|---|---|
+| ALFA/Atheros/MediaTek USB Wi-Fi | Kernel, driver, host USB/hub current, monitor/injection test & enclosure clearance |
+| Nordic BLE sniffer / Ubertooth | Dedicated sniffer firmware and supported capture host, not generic HCI assumptions |
+| GNSS / AIO v2 receiver | Serial port, gpio/overlays, correct NMEA/gpsd configuration & outdoor fix |
+| CC1101, nRF24, PN532 | Correct 3.3 V SPI/I²C/UART and Linux software; **not** an ESP32 firmware menu |
+| Pi HAT / M.2 / USB power add-ons | Specific CM carrier, PCIe availability, stacking, thermal and power budgets |
+| Wired TAP | Throwing Star for isolated 10/100 labs or rated active 1G+ TAP/switch SPAN for production |
+
+See [SBC & Radio Add-On Compatibility](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SBCs-Portable-Security-Devices-Firmware-and-Radio-Add-On-Compatibility), [BLE Scanning & Sniffing](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Passive-Bluetooth-and-BLE-Scanning-Packet-Sniffing-and-Privacy) and [LAN TAPs & SPAN](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/LAN-TAPs-Passive-and-Active-Network-Taps-SPAN-and-Packet-Visibility).
+
 ## 🖥️ Hardware Stack
 
 ![uConsole hardware and operating-system preflight separating CM4/CM5 revisions, native OS packages, optional peripherals and actual device checks](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/uconsole-hardware-os-preflight-paths.svg)
