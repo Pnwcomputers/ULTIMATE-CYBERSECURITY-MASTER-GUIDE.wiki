@@ -617,6 +617,11 @@ Revised the Red Team Operators subsection in `Checklists/README.md` to center wr
 
 Updated the Blue Team subsection in `Checklists/README.md` to connect detection design with environment relevance, telemetry prerequisites, retention and blind spots, safe validation, tuning, and response ownership. Clarified that missing events or alerts do not prove behavior was absent. The shared lifecycle diagram already provides a visual overview. No detections or control changes were deployed.
 
+
+## Checklists Index Auditor Workflow Review — 2026-11-20
+
+Revised the auditor subsection in `Checklists/README.md` to define scope and criteria, plan evidence and sampling, record limitations, validate findings with owners, and report follow-up criteria. Clarified that a checklist alone is not certification or assurance, and that sampled review cannot imply full coverage. The shared lifecycle diagram remains the visual overview. No audit was conducted.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
