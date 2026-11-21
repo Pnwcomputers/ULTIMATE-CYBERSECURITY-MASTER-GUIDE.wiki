@@ -592,6 +592,11 @@ Reviewed the AD Security Assessment Checklist in `Tradecraft/active-directory.md
 
 Reviewed Enumeration & Reconnaissance in `Tradecraft/active-directory.md`. Replaced directory-dumping, broad SharpHound collection, stealth-mode, and anonymous LDAP command examples with a least-privilege scope-to-retention diagram and defensive inventory guidance. Clarified that relationship graphs are leads, not proof, and that directory query results expose sensitive identity data. Checked Microsoft's current [AD security assessment prerequisites](https://learn.microsoft.com/en-us/services-hub/microsoft-engage-center/health/ads-assessment-prerequisites) and [AD DS authorization model](https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-adts/4e11a7e6-e18c-46e4-a781-3ca2b4de6f30). No directory collection or LDAP query was performed.
 
+
+## Tradecraft Active Directory Architecture Review — 2026-11-20
+
+Reviewed the AD Architecture Overview in `Tradecraft/active-directory.md`. Replaced the text-only tree with a logical-versus-physical Mermaid diagram and clarified DC, SYSVOL, Global Catalog, FSMO, KDC, DNS, site, and trust roles. Corrected the claim that NTDS.dit simply contains “all hashes,” the implication that every AD query uses LDAP, and oversimplified trust direction and access behavior. Added current Microsoft references for the AD logical model, replication, FSMO roles, and authentication/trust concepts. No directory or infrastructure was accessed or changed.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
