@@ -512,6 +512,11 @@ Reviewed the Python security toolkit subsection in `ENHANCED_MASTER_GUIDE.md`. R
 
 Reviewed the PowerShell toolkit subsection in `ENHANCED_MASTER_GUIDE.md`. Replaced a mixed script that performed active TCP probes, HTTP requests, DNS queries, broad registry traversal, and remote PowerShell credential testing with a scope and evidence workflow diagram plus a capability-risk-guidance table. Documented that the credential function accepted a plaintext password, that the registry scan masked errors and searched broad hives, and that HTML reporting interpolated host data without output encoding and overwrote its destination. Added Microsoft's current remoting security guidance and NIST assessment planning reference. No remote session, scan, DNS query, or inventory collection was performed.
 
+
+## Enhanced Guide Operational Tradecraft Overview Review and Visual — 2026-11-21
+
+Reviewed the Operational Tradecraft overview in `ENHANCED_MASTER_GUIDE.md`. Clarified that the index is educational, that active testing requires written authorization, defined scope, and rules of engagement, and that the file list does not represent permission to use tools. Replaced the plain-text ATT&CK mapping with a Mermaid index diagram and labeled it as a partial mapping rather than a coverage claim. No tools or targets were accessed.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
