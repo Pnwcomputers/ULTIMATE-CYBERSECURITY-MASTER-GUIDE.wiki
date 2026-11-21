@@ -874,6 +874,15 @@ validation. Added an embedded and indexed alert-delivery diagram. A synthetic JS
 confirmed that the metadata filter selects the documented event types, omits raw payloads,
 and skips unrelated or malformed records. No service, network listener, or collector was run.
 
+
+## CM4 first-boot and Bash pipeline visuals — 2026-11-20
+
+Added and indexed a CM4 preservation workflow and a Bash pipeline exit-status comparison.
+Read the CM4 helper to confirm that its dry run skips package resolution and that its private
+archive contains selected configuration files. An isolated Bash fixture using stubbed hardware,
+OS, backup and package functions confirmed the dry-run path. The illustrated Bash pipeline
+produced statuses 0 and 7 as documented. No hardware configuration or package changes ran.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)

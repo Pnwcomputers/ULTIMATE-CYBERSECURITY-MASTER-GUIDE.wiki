@@ -30,6 +30,13 @@ This folder stores diagrams as shared assets. Embed them in the **topic guide wh
 | [USB-to-UART safe observation](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/usb-uart-safe-observation.svg) | [BitPirate](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/USB-to-UART-Adapter-CH340-FT232R) | Voltage checks and receive-only observation |
 | [Passive and active wireless scope](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/wireless-passive-active-boundary.svg) | [Network audit playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/WIRELESS-and-NETWORK-SECURITY-AUDIT-PLAYBOOK) | Separates passive observations from actions requiring approval |
 
+## Computing Setup and Shell Verification
+
+| Diagram | Where embedded | Why it belongs |
+|---|---|---|
+| [Preserving a working CM4 image](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/uconsole-cm4-preserve-working-image.svg) | [CM4 first-boot audit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/uConsole-Setup-Guide-CM4-Configuration) | Distinguishes whole-device recovery, read-only preflight and optional configuration archives |
+| [Bash pipeline exit status](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/bash-pipeline-exit-status.svg) | [CLI field reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CLI-Field-Cheat-Sheet-Devhints-Informed-Quick-Reference#1-shell-and-bash-safety-checks) | Shows where a successful final stage can mask an earlier failure |
+
 ## Secure Data Pipeline Operations
 
 | Diagram | Where embedded | Why it belongs |
