@@ -497,6 +497,11 @@ Reviewed the vulnerable-lab subsection in `ENHANCED_MASTER_GUIDE.md`. Removed a 
 
 Reviewed the network automation subsection in `ENHANCED_MASTER_GUIDE.md`. Removed an unscoped Python example that actively ran host discovery and then service/version and OS probes on every responding host. Replaced it with a topology diagram and evidence table that distinguish observed inventory from verified connectivity. Corrected the explanation that same-subnet membership or a shared port implies a direct relationship, called out protocol loss and swallowed exceptions in the old implementation, and clarified OS fingerprint limitations. Added authorization/scope requirements and handling guidance for sensitive exports, with links to Nmap's official discovery and detection documentation. No scans or network access were performed.
 
+
+## Enhanced Guide System Hardening Review and Visual — 2026-11-20
+
+Reviewed the automated system-hardening subsection in `ENHANCED_MASTER_GUIDE.md`. Removed a root-level shell script that made broad package, firewall, SSH, PAM, IPv6, sysctl, file-permission, and audit changes without checking platform/version, existing policy, recovery path, or rollback. The script also used distro-incompatible assumptions, appended potentially duplicated configuration, and produced a report that claimed success without checking the resulting state. Replaced it with a staged baseline-selection and validation diagram, a change-review table, rollback safeguards, and current NIST, Ubuntu, and Red Hat references. No system was modified and no commands were run.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
