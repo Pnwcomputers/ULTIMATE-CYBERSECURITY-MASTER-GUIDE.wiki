@@ -8,6 +8,14 @@ Return to [the main guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURIT
 
 This folder stores diagrams as shared assets. Embed them in the **topic guide where they clarify a specific procedure** rather than repeating the same figure across multiple unrelated README pages. Captions should identify a diagram as conceptual when it does not describe a validated PNWC deployment.
 
+## Secure Data Pipeline Operations
+
+| Diagram | Where embedded | Why it belongs |
+|---|---|---|
+| [Kafka consumer commit and replay](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/secure-pipeline-kafka-offset-commit.svg) | [Kafka delivery](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Secure-Data-Pipelines-and-Security-Automation#8-stream-and-centralize-events-with-kafka) | Shows the replay window between a durable output and committing the next offset |
+| [Ansible deployment and verification](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/secure-pipeline-ansible-canary.svg) | [Ansible deployment](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Secure-Data-Pipelines-and-Security-Automation#9-automate-deployments-with-ansible) | Shows target selection, limited preview, application, and independent verification |
+| [Trace an event through the pipeline](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/secure-pipeline-event-readback.svg) | [Integrated pipeline](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Secure-Data-Pipelines-and-Security-Automation#10-build-the-integrated-pipeline) | Shows how to reconcile a synthetic event across processing and sink persistence |
+
 ## Container Operations
 
 | Diagram | Where embedded | Why it belongs |
