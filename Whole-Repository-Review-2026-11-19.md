@@ -607,6 +607,11 @@ Updated the Usage subsection in `Tradecraft/README.md` to match the revised defe
 
 Revised the “For Penetration Testers” workflow in `Checklists/README.md` to focus on explicit scope, applicable checks, proportionate evidence, stop conditions, verified findings, and authorized retesting. Removed the blanket “ensure coverage” and successful/unsuccessful-technique tracking framing. The existing checklist-lifecycle diagram remains the visual overview; no new illustration was needed for this procedural subsection. No systems were tested.
 
+
+## Checklists Index Adversary Simulation Workflow Review — 2026-11-20
+
+Revised the Red Team Operators subsection in `Checklists/README.md` to center written objectives and rules of engagement, proportionate simulation, stop/notification conditions, telemetry assessment, and qualified reporting. Removed technique-execution and “successful attack path” framing from the index. The existing checklist-lifecycle diagram already covers the shared workflow. No simulations were run.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
