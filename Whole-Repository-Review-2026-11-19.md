@@ -667,6 +667,11 @@ Expanded A03 in `WebAppSecurity/owasp-top-10.md` with a trust-boundary diagram s
 
 Reworked A04 in `WebAppSecurity/owasp-top-10.md` around sensitive data flows, key/secret handling, secure randomness, TLS/certificate validation, and password hashing. Added a review map, clarified legacy MD5/SHA-1 context, made the CWE list explicitly non-exhaustive, and replaced broad test claims with configuration and implementation checks. Checked [OWASP A04:2025](https://top10.owasp.org/2025/A04_2025-Cryptographic_Failures/) and the OWASP Cryptographic Storage, TLS, and Password Storage Cheat Sheets. No application or cryptographic service was tested.
 
+
+## OWASP A05 Injection Review and Visual — 2026-11-20
+
+Reworked A05 in `WebAppSecurity/owasp-top-10.md` with an interpreter-boundary diagram and clearer, context-specific guidance for SQL/NoSQL, operating-system processes, templates/directories, and browser rendering. Clarified the limits of parameterization, input validation, and CSP; moved SSRF context to its 2025 A01 placement; and made testing guidance scope-aware. Checked [OWASP A05:2025](https://top10.owasp.org/2025/A05_2025-Injection/) and OWASP SQL, command-injection, general injection, and XSS prevention guidance. No application was tested.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
