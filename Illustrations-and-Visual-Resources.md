@@ -8,12 +8,13 @@ Return to [the main guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURIT
 
 This folder stores diagrams as shared assets. Embed them in the **topic guide where they clarify a specific procedure** rather than repeating the same figure across multiple unrelated README pages. Captions should identify a diagram as conceptual when it does not describe a validated PNWC deployment.
 
-## NanoVNA Cable Distance and SWR Reference Visuals
+## NanoVNA Cable Distance, SWR and Smith Chart Visuals
 
 | Diagram | Embedded guide |
 |---|---|
 | [Time-domain reflection and one-way distance](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/nanovna-tdr-reflection-distance.svg) | [NanoVNA cable measurements](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/nanovna-06-Cables-Filters-and-Other-Measurements#61-tdr--time-domain-reflectometry) |
 | [SWR at two reference impedances](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/nanovna-swr-reference-impedance.svg) | [NanoVNA special cases](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/nanovna-10-Antenna-Types-and-Special-Cases#105--75-ohm-antennas-on-a-50-ohm-instrument) |
+| [50 Ω Smith chart marker positions](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/nanovna-smith-chart-marker-positions.svg) | [NanoVNA RF fundamentals](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/nanovna-02-RF-Fundamentals-and-Display-Formats#25-the-smith-chart) |
 
 ## Additional Guide Diagrams
 
@@ -44,6 +45,13 @@ This folder stores diagrams as shared assets. Embed them in the **topic guide wh
 | [Bento evidence media boundaries](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/bento-live-response-media-boundaries.svg) | [Bento portable DFIR guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tsurugi-Bento-Portable-DFIR-and-Live-Response-Field-Guide) | Separates tools, the live source, and the protected evidence destination |
 | [Pipeline CI trust and promotion](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/data-pipeline-ci-trust-and-promotion.svg) | [Pipeline testing and CI/CD](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Pipeline-Testing-and-CI-CD) | Connects test scope, trusted artifact identity and deployment approval |
 | [Unified visibility evidence sources](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/unified-visibility-evidence-sources.svg) | [Unified network visibility](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Unified-Network-Visibility-Wazuh-Snort-3-nzyme-NetAlertX-Kismet-and-Wireshark#reference-topology) | Compares wireless observations, wired traffic and device inventory before correlation |
+
+## Processing Cadence and Assessment Decisions
+
+| Diagram | Where embedded | Why it belongs |
+|---|---|---|
+| [Processing cadence timeline](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/data-processing-cadence-timeline.svg) | [Data engineering fundamentals](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Data-Engineering-Fundamentals#5-batch-micro-batch-and-streaming) | Compares how the same arrivals are grouped and processed |
+| [Assessment finding and retest decisions](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/assessment-finding-retest-disposition.svg) | [Assessment findings lifecycle](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Client-Assessment-Findings-DefectDojo-and-Retesting-Workflow#end-to-end-case-process) | Separates retest evidence from acceptance of residual risk |
 
 ## Setup and Capability Readback
 
