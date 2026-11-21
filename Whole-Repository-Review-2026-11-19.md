@@ -517,6 +517,11 @@ Reviewed the PowerShell toolkit subsection in `ENHANCED_MASTER_GUIDE.md`. Replac
 
 Reviewed the Operational Tradecraft overview in `ENHANCED_MASTER_GUIDE.md`. Clarified that the index is educational, that active testing requires written authorization, defined scope, and rules of engagement, and that the file list does not represent permission to use tools. Replaced the plain-text ATT&CK mapping with a Mermaid index diagram and labeled it as a partial mapping rather than a coverage claim. No tools or targets were accessed.
 
+
+## Enhanced Guide C2 Detection Review and Visual — 2026-11-21
+
+Reviewed the C2 overview in `ENHANCED_MASTER_GUIDE.md`. Removed operator-oriented infrastructure and configuration details (sleep/jitter values, spawnto guidance, traffic-mimicry profiles, SMB beaconing, and redirector setup) and replaced them with a defensive telemetry-correlation diagram and evidence/limitation table. Removed an invalid Sigma example that combined single-event syntax with unsupported aggregation fields, and removed a fixed JA3 attribution. Added current MITRE ATT&CK, Sigma correlation specification, and JA3-reliability references. C2 detection is now described as multi-signal analyst triage, not an automatic verdict. No framework or target was accessed.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
