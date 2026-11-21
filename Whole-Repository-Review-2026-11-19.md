@@ -1012,6 +1012,16 @@ Classified interactive transcripts and command signatures as reference
 material. All 265 executable blocks in the 12 changed guides passed the
 recheck. Live capture, log delivery and hardware operations were not tested.
 
+## Forensic, honeypot and lab command review — 2026-11-21
+
+Reviewed 11 more paths from the embedded-command queue. Corrected KAPE,
+Volatility, Cowrie, OpenCanary, T-Pot, Fail2ban and nzyme references, clarified
+Proxmox join and snapshot prerequisites, and separated the Ollama prompt
+from Bash. Fixed the NanoVNA worksheet command and ran all 14 s1pdiff fixture
+checks. Removed obsolete OSCP scoring advice and linked the current exam
+guide. The syntax recheck passed on 193 executable blocks across the changed
+guides. No actual device, agent, evidence image or remote connection was used.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
