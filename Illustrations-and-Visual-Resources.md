@@ -904,6 +904,7 @@ Original conceptual diagram separating Tor Browser or explicitly configured clie
 | Diagram | Embedded guide |
 |---|---|
 | [Tor circuit and relay visibility](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/tor-circuit-visibility.svg) | [Tor Browser and Tor Network Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tor-Browser-and-Tor-Network-Guide) |
+| [Tor Browser download verification](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/tor-browser-download-verification.svg) | [Install and update Tor Browser](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tor-Browser-and-Tor-Network-Guide#2-install-and-update-tor-browser) |
 
 ## Virtual Machine And Lab Boundary Visuals
 
