@@ -687,6 +687,11 @@ Reworked A07 in `WebAppSecurity/owasp-top-10.md` with an identity lifecycle diag
 
 Reworked A08 in `WebAppSecurity/owasp-top-10.md` with a verification-boundary diagram and more precise review guidance for updates, deployments, serialized data, and third-party scripts. Distinguished A08 consumption-time integrity controls from A03's broader supply-chain risks, added freshness/rollback checks, and clarified that signatures do not establish benignness. Checked [OWASP A08:2025](https://top10.owasp.org/2025/A08_2025-Software_or_Data_Integrity_Failures/), OWASP deserialization guidance, and the [W3C Subresource Integrity specification](https://www.w3.org/TR/SRI/). No software or update service was tested.
 
+
+## OWASP A09 Security Logging and Alerting Review and Visual — 2026-11-20
+
+Reworked A09 in `WebAppSecurity/owasp-top-10.md` with an end-to-end event-to-response diagram. Added scoped assessment and validation for event coverage, redaction, log injection, integrity/access, retention, detection quality, delivery, ownership, and playbooks. Checked [OWASP A09:2025](https://top10.owasp.org/2025/A09_2025-Security_Logging_and_Alerting_Failures/), the OWASP Logging Cheat Sheet, and the repository's SIEM guide. No application or monitoring environment was tested.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
