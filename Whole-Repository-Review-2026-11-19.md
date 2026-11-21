@@ -567,6 +567,11 @@ Reviewed the Privilege Escalation Paths section in `Tradecraft/active-directory.
 
 Reviewed the Lateral Movement section in `Tradecraft/active-directory.md`. Removed remote-execution and credential-reuse command lines, added an endpoint-to-response evidence diagram, and reframed WMI, service, DCOM, and authentication activity as investigation signals requiring context. Removed the unsupported claim that DCOM is inherently stealthier. Added references for destination-host event 4624, service-install event 4697, and WMI operational logging; the guidance notes that event coverage depends on policy and platform configuration. No remote system was accessed.
 
+
+## Tradecraft Active Directory Persistence Review — 2026-11-20
+
+Reviewed the Domain Persistence section in `Tradecraft/active-directory.md`. Removed commands for forging tickets, changing AdminSDHolder, enabling remote DSRM sign-in, injecting a Skeleton Key, and pushing DCShadow changes. Added a diagram for control-plane evidence preservation and recovery. Corrected the fixed Golden Ticket lifetime and one-event detection claims; clarified AdminSDHolder/SDProp scope and default owner role; framed Skeleton Key and DCShadow labels as hypotheses requiring corroboration; and added current Windows LAPS DSRM guidance. Checked Microsoft's primary references for [krbtgt recovery](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-reset-the-krbtgt-password), [AdminSDHolder](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/security-best-practices/appendix-c--protected-accounts-and-groups-in-active-directory), and [Windows LAPS architecture](https://learn.microsoft.com/en-us/windows-server/identity/laps/laps-concepts-overview). No domain controllers or directory objects were accessed or changed.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
