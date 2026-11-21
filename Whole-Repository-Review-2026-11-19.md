@@ -527,6 +527,11 @@ Reviewed the C2 overview in `ENHANCED_MASTER_GUIDE.md`. Removed operator-oriente
 
 Reviewed the AV/EDR recognition subsection in `ENHANCED_MASTER_GUIDE.md`. Corrected the false statement that HRESULT `0x80070057` from `AmsiScanBuffer` means a clean scan: the API returns an HRESULT and supplies the scan verdict separately through an `AMSI_RESULT` output parameter. Removed bypass-pattern strings, byte-level patch examples, and standalone “injection signature” claims. Replaced them with a telemetry interpretation table that notes configuration and false-positive limits, a safe analysis workflow diagram, and current Microsoft, FLARE-VM, and REMnux references. No samples were executed or analysis environments configured.
 
+
+## Enhanced Guide LOLBins and ASR Review and Visual — 2026-11-20
+
+Reviewed the living-off-the-land subsection in `ENHANCED_MASTER_GUIDE.md`. Corrected the blanket claim that these tools are present on every Windows system and that their signatures make them inherently trusted. Removed credential-dumping and driver-abuse details, invalid/incomplete Sigma fragments, and an ASR deployment script. Corrected the ASR rule description for 3b576869-a4ec-4529-8536-b80a7769e899 and documented the separate JavaScript/VBScript rule ID. Added a defensive process-correlation diagram, caveats for WMI/driver/credential signals, current Microsoft references, and audit-mode/pilot/rollback deployment guidance. No policy was changed and no endpoint was accessed.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
