@@ -747,6 +747,11 @@ Expanded Phase 9 in `WebAppSecurity/methodology.md` with a finding-to-retest dia
 
 Reworked Phase 0 in `WebAppSecurity/methodology.md` with a go/no-go scope diagram and clearer pre-traffic checks for authorization, included/excluded assets, third-party constraints, allowed methods, data handling, and stop conditions. Corrected the claim that scope alone defines legality; the guide now treats scope as the agreed engagement boundary and directs the team to pause on ambiguity. No engagement was initiated.
 
+
+## Web Assessment Reconnaissance Methodology Review and Visual — 2026-11-20
+
+Reworked Phase 1 in `WebAppSecurity/methodology.md` with a scope-first discovery diagram and clear separation between passive leads and confirmed in-scope active mapping. Added limits for contacting discovered hosts, handling apparent client-side secrets, crawler rates, and unbounded discovery. Replaced ready-to-run content-discovery commands with process guidance and linked the stable [OWASP WSTG v4.2 entry-point guide](https://wstg.owasp.org/stable/4-Web_Application_Security_Testing/01-Information_Gathering/06-Identify_Application_Entry_Points/). No target was queried.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
