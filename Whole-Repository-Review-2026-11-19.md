@@ -597,6 +597,11 @@ Reviewed Enumeration & Reconnaissance in `Tradecraft/active-directory.md`. Repla
 
 Reviewed the AD Architecture Overview in `Tradecraft/active-directory.md`. Replaced the text-only tree with a logical-versus-physical Mermaid diagram and clarified DC, SYSVOL, Global Catalog, FSMO, KDC, DNS, site, and trust roles. Corrected the claim that NTDS.dit simply contains “all hashes,” the implication that every AD query uses LDAP, and oversimplified trust direction and access behavior. Added current Microsoft references for the AD logical model, replication, FSMO roles, and authentication/trust concepts. No directory or infrastructure was accessed or changed.
 
+
+## Tradecraft Index Usage Guidance Review — 2026-11-20
+
+Updated the Usage subsection in `Tradecraft/README.md` to match the revised defensive focus and differing formats of the linked guides. Removed the blanket claim that detection sections contain Sigma and KQL, clarified that indicators and individual events are not incident verdicts, and restated the scope, compatibility, and authorization conditions for active validation. No system was accessed.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
