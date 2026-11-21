@@ -602,6 +602,11 @@ Reviewed the AD Architecture Overview in `Tradecraft/active-directory.md`. Repla
 
 Updated the Usage subsection in `Tradecraft/README.md` to match the revised defensive focus and differing formats of the linked guides. Removed the blanket claim that detection sections contain Sigma and KQL, clarified that indicators and individual events are not incident verdicts, and restated the scope, compatibility, and authorization conditions for active validation. No system was accessed.
 
+
+## Checklists Index Assessor Workflow Review — 2026-11-20
+
+Revised the “For Penetration Testers” workflow in `Checklists/README.md` to focus on explicit scope, applicable checks, proportionate evidence, stop conditions, verified findings, and authorized retesting. Removed the blanket “ensure coverage” and successful/unsuccessful-technique tracking framing. The existing checklist-lifecycle diagram remains the visual overview; no new illustration was needed for this procedural subsection. No systems were tested.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
