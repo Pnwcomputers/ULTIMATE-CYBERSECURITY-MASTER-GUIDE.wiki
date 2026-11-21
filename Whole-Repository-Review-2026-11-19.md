@@ -692,6 +692,11 @@ Reworked A08 in `WebAppSecurity/owasp-top-10.md` with a verification-boundary di
 
 Reworked A09 in `WebAppSecurity/owasp-top-10.md` with an end-to-end event-to-response diagram. Added scoped assessment and validation for event coverage, redaction, log injection, integrity/access, retention, detection quality, delivery, ownership, and playbooks. Checked [OWASP A09:2025](https://top10.owasp.org/2025/A09_2025-Security_Logging_and_Alerting_Failures/), the OWASP Logging Cheat Sheet, and the repository's SIEM guide. No application or monitoring environment was tested.
 
+
+## OWASP A10 Exceptional Conditions Review and Visual — 2026-11-20
+
+Reworked A10 in `WebAppSecurity/owasp-top-10.md` with a failure-handling diagram and concrete review cases for invalid input, resource limits, timeouts, permissions, partial transactions, retries, and concurrency. Clarified that failing closed is essential for security decisions while availability fallbacks must be explicitly designed, and added consistency/idempotency validation guidance. Checked [OWASP A10:2025](https://top10.owasp.org/2025/A10_2025-Mishandling_of_Exceptional_Conditions/) and the [OWASP Error Handling Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Error_Handling_Cheat_Sheet.html). No application was tested.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
