@@ -712,6 +712,11 @@ Reworked A02 in `WebAppSecurity/owasp-top-10.md` with a configuration lifecycle 
 
 Reworked Phase 4 in `WebAppSecurity/methodology.md` with an assessment-flow diagram and safer scoped procedures for credential controls, MFA/recovery, session lifecycle, and JWT validation. Removed lockout-first testing and the simplistic `alg:none`/weak-secret checklist in favor of checking configured verification, issuer, audience, lifetime, and intended scope. Checked the linked OWASP Authentication and Session Management Cheat Sheets. No accounts or application were tested.
 
+
+## Web Assessment Configuration Methodology Review and Visual — 2026-11-20
+
+Reworked Phase 3 in `WebAppSecurity/methodology.md` with a configuration assessment diagram and practical review steps for TLS, headers, cookies, CORS, exposed routes, and defaults. Clarified that CORS controls browser response access rather than server-side authorization, and that an `Origin` header can be spoofed outside the browser. Added scope limits for discovery and sensitive file retrieval. Checked the OWASP WSTG browser-security-controls and CORS testing guides. No application was tested.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
