@@ -702,6 +702,11 @@ Reworked A10 in `WebAppSecurity/owasp-top-10.md` with a failure-handling diagram
 
 Expanded A01 in `WebAppSecurity/owasp-top-10.md` with a server-side authorization-decision diagram for principal, action, resource, and context checks. Clarified object/function/property and tenant boundaries, safe scope for direct/API tests, and validation of resulting state after denied requests. Refined claim-tampering language so changing a client claim is only a vulnerability when authentication or authorization checks fail. Checked [OWASP A01:2025](https://top10.owasp.org/2025/A01_2025-Broken_Access_Control/) and the [OWASP Authorization Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html). No application was tested.
 
+
+## OWASP A02 Security Misconfiguration Review and Visual — 2026-11-20
+
+Reworked A02 in `WebAppSecurity/owasp-top-10.md` with a configuration lifecycle diagram and deployment-focused review/validation guidance. Clarified that headers and CORS must be evaluated in application context, distinguished a consistent security baseline from identical environment settings, and added drift/exception ownership. Checked [OWASP A02:2025](https://top10.owasp.org/2025/A02_2025-Security_Misconfiguration/) and the [OWASP Secure Headers Project](https://owasp.org/www-project-secure-headers/). No application or environment was scanned.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
