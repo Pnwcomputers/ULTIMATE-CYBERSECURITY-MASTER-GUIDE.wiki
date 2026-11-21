@@ -652,6 +652,11 @@ Reviewed Enumeration & Assessment in `Cloud/azure.md`. Added a scope-to-report d
 
 Reviewed Enumeration & Assessment in `Cloud/gcp.md`. Retained the limited, read-only examples and their caveats, then added a diagram for scope, identity/configuration verification, policy evidence collection, denied/skipped checks, export handling, and result validation. Clarified that project policy output does not provide an organization-wide or effective-permission inventory. No GCP project or organization was queried.
 
+
+## Web Application Security Reference Scope Review — 2026-11-20
+
+Updated the Resources subsection in `WebAppSecurity/README.md` to distinguish the OWASP Top 10:2025 awareness document from test plans and compliance standards, and replaced “the definitive testing methodology” with the versioned WSTG v4.2 practical test-scenario reference. The WSTG description now reflects OWASP's guidance to adapt scenarios to scope and threat model. Kept the existing assessment-cycle diagram, which already explains the workflow. Checked the current official [OWASP Top 10](https://top10.owasp.org/) and [WSTG project guidance](https://wstg.owasp.org/). No application was tested.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
