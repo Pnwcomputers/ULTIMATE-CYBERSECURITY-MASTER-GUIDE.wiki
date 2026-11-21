@@ -637,6 +637,11 @@ Reviewed the Assessment Tooling subsection in `Cloud/README.md`. Added a cloud-i
 
 Reviewed Enumeration & Assessment in `Cloud/aws.md`. Replaced unscoped live CLI and scanner commands with an account-scope-to-evidence workflow diagram and clarified that caller identity or a user's attached-policy list does not establish effective permissions. Corrected the claim that Prowler output is compliance evidence by itself, distinguished ScoutSuite's point-in-time API collection from offline report analysis, and separated Pacu adversary simulation from posture scanning. Added a current AWS policy-evaluation reference. No AWS account or scanner was accessed.
 
+
+## AWS S3 Storage Controls Review — 2026-11-20
+
+Reviewed S3 Storage Exposure in `Cloud/aws.md`. Replaced blanket versioning and logging advice with guidance tied to recovery, retention, selected CloudTrail data events, and cost. Clarified the limits of Block Public Access, the default Bucket owner enforced Object Ownership behavior and migration checks, and that default SSE-S3 covers new uploads rather than access control. Kept the existing independent-controls diagram and linked current AWS documentation for [Block Public Access](https://docs.aws.amazon.com/AmazonS3/latest/userguide/access-control-block-public-access.html), [Object Ownership](https://docs.aws.amazon.com/AmazonS3/latest/userguide/about-object-ownership.html), [encryption](https://docs.aws.amazon.com/AmazonS3/latest/userguide/UsingEncryption.html), and [data events](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/logging-data-events-with-cloudtrail.html). No bucket was accessed or changed.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
