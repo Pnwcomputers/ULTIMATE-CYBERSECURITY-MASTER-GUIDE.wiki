@@ -8,6 +8,13 @@ Return to [the main guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURIT
 
 This folder stores diagrams as shared assets. Embed them in the **topic guide where they clarify a specific procedure** rather than repeating the same figure across multiple unrelated README pages. Captions should identify a diagram as conceptual when it does not describe a validated PNWC deployment.
 
+## NanoVNA Cable Distance and SWR Reference Visuals
+
+| Diagram | Embedded guide |
+|---|---|
+| [Time-domain reflection and one-way distance](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/nanovna-tdr-reflection-distance.svg) | [NanoVNA cable measurements](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/nanovna-06-Cables-Filters-and-Other-Measurements#61-tdr--time-domain-reflectometry) |
+| [SWR at two reference impedances](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/nanovna-swr-reference-impedance.svg) | [NanoVNA special cases](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/nanovna-10-Antenna-Types-and-Special-Cases#105--75-ohm-antennas-on-a-50-ohm-instrument) |
+
 ## Additional Guide Diagrams
 
 | Diagram | Where embedded | Why it belongs |
@@ -99,6 +106,7 @@ These are editable SVG reference diagrams embedded within the relevant chapter. 
 |---|---|---|
 | [Splunk Universal Forwarder → Indexer → Search](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/splunk-forwarder-indexer-search-head-data-flow.svg) | [Splunk SIEM Deployment](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Splunk-SIEM-Deployment-Guide) | Universal Forwarder cannot index or search; storage/search/alerting are independently checked |
 | [Ground-Space Command & Telemetry](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/space-ground-command-telemetry-trust-boundaries.svg) | [Space Security: Ground Segment](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Part-II-The-Ground-Segment) | Mission authorization, telecommands, telemetry, and mission-dependent CCSDS SDLS controls |
+| [NanoVNA feedline loss and return loss](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/nanovna-feedline-return-loss.svg) | [NanoVNA Calibration & Reference Planes](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/nanovna-03-Calibration-and-Reference-Planes) | Quantifies how round-trip cable loss changes the displayed return loss and SWR |
 | [NanoVNA S11/S21 Calibration Planes](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/nanovna-s11-s21-calibration-plane.svg) | [NanoVNA Calibration & Reference Planes](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/nanovna-03-Calibration-and-Reference-Planes) | OPEN/SHORT/LOAD on S11 plane and separate instrument-specific S21 calibration |
 | [DIY HTTP Decoy JSONL → Wazuh](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/diy-http-honeypot-jsonl-wazuh-safe-path.svg) | [Minimal HTTP Honeypot Lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/DIY-Minimal-HTTP-Honeypot-Raspberry-Pi-VM-and-Mini-PC) | Lab-only request metadata capture, 404 response, JSONL localfile and optional Wazuh forwarding |
 
@@ -1099,6 +1107,7 @@ Original conceptual flow separating extraction and transactional checkpoints fro
 | Diagram | Embedded guide |
 |---|---|
 | [AI model routing and fallback](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/ai-model-routing-policy.svg) | [Model routing and cost management](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Model-Selection-Routing-Privacy-and-Cost-Management#3-routing-policy--safe-fallback) |
+| [OpenSCAD slicer and fit checks](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/openscad-slicer-fit-verification.svg) | [OpenSCAD design for printing](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Design-for-3D-Printing-Tolerances-Orientation-and-Snap-Fits#after-importing-into-the-slicer) |
 | [OpenSCAD preset to print file](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/openscad-preset-to-export.svg) | [OpenSCAD project structure](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenSCAD-Project-Structure-Parameters-and-Libraries#command-line-export--automation) |
 | [CAD design to verified fit loop](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/cad-design-to-fit-verification-loop.svg) | [CAD & 3D Printing](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CAD#cad-design-to-fit-loop) |
 | [OpenSCAD shortcuts cheat sheet](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/CAD/OpenSCAD/images/openscad-shortcuts-cheatsheet.svg) | [OpenSCAD keyboard shortcuts](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenSCAD-Keyboard-and-Mouse-Cheat-Sheet#-purpose) |
