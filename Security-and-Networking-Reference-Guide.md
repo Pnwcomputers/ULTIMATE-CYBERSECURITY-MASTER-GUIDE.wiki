@@ -166,7 +166,9 @@ Part of the **ULTIMATE CYBERSECURITY MASTER GUIDE**
 
 ### Port Scanning Quick Reference
 
-~~~bash
+The entries below are reference forms. Use the [scoped inventory guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Nmap-Network-Discovery-Service-Inventory-and-Defensive-Validation) to choose checks for assets you administer.
+
+~~~text
 # Top 1000 ports (default)
 nmap <target>
 

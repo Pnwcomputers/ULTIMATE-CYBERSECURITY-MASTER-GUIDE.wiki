@@ -1037,6 +1037,18 @@ record, including provenance. Replayed the regression fixture and verified
 the row stayed unchanged. Documented the separately appended quarantine file
 and the distinction between a valid input and an applied update.
 
+## Remaining embedded-command candidates — 2026-11-21
+
+Reviewed the final 32 syntax candidates from the initial set of 69. Corrected
+defensive session, firewall logging, serial and radio examples. Identified
+the two older OSINT scripts as historical, syntax-invalid templates. Marked
+mixed instructions and interactive reference forms as text, replaced several
+unsafe examples with defensive procedures, and corrected the weather-satellite
+reference using NOAA's notice. The final parse found zero errors in 1,579
+executable Bash, POSIX shell, PowerShell and Python blocks across all 436
+Markdown pages. Parsing establishes syntax for those blocks. It does not test
+configuration values, external dependencies, real hardware, or every claim.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
