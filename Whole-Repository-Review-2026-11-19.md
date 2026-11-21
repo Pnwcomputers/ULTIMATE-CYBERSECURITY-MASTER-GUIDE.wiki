@@ -717,6 +717,11 @@ Reworked Phase 4 in `WebAppSecurity/methodology.md` with an assessment-flow diag
 
 Reworked Phase 3 in `WebAppSecurity/methodology.md` with a configuration assessment diagram and practical review steps for TLS, headers, cookies, CORS, exposed routes, and defaults. Clarified that CORS controls browser response access rather than server-side authorization, and that an `Origin` header can be spoofed outside the browser. Added scope limits for discovery and sensitive file retrieval. Checked the OWASP WSTG browser-security-controls and CORS testing guides. No application was tested.
 
+
+## Web Assessment Authorization Methodology Review — 2026-11-20
+
+Refined Phase 5 in `WebAppSecurity/methodology.md` to use known synthetic test fixtures instead of broad identifier enumeration, and added object/property/tenant checks plus verification of underlying state after denied writes. Clarified direct-route and client-supplied role tests, and retained the existing authorization matrix diagram because it directly supports this phase. Checked the linked OWASP WSTG and API Security Top 10 references. No application was tested.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
