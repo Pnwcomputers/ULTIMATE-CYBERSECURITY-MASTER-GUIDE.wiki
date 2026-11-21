@@ -1049,6 +1049,25 @@ executable Bash, POSIX shell, PowerShell and Python blocks across all 436
 Markdown pages. Parsing establishes syntax for those blocks. It does not test
 configuration values, external dependencies, real hardware, or every claim.
 
+
+## Public publisher URL recheck — 2026-11-21
+
+Rechecked 57 distinct public publisher URLs from the earlier online report.
+Direct requests received 20 HTTP 200 responses, 33 HTTP 403 responses, one
+HTTP 404, one HTTP 406 and two connection failures. The responses describe
+this sample and network path. Bot or network errors are still unresolved.
+Replaced the obsolete GNU Findutils manual path with the publisher index.
+Replaced the blocked NOAA report listing with the Department of Commerce
+Inspector General's original report entry, OIG-16-043-A. The entry loaded
+with HTTP 200 and corresponds to the same 2014 incident. The publisher's
+Findutils index was readable through the browser source check.
+
+The embedded syntax work and local fixtures are complete for the recorded
+scopes. The broader open work remains publisher-by-publisher link follow-up,
+checking unverified command behavior and technical claims in current guides,
+and lab validation listed in the verification matrix. The review does not
+assign a runtime or source-verification status to every file.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
