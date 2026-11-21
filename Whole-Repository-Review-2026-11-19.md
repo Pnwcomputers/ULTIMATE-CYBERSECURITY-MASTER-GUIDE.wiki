@@ -865,6 +865,15 @@ Added and indexed a Tor Browser download-verification diagram to distinguish mat
 and detached signature, checking the signing key, and verifying the actual installer before use.
 No software was installed and no firmware or RF hardware was used.
 
+
+## OpenCanary event and alert review — 2026-11-20
+
+Verified numeric event types and SSH payload handling against Thinkst's OpenCanary source.
+Replaced unsupported string filters and removed guidance to submit real credentials during
+validation. Added an embedded and indexed alert-delivery diagram. A synthetic JSONL test
+confirmed that the metadata filter selects the documented event types, omits raw payloads,
+and skips unrelated or malformed records. No service, network listener, or collector was run.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
