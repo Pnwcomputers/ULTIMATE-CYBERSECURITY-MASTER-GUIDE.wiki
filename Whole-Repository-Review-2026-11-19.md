@@ -612,6 +612,11 @@ Revised the “For Penetration Testers” workflow in `Checklists/README.md` to 
 
 Revised the Red Team Operators subsection in `Checklists/README.md` to center written objectives and rules of engagement, proportionate simulation, stop/notification conditions, telemetry assessment, and qualified reporting. Removed technique-execution and “successful attack path” framing from the index. The existing checklist-lifecycle diagram already covers the shared workflow. No simulations were run.
 
+
+## Checklists Index Blue-Team Workflow Review — 2026-11-20
+
+Updated the Blue Team subsection in `Checklists/README.md` to connect detection design with environment relevance, telemetry prerequisites, retention and blind spots, safe validation, tuning, and response ownership. Clarified that missing events or alerts do not prove behavior was absent. The shared lifecycle diagram already provides a visual overview. No detections or control changes were deployed.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
