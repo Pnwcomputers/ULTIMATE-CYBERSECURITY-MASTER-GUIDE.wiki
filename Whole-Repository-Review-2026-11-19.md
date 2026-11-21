@@ -1079,6 +1079,15 @@ installation examples with publisher release instructions. Rechecked the
 Android forensic acquisition and analysis split against the MVT documentation.
 Parsed the new Bash block. No image was pulled and no mobile data was collected.
 
+## Canary report output and evidence preservation — 2026-11-21
+
+Reproduced the offline evaluator overwriting its observation input when
+`--output` reused that path. Report creation now refuses existing files.
+The JSONL reader also rejects repeated object keys so conflicting values
+cannot silently replace each other. All 11 evaluator tests and the
+documented positive and benign-negative fixture passed locally. The tool
+still evaluates supplied records without contacting any SIEM.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
