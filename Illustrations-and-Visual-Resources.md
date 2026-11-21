@@ -1080,6 +1080,13 @@ Manufacturer-published sampling limits by active-channel count. Use the detailed
 |---|---|
 | [LA1010 active-channel sample-rate tradeoff](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/la1010-active-channel-sample-rate.svg) | [LA1010 guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/InnoMaker-LA1010-USB-Logic-Analyzer#active-channel-tradeoff) |
 
+## Profiles and Provider Evidence
+
+| Diagram | Where embedded | Why it belongs |
+|---|---|---|
+| [CSF 2.0 Profiles and action plan](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/csf-profiles-gap-and-action-plan.svg) | [Security Control Frameworks](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Security-Control-Frameworks#nist-cybersecurity-framework-csf-20) | Compares observed and target outcomes within the same scope to prioritize gaps |
+| [PCI DSS provider evidence decision](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/pci-dss-provider-evidence-decision.svg) | [PCI DSS Scoping & Segmentation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/PCI-DSS-4-0-1-Scoping-and-Segmentation-Field-Guide#service-providers-remote-it--shared-responsibility) | Checks the provider's evidence against the service used and assigned responsibilities |
+
 ## PCI DSS Scope Worksheet Visual
 
 | Diagram | Embedded guide |
