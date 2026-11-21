@@ -587,6 +587,11 @@ Reviewed the Defensive Hardening section in `Tradecraft/active-directory.md`. Re
 
 Reviewed the AD Security Assessment Checklist in `Tradecraft/active-directory.md`. Replaced arbitrary inactivity thresholds and mandatory Protected Users/LAPS/Credential Guard recommendations with scoped questions, evidence sources, and rollout cautions. Removed the recommendation to rotate krbtgt periodically and reframed it as a compromise-recovery procedure. Corrected the claim that SMB signing prevents all NTLM relay, added the distinction between effective domain and fine-grained policy, and noted SACL/event-forwarding prerequisites for monitoring. Added a scope-to-evidence-to-verification diagram and current Microsoft references. No directory assessment was performed.
 
+
+## Tradecraft Active Directory Enumeration Review — 2026-11-20
+
+Reviewed Enumeration & Reconnaissance in `Tradecraft/active-directory.md`. Replaced directory-dumping, broad SharpHound collection, stealth-mode, and anonymous LDAP command examples with a least-privilege scope-to-retention diagram and defensive inventory guidance. Clarified that relationship graphs are leads, not proof, and that directory query results expose sensitive identity data. Checked Microsoft's current [AD security assessment prerequisites](https://learn.microsoft.com/en-us/services-hub/microsoft-engage-center/health/ads-assessment-prerequisites) and [AD DS authorization model](https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-adts/4e11a7e6-e18c-46e4-a781-3ca2b4de6f30). No directory collection or LDAP query was performed.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
