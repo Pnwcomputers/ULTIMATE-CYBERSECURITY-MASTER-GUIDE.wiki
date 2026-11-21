@@ -894,6 +894,16 @@ evidence and OpenClaw dashboard access. Corrected the Parrot run examples to add
 the tracked script from the repository root. Checked figure placement and rendering,
 Parrot example syntax and script help. No device, gateway or package installation was tested.
 
+
+## Manual visual review, network trust and evidence — 2026-11-21
+
+Compared the cloud, container and homelab overviews and their existing architecture
+figures with the standalone DNS, TAP and VLAN guides. Kept the existing overview
+figures and added focused comparisons for encrypted DNS versus DNSSEC, separate
+versus aggregated TAP outputs, and local switching versus routed enforcement.
+Rendered the figures and checked embedding, indexing and scope against the
+publisher and standards references. No network or device changes were performed.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
