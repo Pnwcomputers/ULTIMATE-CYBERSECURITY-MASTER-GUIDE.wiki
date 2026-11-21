@@ -622,6 +622,11 @@ Updated the Blue Team subsection in `Checklists/README.md` to connect detection 
 
 Revised the auditor subsection in `Checklists/README.md` to define scope and criteria, plan evidence and sampling, record limitations, validate findings with owners, and report follow-up criteria. Clarified that a checklist alone is not certification or assurance, and that sampled review cannot imply full coverage. The shared lifecycle diagram remains the visual overview. No audit was conducted.
 
+
+## Checklists Authorization and Rules-of-Engagement Review — 2026-11-20
+
+Revised the authorization subsection in `Checklists/README.md`. Replaced a universal “always” list that treated liability, indemnification, and insurance terms as mandatory for every engagement with scoped planning prompts covering authority, systems and third-party approvals, allowed methods, impact limits, timing, stop conditions, data handling, recovery, and reporting. Linked NIST SP 800-115 and its rules-of-engagement definition; noted that commercial terms and legal requirements depend on the agreement and applicable context. No testing was performed.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
