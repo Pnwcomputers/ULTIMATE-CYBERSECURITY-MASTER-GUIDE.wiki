@@ -504,6 +504,13 @@ Original conceptual figures; source links and evidence limits appear in the guid
 | [hackrf guide evidence ladder](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/hackrf-guide-evidence-ladder.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HACKRF-RF-SPECTRUM-and-WIRELESS-SECURITY-AUDIT-PLAYBOOK) |
 | [hackrf guide bench observation](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/hackrf-guide-bench-observation.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HACKRF-RF-SPECTRUM-and-WIRELESS-SECURITY-AUDIT-PLAYBOOK) |
 
+## Endpoint Collection and PF Rule Evaluation
+
+| Diagram | Where embedded | Why it belongs |
+|---|---|---|
+| [Endpoint telemetry and query paths](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/endpoint-telemetry-query-paths.svg) | [Endpoint Visibility index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Endpoint-Visibility-Edr-Telemetry) | Distinguishes event streams, scheduled query logging, and interactive results |
+| [OpenBSD PF state and rule flow](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/openbsd-pf-state-and-rule-flow.svg) | [OpenBSD PF guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenBSD-PF-Firewall-The-Practical-Guide) | Shows when PF uses existing state and when ordered filter rules decide the action |
+
 ## Sysmon Telemetry Visuals
 
 Original conceptual flow of configured events through Windows Event Log to a collector; actual coverage depends on configuration and retention.
@@ -1093,6 +1100,13 @@ Original conceptual flow separating extraction and transactional checkpoints fro
 | [OpenSCAD preset to print file](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/openscad-preset-to-export.svg) | [OpenSCAD project structure](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenSCAD-Project-Structure-Parameters-and-Libraries#command-line-export--automation) |
 | [CAD design to verified fit loop](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/cad-design-to-fit-verification-loop.svg) | [CAD & 3D Printing](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CAD#cad-design-to-fit-loop) |
 | [OpenSCAD shortcuts cheat sheet](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/CAD/OpenSCAD/images/openscad-shortcuts-cheatsheet.svg) | [OpenSCAD keyboard shortcuts](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenSCAD-Keyboard-and-Mouse-Cheat-Sheet#-purpose) |
+
+## Data Modeling & Version Publication
+
+| Diagram | Embedded guide |
+|---|---|
+| [Asset and checkin join grain](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/sql-asset-checkin-join-grain.svg) | [SQL joins](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SQL-and-Data-Modeling#4-joins) |
+| [Complete dataset version publication](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/dataset-version-publication.svg) | [Publish complete versions](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Data-Storage-and-File-Formats#publication) |
 
 ---
 
