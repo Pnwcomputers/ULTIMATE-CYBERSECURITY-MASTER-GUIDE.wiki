@@ -186,6 +186,13 @@ These are editable SVG reference diagrams embedded within the relevant chapter. 
 |---|---|---|
 | [AI project workspace trust boundaries](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/ai-project-workspace-trust-boundaries.svg) | [AI Projects, Notebooks, GPTs, Plugins and Reusable Assistants](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Projects-Notebooks-GPTs-Plugins-and-Reusable-Assistants#step-1--establish-the-trust-boundary) | Separates project context from host permissions, connected tools, provider data paths, human verification, and evidence handoff |
 
+## AI Flow Readiness & Audit Retention
+
+| Diagram | Embedded guide | What it explains |
+|---|---|---|
+| [AnythingLLM flow readiness](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/anythingllm-flow-readiness.svg) | [AnythingLLM Agentflow documentation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AnythingLLM-Agentflow-Documentation#how-to-use-this-documentation) | Pre-save destination review, synthetic testing, and approval before real data |
+| [AI telemetry and audit retention](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/ai-telemetry-audit-retention-paths.svg) | [AI Agent Observability](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Agent-Observability-Tracing-Audit-Trails-and-SIEM-Integration#reference-architecture) | Diagnostic sampling, audit continuity, and minimized security events |
+
 ## Five-Layer Prompt to Evidence Handoff
 
 | Diagram | Embedded guide | Why it belongs |
