@@ -684,7 +684,7 @@ Tips, caveats, hardware requirements
 - **Wireshark Display Filter Reference**: https://www.wireshark.org/docs/dfref/
 - **Wireshark Capture Filters (BPF)**: https://wiki.wireshark.org/CaptureFilters
 - **Wireshark Wiki**: https://wiki.wireshark.org/
-- **nRF Sniffer for Wireshark**: https://infocenter.nordicsemi.com/topic/ug_sniffer_ble/
+- [nRF Sniffer hardware and Wireshark integration](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Passive-Bluetooth-and-BLE-Scanning-Packet-Sniffing-and-Privacy#capturing-raw-ble-with-dedicated-hardware)
 
 ### Protocol & Tool References
 
