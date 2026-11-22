@@ -1161,6 +1161,20 @@ relationships locally. GNU Radio and a radio capture were unavailable on
 this host. Replaced a Nordic setup link ending in `/topic/test/` with the
 repository's dedicated BLE capture section, which cites the vendor lesson.
 
+## Repository-wide recheck and fixture evidence — 2026-11-22
+
+The follow-up syntax pass parsed 1,580 Bash, POSIX shell, PowerShell and Python
+blocks across all 436 tracked Markdown files with zero parser errors. The
+documentation-reachability check found all 436 pages reachable from the main
+entry points. Updated the verification matrix with the 13 executed Data
+Engineering walkthroughs and fixtures, the Wazuh 4.14.10 source review, and
+the CM5 report fixtures. The matrix records the separate hardware and service
+checks required to establish live results.
+
+The GitHub connection resolved the publisher source for the three OpenBSD
+manuals and the OpenTelemetry overview that timed out or returned a connection
+error during the last link sweep. The guides now cite those source files.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
