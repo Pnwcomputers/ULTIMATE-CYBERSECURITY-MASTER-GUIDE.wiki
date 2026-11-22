@@ -1150,6 +1150,17 @@ from defaults. Both new mock tests and the local uConsole suite passed with
 Git Bash on Windows. The suite ran 47 tests, including five expected skips
 for unavailable host features or root access. No physical boot was tested.
 
+## GNU Radio receiver behavior and capture references — 2026-11-22
+
+Checked GNU Radio 3.10.12's WBFM, NBFM, quadrature demodulator and File Sink
+sources and the maintainer's gr-rds receive flowgraph. The mono WBFM block
+uses a fixed 75 µs de-emphasis default, and its 48 kSa/s audio output has
+already discarded the 57 kHz RDS signal. Corrected the RDS branch point,
+NBFM rate settings and File Sink sample representation. Verified the rate
+relationships locally. GNU Radio and a radio capture were unavailable on
+this host. Replaced a Nordic setup link ending in `/topic/test/` with the
+repository's dedicated BLE capture section, which cites the vendor lesson.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
