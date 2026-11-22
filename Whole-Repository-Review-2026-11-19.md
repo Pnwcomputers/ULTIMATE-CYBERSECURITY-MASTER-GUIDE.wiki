@@ -1187,6 +1187,21 @@ Verified argument handling, report collisions and silent failures with
 local fixtures. The process-group test runs on Linux CI. No hardware workload
 was started.
 
+## Follow-up on 132 flagged URLs — 2026-11-22
+
+On the same repository tree, a [repeat Actions run](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/actions/runs/45080759111)
+no longer flagged seven of the original 132 distinct URLs. It still flagged
+125 and reported no HTTP 404s. Preserved references that only produced
+intermittent or access-related failures when no equivalent source was found.
+
+Addressed 25 flagged URLs with publisher sources, relevant local guides, or
+removal of unsupported references. Checked the Raspberry Pi hardware and power
+sources, Zephyr's Nordic board documentation, Cloudflare's DDNS guidance,
+Solana's account structure and project-maintainer documentation. Microsoft
+documented retirement of the standalone Defender TI product. The WhatsMyName
+maintainers archived their project. The affected guides now reflect those
+changes. No authenticated vendor API was called.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
