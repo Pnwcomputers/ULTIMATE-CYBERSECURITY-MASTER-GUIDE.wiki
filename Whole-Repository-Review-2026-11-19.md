@@ -1202,6 +1202,21 @@ documented retirement of the standalone Defender TI product. The WhatsMyName
 maintainers archived their project. The affected guides now reflect those
 changes. No authenticated vendor API was called.
 
+## NanoVNA output and documented CLI options — 2026-11-22
+
+Reproduced `s1pdiff.py` overwriting an input sweep when the report path
+matched it. Reports now use exclusive creation and report file errors with
+exit status 3. CSV output preserves a single line ending on Windows. The
+scheduled example creates a fresh destination and distinguishes a measurement
+verdict from a failed comparison. Replayed the success and missing-input
+paths, all five focused regression tests, and all 14 Touchstone fixtures.
+
+Scanned all 436 Markdown paths for shell calls to 18 maintained Python CLI
+tools in the hardware, SDR, uConsole, Cyberdeck, Data Engineering and QA
+directories. The 64 recognized calls across 13 tools used declared options.
+This was a long-option name comparison. It did not establish compatibility
+between every combination of options or prove live hardware behavior.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
