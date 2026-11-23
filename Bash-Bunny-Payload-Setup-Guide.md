@@ -86,6 +86,10 @@ The Bunny’s Bash-based `payload.txt` format is device-specific and is not inte
 
 ## Authorized Field Assessment Labs & Deployment Examples
 
+![Defensive Bash Bunny review from scope and baseline through model review, minimal isolated validation, telemetry comparison, and cleanup](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/bashbunny-defensive-policy-validation.svg)
+
+*Figure — Conceptual policy-validation path; exact device behavior depends on hardware generation and firmware.*
+
 This section turns the setup and device-identification notes above into **repeatable, isolated device-policy observations**. Compare the [USB Rubber Ducky compilation guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/USB-Rubber-Ducky-Script-Compilation-Guide) and [staged assessment blueprint](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/PNWC-Staged-Security-Assessment-Integration-Blueprint).
 
 > [!IMPORTANT]
