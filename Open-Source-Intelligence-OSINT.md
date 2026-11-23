@@ -18,6 +18,8 @@
 
 ---
 
+**Search & network-analysis foundations:** [Search, Sorting, Indexing & PageRank](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Search-Sorting-Indexing-and-Information-Retrieval) covers inverted indexes, graph ranking and link-manipulation caveats; [Cryptographic Trust Graphs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Algorithmic-Parallels-To-Cryptography-Encryption-and-Trust#3-network-graphs-versus-trust-graphs) explains why a valid chain of signatures is different from evidence of truth. These support source corroboration rather than replacing it.
+
 **Adjacent research ecosystems:** [h4cker OSINT, threat-intelligence and security collections](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Curated-GitHub-cybersecurity-collections-source-map-and-integration-decisions); use [the curated Awesome OSINT reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Awesome-OSINT-List-curated-tools-and-verification-workflows) for evidence-first collection.
 
 

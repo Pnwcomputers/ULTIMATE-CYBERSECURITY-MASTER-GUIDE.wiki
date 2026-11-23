@@ -16,6 +16,7 @@
 
 | Reference | Description |
 |---|---|
+| [Algorithmic Detection & Streaming](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Detection-Streaming-Recommendation-and-Decision-Algorithms) | Pattern matching, anomaly windows, threshold quality, event correlation & algorithmic limitations |
 | [Wireshark Master Filters](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireshark-Master-Filter-List-Display-Capture-and-TShark) | Indexed packet inspection filters |
 | [Wireshark Field Cheat Sheet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireshark-Field-Cheat-Sheet) | Common protocol and frame fields |
 | [802.11 Deauthentication/Disassociation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wi-Fi-Deauthentication-and-Disassociation-Protocol-Analysis-and-Defensive-Detection) | Observe suspicious management-frame bursts |

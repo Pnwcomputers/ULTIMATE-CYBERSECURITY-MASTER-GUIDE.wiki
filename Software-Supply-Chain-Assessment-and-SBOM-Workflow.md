@@ -2,6 +2,8 @@
 
 _Last reviewed: 2026-11-20 (upstream and visual review; no artifacts scanned)_
 
+**Related algorithmic trust models:** [Cryptographic Hashes, Certificate Chains, Merkle Trees & Signed Artifacts](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Algorithmic-Parallels-To-Cryptography-Encryption-and-Trust) explains how graph connectivity, signature verification, digest integrity and provenance solve distinct problems.
+
 **Prerequisites:** [Container security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Container-Image-and-Runtime-Security) · [Docker diagnostics](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Docker-Operations-Diagnostics-and-Hardening-Cheat-Sheet) · [Script index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Scripts).
 
 ## Curated upstream projects

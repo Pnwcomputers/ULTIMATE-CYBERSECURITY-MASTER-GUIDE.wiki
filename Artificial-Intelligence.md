@@ -14,6 +14,8 @@
 
 ---
 
+**Algorithm fundamentals for AI & ranking:** [Algorithms & Computational Foundations](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Algorithms) connects similarity/recommendation, graph ranking, statistical anomaly detection, decision thresholds, data poisoning, and resource complexity. Start with [Detection & Recommendation Algorithms](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Detection-Streaming-Recommendation-and-Decision-Algorithms) and [Search & Ranking](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Search-Sorting-Indexing-and-Information-Retrieval) before translating a model score into an operational decision.
+
 **Related Research:** [h4cker AI-security resources](https://github.com/The-Art-of-Hacking/h4cker/tree/master/ai/ai-security), [prompt-injection research](https://github.com/Joe-B-Security/awesome-prompt-injection) and [PNWC's curated project map](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Curated-GitHub-cybersecurity-collections-source-map-and-integration-decisions).
 
 ---

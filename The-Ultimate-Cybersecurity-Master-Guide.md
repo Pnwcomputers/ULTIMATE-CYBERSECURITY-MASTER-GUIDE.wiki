@@ -14,6 +14,8 @@
 
 **Curated practice and research sources:** [Topic-mapped GitHub security collections](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Curated-GitHub-cybersecurity-collections-source-map-and-integration-decisions) · [CTF/ethical lab pathways](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Ethical-CTF-research-and-professional-assessment-training-pathways).
 
+**Foundational computing reference:** [Algorithms & Computational Foundations](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Algorithms) explains Dijkstra/A*, OSPF vs BGP, PageRank, searching, sorting, compression, HTTPS cryptography, anomaly detection and reproducible offline exercises.
+
 **Featured PNWC Field Project:** [Cyberdeck Public Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/PNWC-Cyberdeck) · [Complete Documentation Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Browse-by-Topic). The Cyberdeck companion covers a portable, consent-first assessment system but does **not** release the private operator portal.
 
 

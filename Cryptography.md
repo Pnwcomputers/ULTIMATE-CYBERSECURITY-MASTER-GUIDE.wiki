@@ -14,6 +14,8 @@
 
 ---
 
+**Broader algorithm context:** [Algorithms & Computational Foundations](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Algorithms) explains how compression, hashing, encryption and TLS differ, with [worked examples](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Compression-Hashing-Integrity-and-Cryptography), [cryptographic parallels & trust graphs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Algorithmic-Parallels-To-Cryptography-Encryption-and-Trust), and [original algorithm diagrams](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Illustrations-and-Visual-Resources#algorithms--cryptography-visual-guides). Continue here for cryptographic parameters, approvals and implementation review.
+
 **Cryptography learning:** [Cryptopals](https://cryptopals.com/) and [curated challenge pathways](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Ethical-CTF-research-and-professional-assessment-training-pathways) cover exercises; distinguish classical puzzles from production-grade encryption.
 
 

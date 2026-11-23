@@ -8,6 +8,19 @@ Return to [the main guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURIT
 
 This folder stores diagrams as shared assets. Embed them in the **topic guide where they clarify a specific procedure** rather than repeating the same figure across multiple unrelated README pages. Captions should identify a diagram as conceptual when it does not describe a validated PNWC deployment.
 
+## Algorithms & Cryptography Visual Guides
+
+These six original SVG diagrams use descriptive alternative text, avoid external fonts/scripts, and distinguish conceptual examples from validated product implementations.
+
+| Diagram | Embedded Guide & Teaching Goal |
+|---|---|
+| [Everyday Algorithms → Security](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/algorithm-families-cybersecurity-map.svg) | [Algorithm index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Algorithms): taxonomy, applications and limits |
+| [Dijkstra, A*, OSPF & BGP](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/algorithms-dijkstra-astar-ospf-bgp.svg) | [Routing algorithms](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Pathfinding-Routing-and-Graph-Algorithms): weighted paths and different routing models |
+| [Compression, Hashing, Encryption & Signatures](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/algorithms-compression-hashing-encryption.svg) | [Compression & cryptography](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Compression-Hashing-Integrity-and-Cryptography), [crypto parallels](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Algorithmic-Parallels-To-Cryptography-Encryption-and-Trust): distinct security properties |
+| [TLS 1.3 Algorithm Pipeline](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/algorithms-tls13-cryptographic-pipeline.svg) | [Cryptography parallels](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Algorithmic-Parallels-To-Cryptography-Encryption-and-Trust), [applied cryptography](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Applied-Cryptography): authentication, key agreement, HKDF and record AEAD |
+| [Detection & Evaluation](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/algorithms-detection-evaluation-pipeline.svg) | [Detection algorithms](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Detection-Streaming-Recommendation-and-Decision-Algorithms): sensor visibility, matching, scoring and verification |
+| [Search, Indexing & Ranking](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/algorithms-search-index-ranking.svg) | [Search & indexing](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Search-Sorting-Indexing-and-Information-Retrieval): finding candidates versus ranking or validating truth |
+
 ## NanoVNA Cable Distance, SWR and Smith Chart Visuals
 
 | Diagram | Embedded guide |
