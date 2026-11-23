@@ -1245,6 +1245,17 @@ malformed event, IP and port types without interrupting collection. Ten Kismet
 tests and six honeypot tests passed locally with synthetic data or loopback.
 These checks used no sensors, captured traffic or Wazuh deployment.
 
+## Follow-up on 94 persistent URL flags — 2026-11-22
+
+The [same-tree check](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/actions/runs/45106339755)
+flagged 91 of the 94 tracked destinations again and reported no HTTP 404s.
+Replaced 12 original destinations with current project or publisher sources.
+Verified the upstream Linux Audit rule-merging manual, firewalld backend
+configuration, Splunk reference paths, Nordic ESB support, Silicon Labs Z-Wave
+software, Trace Labs, Perma.cc and smartmontools project information. The
+radio accessory table now separates GT-U7 breakout labeling from actual
+u-blox module identity and calls for checking the specific board pinout.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
