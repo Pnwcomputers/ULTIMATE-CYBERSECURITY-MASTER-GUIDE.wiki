@@ -1277,6 +1277,10 @@ zero and the same pipeline returned seven with `pipefail` enabled. All eight
 Data Engineering Phase 2 and 3 fixtures passed again in temporary storage.
 The fixtures exercised local data only.
 
+## OpenSCAD fundamentals visual explanation — 2026-11-23
+
+Reviewed the OpenSCAD fundamentals guide and added an accessible conceptual SVG showing primitive creation, transforms, Boolean CSG, and the preview/render/export verification sequence. Added a short caption distinguishing the illustration from a dimensionally validated model. No real part was generated, rendered, or fabricated as part of this review.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
