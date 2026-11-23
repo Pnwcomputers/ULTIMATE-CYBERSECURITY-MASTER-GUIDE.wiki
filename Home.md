@@ -14,7 +14,7 @@ Welcome to the official wiki of the **Ultimate Cybersecurity Master Guide** by P
 
 ## Introduction
 
-This wiki turns the repository into a browsable reference: **419 guides** across **31 topics**, each on its own page. Pages are rebuilt automatically from the `main` branch after a successful publish. The complete file catalog also links to repository records, downloads, scripts, and configuration files.
+This wiki turns the repository into a browsable reference: **420 guides** across **31 topics**, each on its own page. Pages are rebuilt automatically from the `main` branch after a successful publish. The complete file catalog also links to repository records, downloads, scripts, and configuration files.
 
 ---
 
@@ -46,7 +46,7 @@ This wiki turns the repository into a browsable reference: **419 guides** across
 
 | Topic | Pages |
 | --- | ---: |
-| [Incident Response](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Incident-Response) | 41 |
+| [Incident Response](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Incident-Response) | 42 |
 | [Open Source Intelligence (OSINT)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Open-Source-Intelligence-OSINT) | 21 |
 | [Reverse Engineering](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Reverse-Engineering) | 5 |
 | [Operations Security (OPSEC)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Operations-Security-OPSEC) | 10 |

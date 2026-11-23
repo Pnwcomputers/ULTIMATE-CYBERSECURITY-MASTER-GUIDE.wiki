@@ -77,6 +77,7 @@ This sub-section covers the three domains you will use most: **memory**, **disk*
 | 🚨 **Live Response** | **[LiveData/live_data_collection.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Live-Response-Collection-Guide)** | Running-system state | WinPmem, DumpIt, avml |
 | 🧰 **Portable DFIR** | **[Tsurugi Bento Field Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tsurugi-Bento-Portable-DFIR-and-Live-Response-Field-Guide)** | Live triage and verified acquisitions on running Windows endpoints | Bento, SyMenu, Sysinternals, FTK/WinPmem (if available) |
 | 💽 **Disk** | **[Disks/autopsy_kape.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Disk-Forensics-Guide-Autopsy-and-KAPE)** | Disk image (non-volatile) | Autopsy, KAPE, FTK Imager |
+| 🛠️ **Offline Recovery** | **[PNWC WinPE Recovery & Triage](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/PNWC-WinPE-Offline-Recovery-and-Triage)** | Unbootable Windows installation; preserve live evidence before reboot | PNWC WinPE Builder; separately verified tools |
 
 ---
 

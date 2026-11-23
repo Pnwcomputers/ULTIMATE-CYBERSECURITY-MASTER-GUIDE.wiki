@@ -47,6 +47,7 @@ Capture scope and evidence interpretation are separate from Wazuh detection rule
 | Reference | Description |
 |---|---|
 | [Velociraptor/ForensicArtifacts Triage](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Velociraptor-and-ForensicArtifacts-Endpoint-Evidence-Triage) | Authorized evidence collection and triage |
+| [PNWC WinPE Recovery & Triage](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/PNWC-WinPE-Offline-Recovery-and-Triage) | Offline Windows recovery after the live-evidence decision; source disks are not automatically write-protected |
 | [Sigma/Elastic/Wazuh Validation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Detection-Engineering-Sigma-Elastic-and-Wazuh) | Verify detection rules and event mappings |
 | [Atomic Red Team Lab Verification](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Purple-Team-Detection-Validation-Atomic-Red-Team-Sigma-and-Wazuh) | Confirm detections with controlled simulations |
 
@@ -356,6 +357,7 @@ We welcome contributions from SOC Analysts, Threat Hunters, and Incident Respond
 ### Digital Forensics
 
 - [🔎 Digital Forensics (DFIR)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Digital-Forensics-DFIR)
+- [PNWC WinPE: Offline Recovery &amp; Triage](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/PNWC-WinPE-Offline-Recovery-and-Triage)
 - [🧰 Tsurugi Bento — Portable DFIR and Live-Response Field Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tsurugi-Bento-Portable-DFIR-and-Live-Response-Field-Guide)
 - [Velociraptor and ForensicArtifacts: Endpoint Evidence Triage](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Velociraptor-and-ForensicArtifacts-Endpoint-Evidence-Triage)
 
