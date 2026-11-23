@@ -1232,6 +1232,19 @@ The Actions reports retain the per-path status codes for the remaining
 references. A blocked or timed-out response remains separate from a
 confirmed dead address or a publisher claim verified in source.
 
+## Wireless evidence and serial record validation — 2026-11-22
+
+Reproduced the offline correlator replacing its input and labeling events
+from different sensors as same-sensor observations. The correlator now creates
+new outputs exclusively and requires a matching known sensor identifier in
+addition to the BSSID and time window. Invalid JSONL records include the source
+line in the diagnostic.
+
+The custom ESP32 bridge now requires complete bounded serial lines and rejects
+malformed event, IP and port types without interrupting collection. Ten Kismet
+tests and six honeypot tests passed locally with synthetic data or loopback.
+These checks used no sensors, captured traffic or Wazuh deployment.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
