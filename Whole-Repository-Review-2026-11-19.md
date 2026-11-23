@@ -1289,6 +1289,10 @@ Reviewed the defensive fixed-text testing and model-specific compilation workflo
 
 Reviewed the authorized marker and device-policy labs. Added a conceptual diagram for scope and baseline, exact device/firmware identification, minimal isolated HID or device-enumeration checks, telemetry review, stop conditions, and cleanup. Listed the figure in the shared asset index. No hardware was connected and no payload was executed.
 
+## Archived PDF reference-use visual — 2026-11-23
+
+Reviewed the PDF library's offline-reference and dated-content guidance. Added an accessible diagram for provenance, integrity checking, safe inspection, current primary-source cross-checks, qualified citation, and quarantine when authenticity is uncertain. Listed the figure in the shared asset index. No imported PDF commands were executed.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
