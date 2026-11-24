@@ -2,7 +2,7 @@
 
 <a id="diagram-and-image-asset-index"></a>
 
-_Visual placements updated 2026-11-21. Figures show conceptual examples unless their captions identify live evidence._
+_Visual placements updated 2026-11-24. Figures show conceptual examples unless their captions identify live evidence._
 
 Return to [the main guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) or [the visual reference notes](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Visual-Reference-Notes-and-Original-Captions).
 
@@ -359,6 +359,7 @@ These figures illustrate the actual decision points in their respective guides; 
 | [Vigenère candidate periods](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/vigenere-candidate-periods.svg) | [Classical cryptanalysis](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cryptanalysis#the-index-of-coincidence-ic) | Mean column IC values for a reproducible synthetic repeating-key example |
 | [Encrypted DNS and DNSSEC boundaries](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/dns-encryption-and-validation-boundaries.svg) | [DNS resolver defense](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/DNS-Hijacking-Secure-DNS-DNSSEC-DoH-DoT-and-Resolver-Defense) | Shows the separate confidentiality and authenticity controls |
 | [TAP monitor capacity](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/tap-full-duplex-monitor-capacity.svg) | [Network TAPs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/LAN-TAPs-Passive-and-Active-Network-Taps-SPAN-and-Packet-Visibility#breakout-vs-aggregation-example) | Explains aggregate output oversubscription during full-duplex traffic |
+| [Network observation method selection](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/tap-observation-method-selection.svg) | [Network TAPs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/LAN-TAPs-Passive-and-Active-Network-Taps-SPAN-and-Packet-Visibility#passive-vs-active-what-to-buy-or-build-for-each-task) | Chooses SPAN, a physical TAP, or virtual switch mirroring by observation point |
 | [VLAN forwarding and enforcement](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/vlan-forwarding-policy-boundaries.svg) | [Network segmentation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-DMZs-VLANs-ACLs-802-1Q-Tagging-Port-Mirroring-and-Segmentation#acl-strategy--secure-defaults) | Locates policy enforcement along the actual traffic path |
 | [Passive IDS Network Visibility](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/homelab-passive-ids-visibility-mirror-tap.svg) | [Homelab Networking & Isolation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Homelab) | Unmanaged switch visibility limitation vs configured managed SPAN; inline TAP is a separate physical option |
 
