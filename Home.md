@@ -25,6 +25,8 @@ This wiki turns the repository into a browsable reference: **420 guides** across
 | Starting Point | When to Use It |
 | --- | --- |
 | [Browse by Topic](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Browse-by-Topic) | See every subject area and how many pages it holds. |
+| [Search Guide Text on GitHub](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/search?type=code) | Enter a topic to search guide text and file paths on the default branch; GitHub sign-in is required. |
+| [Search Wiki Pages](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) | Open the Wiki and use its search field to find terms across its pages. |
 | [All Repository Files](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Repository-Files) | Access every tracked file, including maintenance records and downloads. |
 | [Choose a Learning Path](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Start-Here-Your-Complete-Cybersecurity-Guide-Collection) | Follow a route for your role or experience level. |
 | [Read the Master Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-Ultimate-Cybersecurity-Master-Guide) | Work through the core material in sequence. |
