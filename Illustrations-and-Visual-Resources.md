@@ -1209,6 +1209,15 @@ Original conceptual flow separating extraction and transactional checkpoints fro
 | [Asset and checkin join grain](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/sql-asset-checkin-join-grain.svg) | [SQL joins](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SQL-and-Data-Modeling#4-joins) |
 | [Complete dataset version publication](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/dataset-version-publication.svg) | [Publish complete versions](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Data-Storage-and-File-Formats#publication) |
 
+
+## Script Pinning Visual
+
+Original conceptual flow for strict manifest parsing and supply-chain checks. Malformed requested pins stop the install; downloads require an exact SHA-256 match before use.
+
+| Diagram | Embedded guide |
+|---|---|
+| [Script pin validation and verified installation](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/script-pin-validation-flow.svg) | [Tool pinning policy](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tool-pinning-policy#behaviour) |
+
 ---
 
 ## 📑 All Pages in Illustrations &amp; Visual Resources
