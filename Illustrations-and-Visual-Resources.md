@@ -1218,6 +1218,15 @@ Original conceptual flow for strict manifest parsing and supply-chain checks. Ma
 |---|---|
 | [Script pin validation and verified installation](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/script-pin-validation-flow.svg) | [Tool pinning policy](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tool-pinning-policy#behaviour) |
 
+
+## Repository Search Visual
+
+Conceptual guide to choosing the local helper, GitHub code search, Wiki search, or the complete documentation index based on where the reader is browsing.
+
+| Diagram | Embedded guide |
+|---|---|
+| [Repository search paths](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/repository-search-paths.svg) | [Main README](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) |
+
 ---
 
 ## 📑 All Pages in Illustrations &amp; Visual Resources
