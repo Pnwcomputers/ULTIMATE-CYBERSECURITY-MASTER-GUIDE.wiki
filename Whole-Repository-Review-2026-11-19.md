@@ -1293,6 +1293,10 @@ Reviewed the authorized marker and device-policy labs. Added a conceptual diagra
 
 Reviewed the PDF library's offline-reference and dated-content guidance. Added an accessible diagram for provenance, integrity checking, safe inspection, current primary-source cross-checks, qualified citation, and quarantine when authenticity is uncertain. Listed the figure in the shared asset index. No imported PDF commands were executed.
 
+## Awesome-Hacking and h4cker navigation — 2026-11-24
+
+Checked the current upstream README and root licenses for Hack-with-Github/Awesome-Hacking (CC0 1.0) and The-Art-of-Hacking/h4cker (MIT). The existing source map, training pathways, and relevant AI/cloud references already linked them. Added direct entry points from the main README and START_HERE, and clarified the source map's distinction between broad discovery indexes and independently maintained downstream projects. No third-party tools or scripts were imported or executed.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
