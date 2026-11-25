@@ -14,6 +14,9 @@
 
 ---
 
+
+**Byte-level foundations:** [Hexadecimal & Binary Data Analysis](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hexadecimal-and-Binary-Data-Analysis) · [ASCII, Unicode & Character Encoding](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ASCII-Unicode-and-Character-Encoding) · [Hex & ASCII Field Reference & Offline Labs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hex-and-ASCII-Field-Reference-and-Offline-Labs).
+
 **Security API reference:** [Public APIs security catalog and read-only cookbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Security-API-Catalog-and-Integration-Cookbook) lists relevant providers, authentication caveats, privacy controls and integration status.
 
 

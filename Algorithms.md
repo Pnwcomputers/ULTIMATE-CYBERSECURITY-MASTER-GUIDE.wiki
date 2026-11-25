@@ -65,6 +65,16 @@ Readers should be able to trace a small algorithm by hand, explain its complexit
 | [Detection, Streaming & Recommendation Algorithms](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Detection-Streaming-Recommendation-and-Decision-Algorithms) | Pattern matchers, anomaly detection, sliding windows, rate limiting, sketches, correlation, recommender systems & security evaluation |
 | [Hands-On, Offline Algorithm Labs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Offline-Algorithm-Labs-Pathfinding-Search-Detection-and-Data-Integrity) | Runnable Python standard-library demos; repeatable assertions, synthetic network/log datasets, failure cases & extension exercises |
 
+## Hexadecimal, ASCII & Data Representation
+
+These are foundational representations rather than algorithms. Learn to inspect raw bytes before applying parsing, hashing, encryption or detection logic.
+
+| Guide | Focus |
+|---|---|
+| [Hexadecimal & Binary Data Analysis](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hexadecimal-and-Binary-Data-Analysis) | Number bases, byte inspection, endianness, binary editing & security applications |
+| [ASCII, Unicode & Character Encoding](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ASCII-Unicode-and-Character-Encoding) | Text encodings, control bytes, decoding & input validation |
+| [Hex & ASCII Field Reference & Offline Labs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hex-and-ASCII-Field-Reference-and-Offline-Labs) | Full ASCII lookup table, commands, synthetic binary, encoding, YARA & packet labs |
+
 ## Everyday Technology → Algorithm → Cybersecurity Connection
 
 | Everyday Example | Algorithm Or Technique | Security Application & Qualification |
@@ -112,8 +122,11 @@ Examples labeled *toy* or *educational* are not recommended production implement
 
 - [Algorithm Fundamentals, Complexity &amp; Data Structures](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Algorithm-Fundamentals-Complexity-and-Data-Structures)
 - [Algorithmic Parallels To Cryptography, Encryption &amp; Trust](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Algorithmic-Parallels-To-Cryptography-Encryption-and-Trust)
+- [ASCII, Unicode &amp; Character Encoding](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ASCII-Unicode-and-Character-Encoding)
 - [Compression, Hashing, Integrity &amp; Cryptography](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Compression-Hashing-Integrity-and-Cryptography)
 - [Detection, Streaming, Recommendation &amp; Decision Algorithms](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Detection-Streaming-Recommendation-and-Decision-Algorithms)
+- [Hex &amp; ASCII Field Reference &amp; Offline Labs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hex-and-ASCII-Field-Reference-and-Offline-Labs)
+- [Hexadecimal &amp; Binary Data Analysis](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hexadecimal-and-Binary-Data-Analysis)
 - [Offline Algorithm Labs: Pathfinding, Search, Detection &amp; Data Integrity](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Offline-Algorithm-Labs-Pathfinding-Search-Detection-and-Data-Integrity)
 - [Pathfinding, Routing &amp; Graph Algorithms](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Pathfinding-Routing-and-Graph-Algorithms)
 - [Search, Sorting, Indexing &amp; Information Retrieval](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Search-Sorting-Indexing-and-Information-Retrieval)

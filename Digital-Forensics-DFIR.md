@@ -20,6 +20,9 @@
 
 **Targeted forensic collection:** [Velociraptor + ForensicArtifacts triage](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Velociraptor-and-ForensicArtifacts-Endpoint-Evidence-Triage) covers consent, collection selection, UTC evidence hashes and custody; it complements existing [KAPE/Autopsy](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Disk-Forensics-Guide-Autopsy-and-KAPE) and [Volatility](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Volatility-3-Memory-Forensics-Guide) workflows.
 
+
+**Byte-level foundations:** [Hexadecimal & Binary Data Analysis](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hexadecimal-and-Binary-Data-Analysis) · [ASCII, Unicode & Character Encoding](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ASCII-Unicode-and-Character-Encoding) · [Hex & ASCII Field Reference & Offline Labs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hex-and-ASCII-Field-Reference-and-Offline-Labs).
+
 ## 🎯 Purpose
 **Legacy forensic teaching material:** [Cypherpunk toolkit curation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cypherpunk-Symposium-security-pentesting-toolkit-curated-integration) maps historical memory/IOC resources to modern Volatility 3 and evidence-handling practices.
 

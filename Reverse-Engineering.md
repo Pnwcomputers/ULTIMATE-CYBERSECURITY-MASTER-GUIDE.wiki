@@ -28,6 +28,9 @@ Last reviewed: 2026-11-24
 
 **Detection engineering lab:** [YARA-X rule authoring and synthetic positive/negative fixtures](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/YARA-X-Rule-Authoring-and-Malware-Triage-Lab) complements Ghidra and [REMnux](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/REMnux-Malware-Analysis-Reverse-Engineering-and-DFIR-Workstation-Guide). External signature libraries require rule-by-rule license and compatibility review.
 
+
+**Byte-level foundations:** [Hexadecimal & Binary Data Analysis](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hexadecimal-and-Binary-Data-Analysis) · [ASCII, Unicode & Character Encoding](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ASCII-Unicode-and-Character-Encoding) · [Hex & ASCII Field Reference & Offline Labs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hex-and-ASCII-Field-Reference-and-Offline-Labs).
+
 ## 🎯 Purpose
 
 Index and entry point for software reverse engineering (SRE) in this repository.
