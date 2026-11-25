@@ -2,7 +2,7 @@
 
 <a id="diagram-and-image-asset-index"></a>
 
-_Visual placements updated 2026-11-24. Figures show conceptual examples unless their captions identify live evidence._
+_Visual placements updated 2026-11-25. Figures show conceptual examples unless their captions identify live evidence._
 
 Return to [the main guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) or [the visual reference notes](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Visual-Reference-Notes-and-Original-Captions).
 
@@ -56,6 +56,13 @@ These six original SVG diagrams use descriptive alternative text, avoid external
 | [Passive and active wireless scope](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/wireless-passive-active-boundary.svg) | [Network audit playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/WIRELESS-and-NETWORK-SECURITY-AUDIT-PLAYBOOK) | Separates passive observations from actions requiring approval |
 | [Wireless capture mode boundaries](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/wifi-capture-mode-boundaries.svg) | [Aircrack-ng commands](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Advanced-Aircrack-ng-Commands) | Separates receive-only observation, active radio interactions and offline analysis |
 | [MITM path and TLS trust boundaries](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/mitm-path-and-tls-boundaries.svg) | [MITM detection playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Man-in-the-Middle-Detection-Prevention-and-Packet-Analysis-Playbook#data-integrity--encryption-boundaries) | Shows what an on-path intermediary can observe and the trust failures that expose payloads |
+
+## Wardriving Device Roles and Data Paths
+
+| Diagram | Embedded guide & teaching goal |
+|---|---|
+| [Biscuit hardware and data roles](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/biscuit-hardware-and-data-roles.svg) | [Biscuit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Biscuit-and-Biscuit-DIY-Phone-Controlled-Wardriving): distinguishes single-C5 models, Pro/Ultra multi-MCU hardware, phone-provided location, and optional Node roles |
+| [Scout Lite capture and upload modes](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/sigroam-scout-lite-data-paths.svg) | [SigRoam + Scout Lite](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SigRoam-Flipper-Zero-PINGEQUA-Scout-Lite): separates dedicated SigRoam and Marauder firmware, their local CSV storage, and optional upload paths |
 
 ## Evidence Collection and Release Verification
 
