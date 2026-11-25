@@ -33,6 +33,10 @@ These six original SVG diagrams use descriptive alternative text, avoid external
 
 | Diagram | Where embedded | Why it belongs |
 |---|---|---|
+| [Network discovery evidence layers](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/network-discovery-evidence-layers.svg) | [Network discovery comparison](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Device-Discovery-Asset-Tracking-and-Visibility-Platform-Comparison#reading-discovery-evidence) | Shows why planned inventory, control-plane records, packet sensors, radio observations and endpoint telemetry have different limits |
+
+| Diagram | Where embedded | Why it belongs |
+|---|---|---|
 | [AUR package review](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/aur-package-review-build-install.svg) | [Arch Linux cheat sheet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Arch-Linux-Command-Cheat-Sheet-and-Reference) | Source and build review before installation |
 | [Persistence validation safety](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/authorized-persistence-validation.svg) | [Domain persistence checklist](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Domain-Persistence), [persistence checklist](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Persistence) | Authorization, cleanup, and verifying restored state |
 | [GreatFET I2C observation](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/greatfet-authorized-i2c-workflow.svg) | [GreatFET One](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/GreatFET-One-with-Add-On-Boards) | Bus ownership, voltage, and observation gates |
