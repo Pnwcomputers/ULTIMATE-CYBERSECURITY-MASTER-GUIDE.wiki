@@ -1349,6 +1349,12 @@ Also confirmed that the Xerox DocuColor case study embeds both owner-supplied pr
 
 This is a targeted documentation pass. The whole-repository review remains in progress and is not an exhaustive line-by-line audit.
 
+## Flipper Zero legal-warning scope — 2026-11-25
+
+Reviewed the Flipper Zero guide's top-level legal warning against official U.S. Code text. Removed the categorical assertion that any unauthorized RF interception, cloning, or signal access necessarily violates the CFAA and ECPA. The revised language distinguishes defined computer-access and communications-interception statutes, notes fact/jurisdiction dependence and other applicable radio/access-device/privacy rules, and frames written authorization as an engagement safeguard. Replaced Cornell links with official U.S. Code references: [18 U.S.C. § 1030](https://uscode.house.gov/us/usc/t18/s1030/) and [18 U.S.C. § 2511](https://uscode.house.gov/us/usc/t18/s2511/). This corrects a general warning only; it is not a protocol-specific legal analysis. No devices were tested and no scripts were run.
+
+The whole-repository review remains in progress.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
