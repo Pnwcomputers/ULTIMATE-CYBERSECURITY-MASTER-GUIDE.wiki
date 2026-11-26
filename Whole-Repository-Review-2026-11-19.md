@@ -1361,6 +1361,12 @@ Reviewed the Python port scanner, Nuclei wrapper and Scripts index. The scanner 
 
 This remains a targeted Scripts pass, not a review of every file in that section. The overall repository review remains in progress.
 
+## Linux AVML acquisition command alignment — 2026-11-25
+
+Compared the LiveData guide with Microsoft's current [AVML v0.21.0 README](https://github.com/microsoft/avml/blob/v0.21.0/README.md) and [release page](https://github.com/microsoft/avml/releases/tag/v0.21.0). Updated the stale top-level invocation and compression syntax to the documented `acquire` subcommand. Replaced the floating `latest` download with a version-tagged asset example and added a requirement to verify its SHA-256 against the exact official release asset before execution, preferably after controlled pre-staging. The existing Live Response Volatility & Evidence Gates diagram already covers the broader acquisition/evidence process; no redundant diagram was added. No live memory capture or command execution was performed.
+
+This is a targeted Linux memory-acquisition correction; the whole-repository review remains in progress.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
