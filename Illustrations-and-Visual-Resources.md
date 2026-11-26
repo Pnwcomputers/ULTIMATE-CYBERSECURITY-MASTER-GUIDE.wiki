@@ -1266,6 +1266,15 @@ Conceptual checklists for jurisdiction, device, region, configuration, radio aut
 | [Radio compliance preflight](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/uconsole-radio-compliance-preflight.svg) | [uConsole RF & Radio Compliance](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/uConsole#rf-and-radio-compliance) |
 | [Bruce radio authorization check](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/bruce-radio-authorization-check.svg) | [Bruce firmware guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bruce-Firmware-A-Multi-Radio-Offensive-Platform-for-ESP32-Hardware) |
 
+
+## Curated Security Collections Visual
+
+Original conceptual workflow for using an upstream cybersecurity collection to find a PNWC topic guide, evaluate a downstream project, and confirm authorization before use.
+
+| Diagram | Embedded guide |
+|---|---|
+| [Curated security collection evaluation](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/curated-security-collection-evaluation.svg) | [Curated GitHub security collections](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Curated-GitHub-cybersecurity-collections-source-map-and-integration-decisions) |
+
 ---
 
 ## 📑 All Pages in Illustrations &amp; Visual Resources
