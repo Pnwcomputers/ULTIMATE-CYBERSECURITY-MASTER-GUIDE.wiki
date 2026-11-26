@@ -1367,6 +1367,12 @@ Compared the LiveData guide with Microsoft's current [AVML v0.21.0 README](https
 
 This is a targeted Linux memory-acquisition correction; the whole-repository review remains in progress.
 
+## NetHunter Pro installation-model correction — 2026-11-25
+
+Checked the OnePlus 6 guide against Kali's current [NetHunter Pro documentation](https://www.kali.org/docs/nethunter-pro/). Replaced the inaccurate description of Pro as an A/B boot-slot swap. Kali lists OnePlus 6 (enchilada) as supported; its QCOM steps flash the root filesystem to `userdata` and a device-specific boot image, with slot selection only as needed for devices that use A/B partitions. Added an indexed conceptual comparison between this guide's rooted Android NetHunter setup and the separate Pro installation model, with a caption that excludes device-specific flashing instructions. No phone was flashed or tested.
+
+The Mobile and WebAppSecurity review also confirmed current OWASP Top 10:2025 and WSTG release framing in sampled pages. This remains a sample, not an exhaustive audit of either section or the full repository.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)

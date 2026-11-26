@@ -901,6 +901,14 @@ Original conceptual figures; source links and evidence limits appear in the guid
 | [azure security logging coverage](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/azure-security-logging-coverage.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Azure-and-Entra-ID-Security) |
 | [azure security role planes](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/azure-security-role-planes.svg) | [Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Azure-and-Entra-ID-Security) |
 
+## NetHunter Installation Model Visual
+
+Original conceptual comparison based on Kali's NetHunter and NetHunter Pro documentation; device-specific flashing steps are deliberately omitted.
+
+| Diagram | Embedded guide |
+|---|---|
+| [NetHunter Android vs Pro installation model](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/nethunter-android-vs-pro-install-model.svg) | [OnePlus 6 NetHunter guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kali-NetHunter-on-OnePlus-6-A6003-Enchilada#1-what-kali-nethunter-is) |
+
 ## Mobile Penetration Testing SOP Visuals
 
 Original conceptual diagrams that summarize authorization gates and evidence handling.
