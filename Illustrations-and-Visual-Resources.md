@@ -1256,6 +1256,15 @@ Conceptual guide to choosing the local helper, GitHub code search, Wiki search, 
 |---|---|
 | [Repository search paths](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/repository-search-paths.svg) | [Main README](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) |
 
+
+## Radio Compliance Preflight
+
+Conceptual checklist for radio device, region, configuration and authorization before an RF transmission.
+
+| Diagram | Embedded guide |
+|---|---|
+| [Radio compliance preflight](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/uconsole-radio-compliance-preflight.svg) | [uConsole RF & Radio Compliance](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/uConsole#rf-and-radio-compliance) |
+
 ---
 
 ## 📑 All Pages in Illustrations &amp; Visual Resources
