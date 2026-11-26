@@ -1355,6 +1355,12 @@ Reviewed the Flipper Zero guide's top-level legal warning against official U.S. 
 
 The whole-repository review remains in progress.
 
+## Scripts concurrency, OAST boundary and privilege wording — 2026-11-25
+
+Reviewed the Python port scanner, Nuclei wrapper and Scripts index. The scanner now validates integer port bounds (1–65535), submits at most 512 futures per batch, and closes sockets with a context manager. The Nuclei wrapper passes ProjectDiscovery's `-no-interactsh` option, which its current CLI defines as disabling Interactsh and excluding OAST templates. The guide explains that other template requests and side effects still need review and authorization. Added an indexed conceptual flow for the target path versus optional OAST callback path. Qualified the C privilege statement: privileges come from the process identity and configured capabilities, not from the C language itself. Sources: [ProjectDiscovery Nuclei CLI](https://github.com/projectdiscovery/nuclei/blob/dev/cmd/nuclei/main.go#L417-L425); [Python socket documentation](https://docs.python.org/3/library/socket.html). No scripts were executed; the standard pull-request checks are the verification path.
+
+This remains a targeted Scripts pass, not a review of every file in that section. The overall repository review remains in progress.
+
 * * *
 
 📄 **Source:** [`REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-19.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
