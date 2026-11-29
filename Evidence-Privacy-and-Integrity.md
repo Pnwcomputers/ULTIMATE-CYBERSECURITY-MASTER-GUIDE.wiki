@@ -2,6 +2,8 @@
 
 [Cyberdeck Home](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/PNWC-Cyberdeck) · [Offline Helper](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Cyberdeck/tools/evidence_manifest.py) · [Example Metadata](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Cyberdeck/templates/EVIDENCE_RECORD.example.json)
 
+For disk and USB media, see [Drive Assessment & Forensic Write Blocking](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Drive-Assessment-and-Forensic-Write-Blocking) and [Cable & Blocker Selection](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Circuit-Design-and-Device-Engineering#wiring-network-connectors--data-cables).
+
 ## Local-First Handling
 
 ![Cyberdeck local-first evidence lifecycle from approved collection through encrypted originals, hash inventory, independent review and redacted sharing](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/cyberdeck-evidence-and-redaction-lifecycle.svg)

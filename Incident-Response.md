@@ -379,6 +379,7 @@ We welcome contributions from SOC Analysts, Threat Hunters, and Incident Respond
 ### Digital Forensics / Disks
 
 - [💽 Disk Forensics Guide (Autopsy &amp; KAPE)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Disk-Forensics-Guide-Autopsy-and-KAPE)
+- [Drive Assessment &amp; Forensic Write Blocking](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Drive-Assessment-and-Forensic-Write-Blocking)
 
 ### Digital Forensics / Live Data
 

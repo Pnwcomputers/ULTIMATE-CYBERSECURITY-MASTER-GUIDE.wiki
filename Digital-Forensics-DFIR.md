@@ -12,6 +12,8 @@
 
 </div>
 
+For evidence media and unstable originals, start with [Drive Assessment & Forensic Write Blocking](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Drive-Assessment-and-Forensic-Write-Blocking) before running repair or stress tests.
+
 ---
 
 **Memory reference:** [Volatility 3 cheat sheet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Volatility-3-Memory-Forensics-Guide) · [cheat-sheet audit index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Documentation/CHEATSHEET-REFERENCE-AUDIT-2026-10-31.md). Keep original memory evidence immutable; confirm supported plugin names, dependencies and symbols locally.

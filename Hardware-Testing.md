@@ -12,6 +12,8 @@
 
 </div>
 
+For evidence media and unstable originals, start with [Drive Assessment & Forensic Write Blocking](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Drive-Assessment-and-Forensic-Write-Blocking) before running repair or stress tests.
+
 ## 🎯 Purpose
 Index for hardware testing, diagnostics, and benchmarking tools on Manjaro Linux - covering stress testing, reliability validation, and performance benchmarking for dedicated test bench systems.
 

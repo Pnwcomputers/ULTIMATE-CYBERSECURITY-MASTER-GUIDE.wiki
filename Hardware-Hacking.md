@@ -25,6 +25,8 @@
 
 Start with the [Circuit Design guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Circuit-Design-and-Device-Engineering) to build a low-voltage embedded board. It covers power, charging, USB-C data and PD, display and storage interfaces, programming, PCB tools and first-board testing.
 
+See [Wiring, Network Connectors & Data Cables](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Circuit-Design-and-Device-Engineering#wiring-network-connectors--data-cables) for copper and fiber links, USB-C and Thunderbolt, bench harnesses, and data and write blockers.
+
 ## Expanded Device & Firmware Coverage
 
 | Resource | Description / Boundary |
