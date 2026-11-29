@@ -163,6 +163,8 @@ Use an authorized test environment with synthetic accounts and data. Prefer code
 
 Use the current OWASP Top 10 as a starting point, then map findings to the relevant application controls and threat model.
 
+**Canonical reference:** [Session & token lifecycle](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Session-and-Token-Lifecycle) (cookies and sessions) and [File upload & parser boundaries](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/File-Upload-and-Parser-Boundaries) (file handling).
+
 
 ---
 

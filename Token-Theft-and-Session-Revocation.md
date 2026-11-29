@@ -155,6 +155,7 @@ Google states: "Disabling a service account key does not revoke short-lived cred
 - [Identity incident response](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Identity-Incident-Response)
 - [OAuth consent & app investigation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OAuth-Consent-and-App-Investigation)
 - [Active Directory tradecraft](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Active-Directory-Attacks-and-Defense-Deep-Dive) - on-premises Kerberos context for hybrid federation
+- [Session & token lifecycle](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Session-and-Token-Lifecycle) - application-side session rotation, refresh-token rotation and revocation
 
 ---
 

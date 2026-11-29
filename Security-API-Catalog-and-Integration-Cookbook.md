@@ -76,7 +76,7 @@ Related: [Incident response](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECUR
 
 A published OpenAPI specification is **not** permission to test the provider's service. Do not submit sensitive requests to public echo endpoints. Separate report-management APIs from scanning tools.
 
-Related: [Web app methodology](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Web-Application-Penetration-Testing-Methodology) · [Cloud](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cloud) · [Data Engineering](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/API-and-File-Ingestion).
+Related: [Web app methodology](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Web-Application-Penetration-Testing-Methodology) · [API authorization](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/API-Authorization-Object-Function-and-Property-Level) · [Cloud](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cloud) · [Data Engineering](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/API-and-File-Ingestion).
 
 ## Read-only command cookbook
 

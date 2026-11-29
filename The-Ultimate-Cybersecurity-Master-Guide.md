@@ -679,10 +679,12 @@ sqlmap -u "http://example.test/page?id=1" -D database --tables
 - Remote Code Execution (RCE)
 - Local File Inclusion (LFI)
 - Remote File Inclusion (RFI)
-- Server-Side Request Forgery (SSRF)
-- XML External Entity (XXE)
+- Server-Side Request Forgery (SSRF) - folded into [A01:2025](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OWASP-Top-10-Deep-Dive#a01-broken-access-control)
+- XML External Entity (XXE) - see [File upload & parser boundaries](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/File-Upload-and-Parser-Boundaries)
 - Insecure Deserialization
 - Security Misconfiguration
+
+**Canonical reference:** [Web Application Security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Web-App-Security) — this section is a summary.
 
 [Return to Table of Contents](#master-table-of-contents)
 

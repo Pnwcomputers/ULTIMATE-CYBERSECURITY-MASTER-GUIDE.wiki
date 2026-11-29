@@ -111,6 +111,7 @@ From [Control which apps access Google Workspace data](https://knowledge.workspa
 - [Token theft & session revocation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Token-Theft-and-Session-Revocation)
 - [Identity incident response](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Identity-Incident-Response)
 - [Azure & Entra ID security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Azure-and-Entra-ID-Security) - consent and app-registration attack overview
+- [OAuth 2.0 & OIDC implementation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OAuth-2-0-and-OpenID-Connect-Implementation) - protocol-side client and authorization-server controls
 
 ---
 

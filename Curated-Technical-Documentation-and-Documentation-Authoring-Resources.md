@@ -60,7 +60,7 @@ has been installed, configured, connected or deployed as part of this change.
 
 - [Programming / Python](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Python-Pen-Testing-Cheat-Sheet) → FastAPI and Django for controlled API labs.
 - [Web application security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Web-App-Security) → the OWASP API Security
-  reference plus framework documentation.
+  reference plus framework documentation; [API authorization](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/API-Authorization-Object-Function-and-Property-Level) maps the 2023 risks to controls.
 - [Data engineering](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Data-Engineering) → PostgreSQL and Redis.
 - [Cloud security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cloud) → infrastructure and API documentation.
 - [Homelab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Homelab) → Packer and reproducible lab approaches.

@@ -72,6 +72,7 @@ Hydra results depend on protocol implementation, redirects, response interpretat
 
 - [Credential Access Checklist](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Credential-Access) — awareness & controls
 - [Web Application Assessment Methodology](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Web-Application-Penetration-Testing-Methodology) — session & login controls
+- [Rate limiting & resource exhaustion](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Rate-Limiting-and-Resource-Exhaustion) — server-side login throttling and `429` responses
 - [Purple Team Detection Validation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Purple-Team-Detection-Validation-Atomic-Red-Team-Sigma-and-Wazuh) — log/alert evidence
 - [Official THC Hydra Repository](https://github.com/vanhauser-thc/thc-hydra) & [Manual Page Source](https://github.com/vanhauser-thc/thc-hydra/blob/master/hydra.1)
 

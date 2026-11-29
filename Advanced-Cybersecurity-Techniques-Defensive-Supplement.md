@@ -182,6 +182,8 @@ For web applications:
 - Log security-relevant actions without storing passwords, tokens, or unnecessary
   personal data.
 
+**Canonical reference:** [File upload & parser boundaries](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/File-Upload-and-Parser-Boundaries) for upload handling.
+
 ## Safe Validation Workflow
 
 1. Write down the authorized scope, systems, identities, time window, and stop rules.

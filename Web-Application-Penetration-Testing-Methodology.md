@@ -193,6 +193,9 @@ flowchart LR
   the [OWASP Secure Headers Project](https://owasp.org/www-project-secure-headers/)
   and [CORS testing guidance](https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/11-Client-side_Testing/07-Testing_Cross_Origin_Resource_Sharing/).
 
+**Canonical reference:** cookie attributes, prefixes and `SameSite` are covered in
+[Session & token lifecycle](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Session-and-Token-Lifecycle); error-page and stack-trace exposure in [Secure error handling](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Secure-Error-Handling-Fail-Closed-Problem-Details-and-Safe-Logging).
+
 ---
 
 ## Phase 4: Authentication & Session Testing
@@ -230,6 +233,11 @@ flowchart LR
   [OWASP Authentication Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html)
   and [Session Management Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html).
 
+**Canonical reference:** OAuth 2.0 flows, PKCE, redirect URI matching and ID token
+or JWT validation are in [OAuth 2.0 & OIDC implementation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OAuth-2-0-and-OpenID-Connect-Implementation); session rotation, timeouts, logout and
+refresh-token rotation are in [Session & token lifecycle](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Session-and-Token-Lifecycle). Both are exercised in the
+[secure API lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Secure-API-Lab-Vulnerable-vs-Fixed).
+
 ---
 
 ## Phase 5: Authorization Testing
@@ -256,6 +264,9 @@ written scope. Use known test fixtures rather than broad identifier enumeration.
   expected policy, observed result, and coverage gaps. Burp *Autorize* or
   *Auth Analyzer* can help replay requests, but automated results require manual
   verification.
+
+**Canonical reference:** [API authorization](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/API-Authorization-Object-Function-and-Property-Level) covers object, function and property-level
+authorization (OWASP API1, API5 and API3:2023) for APIs.
 
 ---
 
@@ -296,6 +307,9 @@ flowchart LR
   [SQL Injection Prevention](https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html),
   and [XSS Prevention](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html).
 
+**Canonical reference:** uploads, archive extraction and XML parsing are covered in
+[File upload & parser boundaries](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/File-Upload-and-Parser-Boundaries).
+
 ---
 
 ## Phase 7: Business Logic Testing
@@ -334,6 +348,9 @@ them.
   effects, and residual risk. See the [OWASP WSTG business-logic testing
   guidance](https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/10-Business_Logic_Testing/01-Test_Business_Logic_Data_Validation/).
 
+**Canonical reference:** [API threat modeling](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/API-Threat-Modeling-REST-GraphQL-gRPC-and-Webhooks) turns intended rules into abuse cases;
+[Rate limiting & resource exhaustion](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Rate-Limiting-and-Resource-Exhaustion) covers automated abuse of sensitive business flows (API6:2023).
+
 ---
 
 ## Phase 8: API & GraphQL Testing
@@ -370,6 +387,11 @@ flowchart LR
   actual outcome, and resulting state. Confirm automated findings manually.
   Map coverage to the [OWASP API Security Top 10:2023](https://api-security.owasp.org/editions/2023/en/0x11-t10/)
   and [GraphQL security guidance](https://graphql.org/learn/security/).
+
+**Canonical reference:** [API authorization](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/API-Authorization-Object-Function-and-Property-Level) (REST authorization and mass assignment),
+[Rate limiting & resource exhaustion](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Rate-Limiting-and-Resource-Exhaustion) (rate, size and pagination limits),
+[Webhooks, GraphQL & gRPC](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Webhooks-GraphQL-and-gRPC-Security) (GraphQL limits, gRPC, inbound webhooks) and
+[Secure error handling](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Secure-Error-Handling-Fail-Closed-Problem-Details-and-Safe-Logging) (Problem Details error bodies) — this phase is a test summary.
 
 ---
 
@@ -440,6 +462,15 @@ flowchart LR
 ## Related Files
 - [README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Web-App-Security) - Web Application Security section index
 - [owasp-top-10.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OWASP-Top-10-Deep-Dive) - the risk classes this methodology tests for
+- [labs/secure-api/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Secure-API-Lab-Vulnerable-vs-Fixed) - vulnerable vs fixed API lab with CI evidence
+- [api-threat-modeling.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/API-Threat-Modeling-REST-GraphQL-gRPC-and-Webhooks) - API threat modeling
+- [api-authorization.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/API-Authorization-Object-Function-and-Property-Level) - API authorization
+- [oauth-oidc-implementation.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OAuth-2-0-and-OpenID-Connect-Implementation) - OAuth 2.0 & OIDC implementation
+- [session-and-token-lifecycle.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Session-and-Token-Lifecycle) - Session & token lifecycle
+- [rate-limiting-and-resource-exhaustion.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Rate-Limiting-and-Resource-Exhaustion) - Rate limiting & resource exhaustion
+- [file-upload-and-parser-boundaries.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/File-Upload-and-Parser-Boundaries) - File upload & parser boundaries
+- [secure-error-handling.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Secure-Error-Handling-Fail-Closed-Problem-Details-and-Safe-Logging) - Secure error handling
+- [webhooks-graphql-and-grpc.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Webhooks-GraphQL-and-gRPC-Security) - Webhooks, GraphQL & gRPC
 - [../OSINT/scripts/Domain_IP_Recon.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Domain-IP-Recon-Investigation-Script) - recon that feeds Phase 1
 - [../IncidentResponse/SIEM/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SIEM-Deployment-Guides) - the defensive/detection side
 
