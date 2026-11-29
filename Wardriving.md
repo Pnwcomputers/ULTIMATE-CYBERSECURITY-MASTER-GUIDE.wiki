@@ -29,6 +29,12 @@ _Last reviewed: 2026-11-19 (documentation and internal-link review; no field col
 | [Bluetooth, BLE & Adjacent RF Hardware](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bluetooth-BLE-and-Adjacent-RF-Hardware-Adapter-Comparison-and-Compatibility) | True BLE sniffers vs HCI adapters, Ubertooth, nRF52, YARD Stick One and ATtiny |
 | [Wireless Security Tool Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireless-Security-Tools-Wi-Fi-Bluetooth-BLE-and-Sub-GHz-Reference) | Aircrack-ng, Fern, Wifite, Pixiewps and Bluetooth tools, distinct from receive-focused wardriving |
 
+**Common adapter revision traps** (see the [chipset matrix](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wi-Fi-Adapters-Chipsets-Drivers-Monitor-Mode-and-Compatibility#adapter-comparison-matrix) for driver status and test method):
+
+- **TP-Link TL-WN722N:** only hardware **v1** uses the Atheros AR9271 (`ath9k_htc`) that monitor-mode guides refer to. **v2 and v3** use a Realtek RTL8188EUS with different driver support, so check the hardware-version label before buying or relying on v1 results ([kernel ath9k_htc device list](https://wireless.docs.kernel.org/en/latest/en/users/drivers/ath9k_htc/devices.html), [DeviWiki](https://deviwiki.com/wiki/TP-LINK_TL-WN722N)).
+- **Panda PAU09:** a budget dual-band (2.4/5 GHz 802.11n) adapter built on the Ralink RT5572 (`rt2800usb`). It is an older chipset, so verify capture stability on the actual kernel.
+- **Alfa AWUS036ACH:** a higher-power dual-band adapter built on the Realtek RTL8812AU. Driver support depends on the kernel and driver package, and it is not the same adapter as the MediaTek-based AWUS036ACHM.
+
 ## Radio Monitoring, Device Inventory & SIEM Correlation
 
 | Tool | Best Use |

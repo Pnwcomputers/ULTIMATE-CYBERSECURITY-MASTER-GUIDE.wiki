@@ -127,7 +127,7 @@ A web assessment generally proceeds in phases (detailed in
 - [`/OSINT`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Open-Source-Intelligence-OSINT) - Reconnaissance that precedes a web assessment
 - [`/Scripts`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Scripts) - Automation and payload references
 - [`ultimate_cybersecurity_master_guide.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-Ultimate-Cybersecurity-Master-Guide) - Web Application Reconnaissance / Vulnerabilities (summary sections)
-- [`advanced_techniques_part2.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Advanced-Cybersecurity-Techniques-Memory-Identity-Mobile-and-Web-Defense) - Advanced Web Application Attacks
+- [`advanced_techniques_part2.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Advanced-Cybersecurity-Techniques-Memory-Identity-Mobile-and-Web-Defense#web-application-security) - Defensive web application patterns (template/command execution, XML, database and API inputs)
 
 ---
 

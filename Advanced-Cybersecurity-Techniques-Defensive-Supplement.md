@@ -94,6 +94,13 @@ Defenders should:
 Avoid interpreting an alert solely by a tool name. Confirm the process lineage,
 user, parent process, destination, and corresponding authorization record.
 
+This section is the defender checklist. Module architecture, installation and
+version checks, the lab assessment sequence, evidence handling, and official
+Rapid7 sources are maintained in the canonical
+[Metasploit Framework guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Metasploit-Framework-Module-Research-Lab-Workflow-and-Defensive-Validation); the
+master guide's [Metasploit Framework Mastery](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-Ultimate-Cybersecurity-Master-Guide#metasploit-framework-mastery)
+section is the beginner lab walkthrough.
+
 ## Cloud Identity and Storage
 
 Cloud security review should focus on effective permissions and exposure rather
@@ -196,7 +203,8 @@ For web applications:
 ## Related Files
 
 - [README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) — repository index
-- [advanced_techniques_part2.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Advanced-Cybersecurity-Techniques-Memory-Identity-Mobile-and-Web-Defense) — exploit-development concepts; use isolated training environments
+- [advanced_techniques_part2.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Advanced-Cybersecurity-Techniques-Memory-Identity-Mobile-and-Web-Defense) — defensive concepts: memory safety and secure builds, identity, endpoint monitoring, web application design (no exploit development)
+- [Tradecraft/metasploit-framework-guide.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Metasploit-Framework-Module-Research-Lab-Workflow-and-Defensive-Validation) — canonical Metasploit reference
 - [Tradecraft/active-directory.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Active-Directory-Attacks-and-Defense-Deep-Dive) — Active Directory security
 - [Tradecraft/c2-frameworks.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/C2-Frameworks-Deep-Dive) — command-and-control detection and defense
 - [LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice) — legal and responsible-use notice

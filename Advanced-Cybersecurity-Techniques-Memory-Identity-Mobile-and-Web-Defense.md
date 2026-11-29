@@ -9,8 +9,11 @@
 
 Advanced security topics are easier to reason about when defenders connect the
 weakness, the trust boundary it crosses, and the controls that can prevent or
-detect it. This guide covers memory safety, mobile applications, identity
-systems, endpoint monitoring, and web application design from that perspective.
+detect it. This guide covers memory safety, identity systems, endpoint
+monitoring, and web application design from that perspective, and summarizes
+mobile application design, whose canonical checklist lives in
+[Mobile/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Mobile#-secure-mobile-app-design-defender-checklist).
+It does not teach exploit development.
 
 ## Contents
 
@@ -76,29 +79,24 @@ make exploitation harder but cannot prove that a program is free of memory bugs.
 
 See the [GCC instrumentation and hardening options](https://gcc.gnu.org/onlinedocs/gcc/Instrumentation-Options.html).
 
+This section is defensive only, and the repository has no in-depth
+exploit-development guide. The exploitation-side view of this topic is limited
+to the six-step workflow outline in the master guide's
+[Buffer Overflow Exploitation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-Ultimate-Cybersecurity-Master-Guide#buffer-overflow-exploitation)
+section.
+
 ## Mobile Application Security
 
-Mobile apps run in environments where local data, network connections, and
-inter-app interfaces need explicit protection. Review the app and its backend
-together.
+Mobile apps need explicit protection for local data, network connections, and
+inter-app interfaces, and the app and its backend should be reviewed together.
+The defender checklist covers server-side authorization, platform-protected
+storage and token lifetime, platform TLS validation (with pinning only as a
+supplementary control), exported components and deep links, WebView and
+JavaScript-bridge boundaries, and release-build testing with approved test
+accounts and synthetic data. For offensive testing methodology and tooling, use
+the [Mobile Security section](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Mobile) rather than this guide.
 
-- Keep authentication and authorization decisions on the server; a client-side
-  flag or hidden screen is not an authorization boundary.
-- Store tokens and sensitive values in platform-protected storage, limit their
-  lifetime, and avoid logging secrets or personal data.
-- Use platform TLS validation. Certificate pinning can be a supplementary control
-  for defined threat models, but it does not replace correct TLS validation,
-  backend authorization, or incident response.
-- Review exported activities, services, receivers, URL handlers, and deep links.
-  Require appropriate permissions and validate all data received across app
-  boundaries.
-- Treat WebView content and JavaScript bridges as a security boundary; load only
-  trusted content and expose the smallest required interface.
-- Test release builds and backend authorization with approved test accounts and
-  synthetic data.
-
-Android's official [security checklist](https://developer.android.com/privacy-and-security/security-tips)
-covers secure platform APIs and application configuration.
+**Canonical reference:** [Secure Mobile App Design (Defender Checklist)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Mobile#-secure-mobile-app-design-defender-checklist) — this section is a summary.
 
 ## Identity and Credential Protection
 
@@ -199,6 +197,7 @@ provide additional prevention guidance.
 ## Related Files
 
 - [Web Application Security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Web-App-Security)
+- [Mobile Security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Mobile) — canonical mobile testing and secure-design guidance
 - [Endpoint and EDR evasion defense](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AV-EDR-Evasion-Detection-and-Defense-Deep-Dive)
 - [Master guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-Ultimate-Cybersecurity-Master-Guide)
 - [Repository index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home)
