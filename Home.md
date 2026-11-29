@@ -14,7 +14,7 @@ Welcome to the official wiki of the **Ultimate Cybersecurity Master Guide** by P
 
 ## Introduction
 
-This wiki turns the repository into a browsable reference: **425 guides** across **31 topics**, each on its own page. Pages are rebuilt automatically from the `main` branch after a successful publish. The complete file catalog also links to repository records, downloads, scripts, and configuration files.
+This wiki turns the repository into a browsable reference: **429 guides** across **31 topics**, each on its own page. Pages are rebuilt automatically from the `main` branch after a successful publish. The complete file catalog also links to repository records, downloads, scripts, and configuration files.
 
 ---
 
@@ -69,7 +69,7 @@ This wiki turns the repository into a browsable reference: **425 guides** across
 
 | Topic | Pages |
 | --- | ---: |
-| [PNWC Cyberdeck](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/PNWC-Cyberdeck) | 13 |
+| [PNWC Cyberdeck](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/PNWC-Cyberdeck) | 14 |
 | [Hardware Testing](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hardware-Testing) | 3 |
 | [Hardware Hacking](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hardware-Hacking) | 17 |
 | [Software-Defined Radio](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Software-Defined-Radio) | 23 |
@@ -84,7 +84,7 @@ This wiki turns the repository into a browsable reference: **425 guides** across
 | [Tradecraft](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tradecraft) | 14 |
 | [Playbooks](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Playbooks) | 16 |
 | [Checklists](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Checklists) | 18 |
-| [Technical Guides &amp; Cheat Sheets](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Technical-Guides-and-Cheat-Sheets) | 66 |
+| [Technical Guides &amp; Cheat Sheets](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Technical-Guides-and-Cheat-Sheets) | 69 |
 | [Scripts](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Scripts) | 8 |
 
 ## 📦 Downloads & Project Resources

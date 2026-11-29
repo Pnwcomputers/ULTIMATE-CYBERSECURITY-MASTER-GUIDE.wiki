@@ -2,6 +2,11 @@
 
 <a id="wardriving-and-wireless-surveying"></a>
 
+[463N7 Signal Sleuth](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Portable-Security-Device-Field-Checkouts#signal-sleuth) · [463N7 Cerberus and Sentinel](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Portable-Security-Device-Field-Checkouts#cerberus-and-sentinel)
+
+[Portable Device Checkouts](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Portable-Security-Device-Field-Checkouts) · [Flipper Firmware Comparison](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Flipper-Zero-Firmware-and-App-Compatibility) · [SD Card Data & Resources](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Portable-Device-SD-Card-Data-and-Resources)
+# Wardriving & Wireless Surveying
+
 _Last reviewed: 2026-11-19 (documentation and internal-link review; no field collection or firmware testing performed)_
 
 > [!CAUTION]
