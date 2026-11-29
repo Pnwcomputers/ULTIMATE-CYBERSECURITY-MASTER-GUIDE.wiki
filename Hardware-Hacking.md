@@ -19,6 +19,10 @@
 
 **Byte-level foundations:** [Hexadecimal & Binary Data Analysis](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hexadecimal-and-Binary-Data-Analysis) · [ASCII, Unicode & Character Encoding](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ASCII-Unicode-and-Character-Encoding) · [Hex & ASCII Field Reference & Offline Labs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hex-and-ASCII-Field-Reference-and-Offline-Labs).
 
+## Circuit Design & Device Engineering
+
+Start with the [Circuit Design guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Circuit-Design-and-Device-Engineering) to build a low-voltage embedded board. It covers power, charging, USB-C data and PD, display and storage interfaces, programming, PCB tools and first-board testing.
+
 ## Expanded Device & Firmware Coverage
 
 | Resource | Description / Boundary |
@@ -550,6 +554,8 @@ Reviewed: November 2026
 
 ## 📑 All Pages in Hardware Hacking
 
+### Guides &amp; Reference
+
 - [🏴‍☠️ Bus Pirate](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bus-Pirate)
 - [Chapter 1: Threat Modeling for Hardware Security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Chapter-1-Threat-Modeling-for-Hardware-Security)
 - [Chapter 2: Electrical Fundamentals](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Chapter-2-Electrical-Fundamentals)
@@ -565,6 +571,10 @@ Reviewed: November 2026
 - [Pico-Ducky: Safe USB HID Setup &amp; Validation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Pico-Ducky-Safe-USB-HID-Setup-and-Validation)
 - [💾 T48 TL866-3G IC Programmer](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/T48-TL866-3G-IC-Programmer)
 - [USB-to-UART Adapter (CH340 / FT232R)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/USB-to-UART-Adapter-CH340-FT232R)
+
+### Circuit Design
+
+- [Circuit Design &amp; Device Engineering](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Circuit-Design-and-Device-Engineering)
 
 * * *
 
