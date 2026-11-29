@@ -232,7 +232,7 @@ Detailed documentation, reference links, and step-by-step usage tutorials for sp
 
 | Device Guide | Description |
 |--------------|-------------|
-| **[BusPirate.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bus-Pirate)** | Open-source hacker multi-tool for interfacing with I2C, SPI, UART, and JTAG. |
+| **[BusPirate.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bus-Pirate)** | Open-source multi-protocol tool for I2C, SPI, UART and other model-specific modes; JTAG capability differs by hardware revision and firmware, so verify it in the current documentation before treating it as a JTAG debugger. |
 | **[GreatFETone.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/GreatFET-One-with-Add-On-Boards)** | Extensible open-source hardware tool for logic analysis, I2C/SPI manipulation, and USB RE. |
 | **[JTAGulator.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/JTAGulator)** | Identify candidate debug signals on supported, owner-approved boards; possible results depend on target design and enabled interfaces. |
 | **[BitPirate.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/USB-to-UART-Adapter-CH340-FT232R)** | Serial interface bridge for embedded systems recon, fuzzing, and debugging. |

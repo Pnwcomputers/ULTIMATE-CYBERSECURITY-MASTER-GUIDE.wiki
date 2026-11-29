@@ -38,7 +38,7 @@ Choose your goal, follow the linked guides, and return here for the next stage. 
 | **Need Quick Commands** | Use [Cliff Notes](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cybersecurity-Comprehensive-Cliff-Notes) for security concepts or the [CLI Field Cheat Sheet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CLI-Field-Cheat-Sheet-Devhints-Informed-Quick-Reference) for everyday Linux, transfer, GPG, Git and Docker commands |
 | **Researching source projects for this guide** | [Verified upstream source register](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Security-Project-Source-Register-and-Integration-Coverage) with license and integration status. |
 | **Looking for authoritative software or API documentation** | [Curated Technical Docs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Curated-Technical-Documentation-and-Documentation-Authoring-Resources) → [Writing conventions](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/STYLE_GUIDE.md). |
-| **Preparing for OSCP** | [Ultimate Master Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-Ultimate-Cybersecurity-Master-Guide) + [Enhanced Master Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ENHANCED-CYBERSECURITY-MASTER-GUIDE) + [Advanced Techniques Part 2](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Advanced-Cybersecurity-Techniques-Memory-Identity-Mobile-and-Web-Defense) (Buffer Overflows; CRITICAL) + [Playbooks](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cybersecurity-Operational-Playbooks) |
+| **Preparing for OSCP** | [Ultimate Master Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-Ultimate-Cybersecurity-Master-Guide) + [Enhanced Master Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ENHANCED-CYBERSECURITY-MASTER-GUIDE) + [Advanced Techniques Part 2](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Advanced-Cybersecurity-Techniques-Memory-Identity-Mobile-and-Web-Defense) (memory-safety concepts; OffSec moved the Buffer Overflow modules out of PEN-200 in its 2023 update) + [Playbooks](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cybersecurity-Operational-Playbooks) |
 | **Professional Pentester** | [Pentoo Linux workstation and assessment workflow](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Pentoo-Linux-Installation-and-Penetration-Testing-Field-Guide) + [Network Audit Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/WIRELESS-and-NETWORK-SECURITY-AUDIT-PLAYBOOK) + the other master guides as reference |
 | **OSINT Investigator** | [OSINT Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OSINT-Open-Source-Intelligence-Basic-General-Guide) + [Tradecraft/OSINT Threat Intel](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OSINT-and-Threat-Intelligence-A-Deep-Dive) |
 | **Red Team Operator** | [Tradecraft](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tradecraft) + [Advanced Techniques](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Advanced-Cybersecurity-Techniques-Defensive-Supplement) + [Scripts](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Scripts) |
@@ -155,8 +155,8 @@ Choose your goal, follow the linked guides, and return here for the next stage. 
 
 | Guide | Description |
 |-------|-------------|
-| **[Advanced Cybersecurity Techniques - Part 1](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Advanced-Cybersecurity-Techniques-Defensive-Supplement)** | Advanced Metasploit, cloud pentesting, lateral movement, pivoting |
-| **[Advanced Cybersecurity Techniques - Part 2](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Advanced-Cybersecurity-Techniques-Memory-Identity-Mobile-and-Web-Defense)** | Exploit development, buffer overflows, shellcode, custom payloads |
+| **[Advanced Cybersecurity Techniques - Part 1](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Advanced-Cybersecurity-Techniques-Defensive-Supplement)** | Defensive supplement: detection and controls for remote-administration tools, pivoting, cloud identity, containers, and AD abuse |
+| **[Advanced Cybersecurity Techniques - Part 2](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Advanced-Cybersecurity-Techniques-Memory-Identity-Mobile-and-Web-Defense)** | Defensive concepts: memory safety and secure builds, mobile apps, identity, endpoint monitoring, web application design |
 
 ---
 
@@ -219,7 +219,7 @@ Choose your goal, follow the linked guides, and return here for the next stage. 
 |---|---|
 | 1 | [Ultimate Master Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-Ultimate-Cybersecurity-Master-Guide); Foundations |
 | 2 | [Enhanced Master Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ENHANCED-CYBERSECURITY-MASTER-GUIDE); Reconnaissance |
-| 3 | [Advanced Techniques; Part 2](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Advanced-Cybersecurity-Techniques-Memory-Identity-Mobile-and-Web-Defense); **Buffer Overflows (CRITICAL)** |
+| 3 | [Advanced Techniques; Part 2](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Advanced-Cybersecurity-Techniques-Memory-Identity-Mobile-and-Web-Defense); memory-safety concepts (Buffer Overflow modules left PEN-200 in the 2023 update) |
 | 4 | [Operational Playbooks](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cybersecurity-Operational-Playbooks); Methodology |
 | 5 | [Practice with PWK Labs](https://www.offsec.com/blog/pwk-labs-success/) |
 
@@ -227,7 +227,7 @@ Choose your goal, follow the linked guides, and return here for the next stage. 
 
 | Step | Guide / Activity |
 |---|---|
-| 1 | [Ultimate Master Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-Ultimate-Cybersecurity-Master-Guide); Part VI (Network Defense) |
+| 1 | [Ultimate Master Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-Ultimate-Cybersecurity-Master-Guide); Part VII (Defensive Security) |
 | 2 | [Incident Response](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Incident-Response); Detection, triage, response procedures |
 | 3 | [Incident Response/SIEM](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SIEM-Deployment-Guides); ELK, Wazuh, Splunk, Graylog setup |
 | 4 | [Blue Team Playbooks](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Playbooks); Incident response, phishing analysis, unauthorized access |
@@ -256,7 +256,7 @@ Choose your goal, follow the linked guides, and return here for the next stage. 
 
 | Step | Guide / Activity |
 |---|---|
-| 1 | [Ultimate Master Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-Ultimate-Cybersecurity-Master-Guide); Part V (IoT & Hardware) |
+| 1 | [Ultimate Master Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-Ultimate-Cybersecurity-Master-Guide); Part VI (Advanced Topics), IoT & Hardware Hacking section |
 | 2 | [Enhanced Master Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ENHANCED-CYBERSECURITY-MASTER-GUIDE); Hardware arsenal & firmware |
 | 3 | [Firmware & Hardware Compatibility](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/FIRMWARE-and-HARDWARE-COMPATIBILITY-CHART) |
 | 4 | Get hardware tools (Flipper Zero, WiFi Pineapple, HackRF, etc.) |

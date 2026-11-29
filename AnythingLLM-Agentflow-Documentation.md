@@ -255,7 +255,7 @@ Self-hosting places the application under your control. Model providers, embeddi
 
 ### Documentation
 - Each flow .md file contains complete technical details
-- Workflow examples: `anythingllm-workflow-examples.md`
+- Workflow examples: [anything_llm_agentflows.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AnythingLLM-AgentFlow-Workflow-Examples)
 - Usage patterns and best practices included
 
 ### External Resources
