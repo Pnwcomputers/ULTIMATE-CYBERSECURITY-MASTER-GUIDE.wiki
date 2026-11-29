@@ -183,6 +183,8 @@ Grant access to a principal set such as `principalSet://iam.googleapis.com/proje
 - [Identity log sources](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Identity-Log-Sources)
 - [Token theft & session revocation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Token-Theft-and-Session-Revocation)
 - [Software supply-chain assessment](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Software-Supply-Chain-Assessment-and-SBOM-Workflow)
+- [CI/CD threat model & GitHub Actions](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CI-CD-Threat-Model-and-GitHub-Actions-Hardening) - the workflow side of OIDC federation
+- [Workload identity & secrets](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Workload-Identity-and-Secrets) - Kubernetes ServiceAccount tokens and cloud workload identity
 
 ---
 

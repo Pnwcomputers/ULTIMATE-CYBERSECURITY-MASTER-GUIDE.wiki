@@ -24,6 +24,8 @@
 
 **Software supply-chain workflow:** [OpenSSF Scorecard, Syft SBOM, OSV-Scanner, Trivy, Gitleaks and Cosign](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Software-Supply-Chain-Assessment-and-SBOM-Workflow) complement the [Docker/OCI runtime security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Container-Image-and-Runtime-Security) and [Docker CLI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Docker-Operations-Diagnostics-and-Hardening-Cheat-Sheet) guides.
 
+**Canonical topic guides:** [SBOM & dependency analysis](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SBOM-and-Dependency-Analysis) · [Signing & provenance](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Signing-and-Provenance) · [CI/CD threat model & GitHub Actions](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CI-CD-Threat-Model-and-GitHub-Actions-Hardening) · [Kubernetes admission, RBAC & NetworkPolicy](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kubernetes-Admission-RBAC-and-Network-Policy) · [Workload identity & secrets](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Workload-Identity-and-Secrets) · [Container runtime detection](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Container-Runtime-Detection). The overview pages in this folder summarize these topics and link to the guide that owns each one.
+
 ## 🎯 Purpose
 Dedicated home for container and Kubernetes security - the image/runtime attack
 surface, container escape, the Kubernetes threat model, and hardening for both.
@@ -54,6 +56,7 @@ workloads are attacked and how to harden them, complementing the
 - [The Container Threat Model](#-the-container-threat-model)
 - [Tooling](#️-tooling)
 - [Folder Contents](#-folder-contents)
+- [Labs](#-labs)
 - [Security & Legal Disclaimer](#️-security--legal-disclaimer)
 - [Resources](#-resources)
 
@@ -99,7 +102,10 @@ The usual Linux container model shares the host kernel, so a kernel vulnerabilit
 | [Trivy](https://github.com/aquasecurity/trivy) | Image, filesystem, and IaC vulnerability + misconfiguration scanning |
 | [kube-bench](https://github.com/aquasecurity/kube-bench) | CIS Kubernetes Benchmark checks |
 | [kubescape](https://github.com/kubescape/kubescape) | Cluster risk analysis, misconfiguration, and compliance scanning |
-| [Falco](https://github.com/falcosecurity/falco) | Runtime threat detection (syscall-based); CNCF |
+| [Falco](https://github.com/falcosecurity/falco) | Runtime threat detection (syscall-based); CNCF. See [Container runtime detection](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Container-Runtime-Detection) |
+| [Syft](https://github.com/anchore/syft) / [Grype](https://github.com/anchore/grype) | SBOM generation (SPDX, CycloneDX) and vulnerability matching. See [SBOM & dependency analysis](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SBOM-and-Dependency-Analysis) |
+| [Cosign](https://github.com/sigstore/cosign) | Signing and verifying blobs, images and attestations. See [Signing & provenance](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Signing-and-Provenance) |
+| [zizmor](https://github.com/zizmorcore/zizmor) / [actionlint](https://github.com/rhysd/actionlint) | Static analysis of GitHub Actions workflows. See [CI/CD threat model & GitHub Actions](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CI-CD-Threat-Model-and-GitHub-Actions-Hardening) |
 | [Docker Bench for Security](https://github.com/docker/docker-bench-security) | Upstream README maps its checks to CIS Docker Benchmark v1.6.0. The container runner uses host networking/PID and host mounts, so review its privileges and scope before running it. |
 | [kube-hunter](https://github.com/aquasecurity/kube-hunter) | Legacy cluster-weakness scanner; upstream says it is no longer under active development. Aqua points to Trivy Kubernetes misconfiguration and KBOM scanning for known-issue assessment; these have different coverage from kube-hunter's exposure probing. |
 
@@ -113,6 +119,27 @@ The usual Linux container model shares the host kernel, so a kernel vulnerabilit
 | **[Docker Operations Cheat Sheet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Docker-Operations-Diagnostics-and-Hardening-Cheat-Sheet)** | Inspect-first Docker CLI/Compose, images, networks, volumes, secure runtime settings, and destructive cleanup cautions | ✅ Reference |
 | **[kubernetes.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kubernetes-Security)** | RBAC, Pod Security Standards, secrets, network policy, attack paths, and hardening | ✅ Complete |
 | **[software-supply-chain-assessment.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Software-Supply-Chain-Assessment-and-SBOM-Workflow)** | Versioned source inspection, SBOMs, secret scanning and dependency risk review | ✅ Workflow |
+| **[sbom-and-dependency-analysis.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SBOM-and-Dependency-Analysis)** | SBOM generation and vulnerability matching with Syft and Grype | Canonical guide |
+| **[signing-and-provenance.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Signing-and-Provenance)** | Cosign signing and verification, in-toto attestations and SLSA provenance | Canonical guide |
+| **[ci-cd-threat-model-and-github-actions.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CI-CD-Threat-Model-and-GitHub-Actions-Hardening)** | CI/CD threat model and GitHub Actions hardening: token permissions, action pinning, risky triggers and workflow linting | Canonical guide |
+| **[kubernetes-admission-rbac-and-network-policy.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kubernetes-Admission-RBAC-and-Network-Policy)** | Pod Security Admission, ValidatingAdmissionPolicy, RBAC and NetworkPolicy in practice | Canonical guide |
+| **[workload-identity-and-secrets.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Workload-Identity-and-Secrets)** | Kubernetes ServiceAccount tokens, cloud workload identity and secret delivery | Canonical guide |
+| **[container-runtime-detection.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Container-Runtime-Detection)** | Runtime detection and Kubernetes audit logging | Canonical guide |
+| **[labs/supply-chain/](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Software-Supply-Chain-Tooling-Lab)** | CI lab: Syft, Grype, Cosign, zizmor and actionlint on synthetic fixtures | CI-verified (synthetic) |
+| **[labs/k8s-admission/](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kubernetes-Admission-RBAC-and-NetworkPolicy-Lab)** | CI lab: PSA, ValidatingAdmissionPolicy, RBAC and NetworkPolicy on a disposable kind cluster | CI-verified (synthetic) |
+
+---
+
+## 🧪 Labs
+
+Both labs run the real, pinned tools in GitHub Actions against synthetic, illustrative inputs and commit the evidence manifest of a passing run. They show what those tool versions did on those inputs. They do not certify any image, workflow or cluster.
+
+| Lab | What it runs | Observed CI result |
+| --- | --- | --- |
+| [Software supply-chain tooling lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Software-Supply-Chain-Tooling-Lab) | Syft 1.57.2, Grype 0.122.1, Cosign 3.1.6, zizmor 1.33.1 and actionlint 1.7.12, each inside a network namespace with no network access | 26 of 26 cases passed in [CI run 46226817429](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/actions/runs/46226817429) |
+| [Kubernetes admission, RBAC & NetworkPolicy lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kubernetes-Admission-RBAC-and-NetworkPolicy-Lab) | kind v0.33.0 with node image `kindest/node:v1.37.0` (pinned by digest), kubectl v1.37.3 and the default kindnetd CNI | 24 of 24 cases passed in [CI run 46226561778](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/actions/runs/46226561778) |
+
+Each lab README lists its exact pins, the per-case observations and its limitations. The [lab verification matrix](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Lab-SIEM-EDR-and-Hardware-Verification-Matrix) records both labs.
 
 ---
 
@@ -152,6 +179,8 @@ The usual Linux container model shares the host kernel, so a kernel vulnerabilit
 ## Related Files
 - [containers.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Container-Image-and-Runtime-Security) - Container image & runtime security
 - [kubernetes.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kubernetes-Security) - Kubernetes security
+- [software-supply-chain-assessment.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Software-Supply-Chain-Assessment-and-SBOM-Workflow) - Supply-chain assessment engagement workflow
+- [labs/supply-chain/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Software-Supply-Chain-Tooling-Lab) and [labs/k8s-admission/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kubernetes-Admission-RBAC-and-NetworkPolicy-Lab) - CI-verified labs
 - [../Cloud/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cloud) - Cloud security (managed K8s: EKS/AKS/GKE)
 - [CLI field commands](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CLI-Field-Cheat-Sheet-Devhints-Informed-Quick-Reference#8-docker-and-compose-inspection) - Inspection-first Docker and Compose quick reference
 - [../LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice) - Legal notice and authorized-use terms
@@ -163,10 +192,26 @@ The usual Linux container model shares the host kernel, so a kernel vulnerabilit
 
 ## 📑 All Pages in Container Security
 
+### Guides &amp; Reference
+
+- [🔧 CI/CD Threat Model &amp; GitHub Actions Hardening](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CI-CD-Threat-Model-and-GitHub-Actions-Hardening)
 - [🐳 Container Image &amp; Runtime Security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Container-Image-and-Runtime-Security)
+- [👁️ Container Runtime Detection](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Container-Runtime-Detection)
 - [Docker Operations, Diagnostics and Hardening Cheat Sheet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Docker-Operations-Diagnostics-and-Hardening-Cheat-Sheet)
+- [🛡️ Kubernetes Admission, RBAC &amp; Network Policy](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kubernetes-Admission-RBAC-and-Network-Policy)
 - [☸️ Kubernetes Security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kubernetes-Security)
+- [📦 SBOM &amp; Dependency Analysis](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SBOM-and-Dependency-Analysis)
+- [✍️ Signing &amp; Provenance](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Signing-and-Provenance)
 - [Software Supply-Chain Assessment and SBOM Workflow](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Software-Supply-Chain-Assessment-and-SBOM-Workflow)
+- [🔑 Workload Identity &amp; Secrets](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Workload-Identity-and-Secrets)
+
+### labs / k8s admission
+
+- [Kubernetes Admission, RBAC &amp; NetworkPolicy Lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kubernetes-Admission-RBAC-and-NetworkPolicy-Lab)
+
+### labs / supply chain
+
+- [Software Supply-Chain Tooling Lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Software-Supply-Chain-Tooling-Lab)
 
 * * *
 

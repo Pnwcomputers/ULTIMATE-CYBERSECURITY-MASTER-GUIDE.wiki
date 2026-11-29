@@ -7,6 +7,8 @@
 **Operational CLI companion:** [Docker operations and diagnostics](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Docker-Operations-Diagnostics-and-Hardening-Cheat-Sheet)
 provides inspection examples. **Supply-chain extension:**
 [SBOMs, secret scanning and signatures](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Software-Supply-Chain-Assessment-and-SBOM-Workflow).
+**Canonical topic guides:** [SBOM & dependency analysis](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SBOM-and-Dependency-Analysis) ·
+[Signing & provenance](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Signing-and-Provenance) · [Container runtime detection](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Container-Runtime-Detection).
 
 ## 🎯 Purpose
 
@@ -68,6 +70,12 @@ in CI, define the finding policy and set `--exit-code` explicitly. See the
 [Trivy image-scanning documentation](https://trivy.dev/latest/docs/target/container_image/)
 and [scanner and exit-code options](https://trivy.dev/docs/latest/guide/configuration/others/).
 
+**Canonical reference:** [SBOM & dependency analysis](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SBOM-and-Dependency-Analysis) for SBOMs and
+vulnerability matching, and [Signing & provenance](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Signing-and-Provenance) for the Provenance
+row above — this section is a summary. The
+[supply-chain tooling lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Software-Supply-Chain-Tooling-Lab) records observed Syft, Grype
+and Cosign results on synthetic inputs.
+
 ## Runtime Misconfigurations
 
 ![Namespaces scope views, cgroups constrain resources, and capability, seccomp and LSM policies restrict operations](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/container-security-isolation-controls.svg)
@@ -117,7 +125,10 @@ rather than exploitation of a software flaw. Report prerequisites and distinguis
 | Host exposure | Avoid daemon sockets, sensitive host paths and unnecessary namespace sharing. Scope any required exceptions narrowly. |
 | Resource budget | Configure and verify CPU, memory and process limits. They reduce some exhaustion risk; they do not address every denial-of-service path. |
 | Artifact lifecycle | Rebuild and re-evaluate pinned images, dependencies and provenance after relevant changes. |
-| Runtime visibility | Evaluate [Falco](https://github.com/falcosecurity/falco) and [SIEM](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SIEM-Deployment-Guides) integration against expected and unexpected behavior; no detector has universal coverage. |
+| Runtime visibility | Evaluate [Falco](https://github.com/falcosecurity/falco) and [SIEM](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SIEM-Deployment-Guides) integration against expected and unexpected behavior; no detector has universal coverage. See [Container runtime detection](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Container-Runtime-Detection). |
+
+**Canonical reference:** [Container runtime detection](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Container-Runtime-Detection) for the Runtime
+visibility row — this section is a summary.
 
 ### Secret Handling Across Build And Runtime
 
@@ -127,7 +138,9 @@ rather than exploitation of a software flaw. Report prerequisites and distinguis
 
 Use scoped build secret mounts or SSH mounts instead of build arguments and
 environment variables for credentials. Review outputs and logs, and configure
-runtime delivery, access and rotation independently.
+runtime delivery, access and rotation independently. For Kubernetes
+ServiceAccount tokens and runtime secret delivery, see
+[Workload identity & secrets](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Workload-Identity-and-Secrets).
 
 Use [Docker Bench for Security](https://github.com/docker/docker-bench-security)
 with the exact [CIS benchmark](https://www.cisecurity.org/benchmark/docker) version
@@ -144,6 +157,7 @@ every container escape.
 - [OCI overview and specifications](https://opencontainers.org/about/overview/).
 - [Trivy image scanning](https://trivy.dev/latest/docs/target/container_image/).
 - [Sigstore / Cosign](https://www.sigstore.dev/).
+- Internal: [SBOM & dependency analysis](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SBOM-and-Dependency-Analysis) · [Signing & provenance](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Signing-and-Provenance) · [Container runtime detection](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Container-Runtime-Detection).
 - [MITRE ATT&CK Containers](https://attack.mitre.org/matrices/enterprise/containers/).
 
 ## Related Files

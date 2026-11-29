@@ -1236,6 +1236,8 @@ def organize_files(directory):
 - Infrastructure as Code (IaC) scanning
 - Secret scanning
 
+**Canonical reference:** [SBOM & dependency analysis](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SBOM-and-Dependency-Analysis) for SCA and container scanning, and [CI/CD threat model & GitHub Actions](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CI-CD-Threat-Model-and-GitHub-Actions-Hardening) for pipeline hardening — this section is a summary.
+
 [Return to Table of Contents](#master-table-of-contents)
 
 ---

@@ -50,7 +50,7 @@ hardening.
 - **etcd** - stores API-backed cluster state, including Secrets. Restrict access, protect backups and configure API data encryption at rest; base64 serialization is not encryption.
 - **kubelet** - the node agent. Protect sensitive API operations with authentication and authorization. Reachability or anonymous access to a health endpoint alone does not establish pod-execution access.
 - **Workloads** - over-privileged pods and service accounts.
-- **Supply chain** - images and admission (see [containers.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Container-Image-and-Runtime-Security)).
+- **Supply chain** - images and admission (see [containers.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Container-Image-and-Runtime-Security), [Signing & provenance](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Signing-and-Provenance) and [Kubernetes admission, RBAC & NetworkPolicy](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kubernetes-Admission-RBAC-and-Network-Policy)).
 
 ---
 
@@ -79,6 +79,8 @@ These examples query the selected API server and identity; they were not execute
 **Defend:** least-privilege roles; remove unnecessary `cluster-admin` bindings and wildcard permissions; disable
 auto-mounting of service-account tokens where unused (`automountServiceAccountToken:
 false`); review bindings and effective permissions. A scanner or one `can-i` result answers a limited question; it does not certify the cluster.
+
+**Canonical reference:** [Kubernetes admission, RBAC & NetworkPolicy](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kubernetes-Admission-RBAC-and-Network-Policy) — this section is a summary. The [admission lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kubernetes-Admission-RBAC-and-NetworkPolicy-Lab) records `kubectl auth can-i` answers and exit codes for a read-only ServiceAccount on a disposable kind cluster ([CI run 46226561778](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/actions/runs/46226561778)).
 
 ---
 
@@ -109,6 +111,8 @@ flowchart TD
 
 For requirements beyond PSA, evaluate version-supported validating admission policy or controllers such as **OPA/Gatekeeper** or **Kyverno**. Admission is distinct from runtime enforcement and monitoring.
 
+**Canonical reference:** [Kubernetes admission, RBAC & NetworkPolicy](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kubernetes-Admission-RBAC-and-Network-Policy) — this section is a summary. The [admission lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kubernetes-Admission-RBAC-and-NetworkPolicy-Lab) records observed PSA `enforce` and `warn` responses and a ValidatingAdmissionPolicy image allowlist on Kubernetes v1.37.0.
+
 ---
 
 ## Secrets & Network Policy
@@ -122,6 +126,8 @@ For requirements beyond PSA, evaluate version-supported validating admission pol
 - **Directional rules:** For traffic between isolated Pods, source egress and destination ingress must both allow it. Policies are additive. Validate DNS and required dependencies when introducing default-deny rules.
 
 Primary references: [Secrets](https://kubernetes.io/docs/concepts/configuration/secret/) and [NetworkPolicy](https://kubernetes.io/docs/concepts/services-networking/network-policies/).
+
+**Canonical reference:** [Kubernetes admission, RBAC & NetworkPolicy](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kubernetes-Admission-RBAC-and-Network-Policy) for NetworkPolicy and [Workload identity & secrets](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Workload-Identity-and-Secrets) for Secrets and ServiceAccount credentials — this section is a summary.
 
 ---
 
@@ -147,13 +153,13 @@ For authorized testing, the recurring paths:
 - **Access:** strong API-server authn/authz; review anonymous endpoint access and bindings; least-privilege
   RBAC; protect the kubelet.
 - **Workloads:** enforce **Restricted** Pod Security where feasible; non-root,
-  read-only FS, dropped capabilities, seccomp; admission control (Gatekeeper/Kyverno).
+  read-only FS, dropped capabilities, seccomp; admission control (Gatekeeper/Kyverno). See [Kubernetes admission, RBAC & NetworkPolicy](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kubernetes-Admission-RBAC-and-Network-Policy).
 - **Data:** verify API data encryption at rest, key and backup protection; tight Secret RBAC; evaluate external secret integration and workload access.
-- **Network:** enforce and test default-deny NetworkPolicies with a capable plugin; namespace boundaries alone do not isolate traffic.
-- **Supply chain:** scan images and define admission verification policy for trusted signers, provenance and artifact identity. A signature alone does not prove harmless code.
+- **Network:** enforce and test default-deny NetworkPolicies with a capable plugin; namespace boundaries alone do not isolate traffic. See [Kubernetes admission, RBAC & NetworkPolicy](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kubernetes-Admission-RBAC-and-Network-Policy).
+- **Supply chain:** scan images and define admission verification policy for trusted signers, provenance and artifact identity. A signature alone does not prove harmless code. See [Signing & provenance](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Signing-and-Provenance) and [SBOM & dependency analysis](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SBOM-and-Dependency-Analysis).
 - **Detection:** audit logging enabled and shipped to a
   [SIEM](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SIEM-Deployment-Guides); runtime detection with
-  [Falco](https://github.com/falcosecurity/falco).
+  [Falco](https://github.com/falcosecurity/falco). See [Container runtime detection](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Container-Runtime-Detection).
 - **Benchmark:** [kube-bench](https://github.com/aquasecurity/kube-bench) against the
   [CIS Kubernetes Benchmark](https://www.cisecurity.org/benchmark/kubernetes); review
   the [NSA/CISA Kubernetes Hardening Guidance](https://media.defense.gov/2022/Aug/29/2003066362/-1/-1/0/CTR_KUBERNETES_HARDENING_GUIDANCE_1.2_20220829.PDF).
@@ -175,6 +181,9 @@ Benchmark findings cover supported checks and observed configuration; they do no
 ## Related Files
 - [README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Container-Security) - Container & Kubernetes Security section index
 - [containers.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Container-Image-and-Runtime-Security) - container image & runtime security
+- [kubernetes-admission-rbac-and-network-policy.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kubernetes-Admission-RBAC-and-Network-Policy) - canonical admission, RBAC and NetworkPolicy guide
+- [workload-identity-and-secrets.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Workload-Identity-and-Secrets) - canonical workload identity and secrets guide
+- [labs/k8s-admission/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kubernetes-Admission-RBAC-and-NetworkPolicy-Lab) - CI-verified kind lab
 - [../Cloud/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cloud) - managed Kubernetes (EKS/AKS/GKE) sits in the cloud section
 
 * * *
