@@ -59,6 +59,8 @@ The broad **basic roles** Owner, Editor and Viewer are not a substitute for a
 task-specific role review. Prefer suitable predefined or custom roles and narrow
 scope; custom does not automatically mean least privilege.
 
+**See also:** Workspace/Cloud Identity users, super-admin protection and 2-Step Verification are covered in [Identity lifecycle and privileged access](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Identity-Lifecycle-and-Privileged-Access) and [Phishing-resistant authentication](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Phishing-Resistant-Authentication); Workload Identity Federation attribute conditions in [Conditional Access and workload identities](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Conditional-Access-and-Workload-Identities). This section stays canonical for resource IAM and service-account privilege paths.
+
 ---
 
 ## Privilege Escalation Paths
@@ -133,7 +135,7 @@ establishes exploitability or a secure deployment.
 ## Hardening & Detection
 
 - **IAM:** Prefer narrow roles and scopes. Reduce unnecessary service-account attachment, token creation and key administration; user MFA is not a substitute for workload credential protection.
-- **Service-account keys:** Prefer supported keyless workload identity approaches. Verify effective organization-policy constraints and exceptions; blocking new keys does not remediate existing keys. Inventory and retire existing credentials through a planned migration. [Key-management guidance](https://cloud.google.com/iam/docs/best-practices-for-managing-service-account-keys).
+- **Service-account keys:** Prefer supported keyless workload identity approaches. Verify effective organization-policy constraints and exceptions; blocking new keys does not remediate existing keys. Inventory and retire existing credentials through a planned migration. [Key-management guidance](https://cloud.google.com/iam/docs/best-practices-for-managing-service-account-keys). Disabling or deleting a key does not revoke short-lived credentials already issued from it; see [Token theft and session revocation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Token-Theft-and-Session-Revocation).
 - **Data:** Review public access prevention, IAM/ACL configuration and signed-URL use together; validate application impact before changing access.
 - **Posture:** Security Command Center capabilities depend on enabled services, tier and asset coverage. Findings and scores are assessment inputs, not guarantees of complete detection.
 - **Guardrails:** Review effective Organization Policy at the relevant scope and validate exceptions and supported constraint behavior.
@@ -168,6 +170,8 @@ independently. Centralize necessary logs to the [SIEM](https://github.com/Pnwcom
 with appropriate access controls and retention. Missing search results do not
 alone prove no activity occurred.
 
+IAM audit method names, Workspace login and OAuth token events, and bucket retention are collected in [Identity log sources](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Identity-Log-Sources).
+
 ---
 
 ## 📚 Resources
@@ -183,6 +187,7 @@ alone prove no activity occurred.
 - [README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cloud) - Cloud Security section index
 - [aws.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AWS-Security) - Amazon Web Services security
 - [azure.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Azure-and-Entra-ID-Security) - Microsoft Azure & Entra ID security
+- [Identity/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cloud-Identity-Security) - Cloud identity security (Google Cloud and Workspace identity topics)
 
 * * *
 

@@ -84,6 +84,8 @@ access path. [Role definitions](https://learn.microsoft.com/en-us/azure/role-bas
 - **Legacy authentication:** These clients do not support modern MFA/device signals; Conditional Access can block them. They do not universally bypass Conditional Access. [Blocking legacy clients](https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-block-legacy-authentication).
 - **Device/session compromise:** Evaluate token protection, device trust and recovery separately. A PRT is device-bound; do not assume simple transferable bearer-token replay in every scenario. [Microsoft PRT model](https://learn.microsoft.com/en-us/entra/identity/devices/concept-primary-refresh-token).
 
+**Canonical reference:** [Cloud Identity Security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cloud-Identity-Security) — this section is a summary. Consent and app investigation: [OAuth consent and app investigation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OAuth-Consent-and-App-Investigation); Conditional Access and legacy authentication: [Conditional Access and workload identities](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Conditional-Access-and-Workload-Identities); role abuse and PIM: [Identity lifecycle and privileged access](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Identity-Lifecycle-and-Privileged-Access); session and token compromise: [Token theft and session revocation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Token-Theft-and-Session-Revocation).
+
 ---
 
 ## Enumeration & Assessment
@@ -120,6 +122,9 @@ engagement's access, retention, and deletion rules to raw exports and reports.
 - **Identity:** Prefer phishing-resistant authentication where supported. Scope and test Conditional Access before enforcing it; feature/licensing requirements vary. Review exclusions and emergency-access procedures. [Conditional Access overview](https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview).
 - **Privilege:** Use least privilege and appropriate PIM activation controls. Review both directory and resource roles; user MFA does not substitute for workload-identity credential controls.
 - **Applications:** Review user/admin consent, app permissions, credentials and owners; revoke grants and rotate credentials through an approved response plan.
+
+**Canonical reference:** The Identity, Privilege and Applications items above are summaries of [Phishing-resistant authentication](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Phishing-Resistant-Authentication), [Conditional Access and workload identities](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Conditional-Access-and-Workload-Identities), [Identity lifecycle and privileged access](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Identity-Lifecycle-and-Privileged-Access) (including emergency-access accounts) and [OAuth consent and app investigation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OAuth-Consent-and-App-Investigation). The items below stay canonical here for Azure resources.
+
 - **Resources:** Review Azure RBAC at the narrowest practical scope and inspect control/data permissions and inherited authority.
 - **Posture and threats:** Defender for Cloud capabilities depend on enabled plans, resource coverage and configuration. A score is a prioritization input, not evidence that all threats are prevented.
 - **Benchmarking:** Use the applicable [CIS Azure benchmark](https://www.cisecurity.org/benchmark/azure) version and record exceptions, evidence and retest criteria.
@@ -145,6 +150,8 @@ and [Azure Monitor diagnostic settings](https://learn.microsoft.com/en-us/azure/
 Log viewing, export configuration and workspace querying can require different
 privileges. Never infer working collection merely from a visible dashboard.
 
+Entra sign-in and audit table names, fields, activity names and retention by license are collected in [Identity log sources](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Identity-Log-Sources); tested Sigma rules for these sources are in [Identity detections](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Identity-Detections-for-Entra-ID-AWS-and-Google-Cloud).
+
 ---
 
 ## 📚 Resources
@@ -161,6 +168,8 @@ privileges. Never infer working collection merely from a visible dashboard.
 - [README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cloud) - Cloud Security section index
 - [aws.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AWS-Security) - Amazon Web Services security
 - [gcp.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/GCP-Security) - Google Cloud Platform security
+- [Identity/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cloud-Identity-Security) - Cloud identity security (canonical for Entra identity topics)
+- [Identity/identity-incident-response.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Identity-Incident-Response) - Identity incident response
 - [../Tradecraft/active-directory.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Active-Directory-Attacks-and-Defense-Deep-Dive) - on-prem AD (hybrid identity context)
 
 * * *

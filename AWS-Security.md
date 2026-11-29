@@ -59,6 +59,8 @@ Common IAM problems: over-broad policies, long-lived access keys, no MFA,
 unused privileged roles, and policies that allow a principal to **escalate** (edit
 policies, create keys, or pass a privileged role).
 
+**See also:** human identity, root-user protection, IAM Identity Center and emergency access are covered in [Identity lifecycle and privileged access](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Identity-Lifecycle-and-Privileged-Access); GitHub OIDC trust policies and `AssumeRoleWithWebIdentity` in [Conditional Access and workload identities](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Conditional-Access-and-Workload-Identities). This section stays canonical for policy evaluation and resource IAM.
+
 ---
 
 ## S3 Storage Exposure
@@ -159,7 +161,11 @@ as `GetObject` and `PutObject` are data events. [AWS Event history limits](https
   long-lived keys where they are not needed. Use [**IAM Access Analyzer**](https://docs.aws.amazon.com/IAM/latest/UserGuide/access-analyzer-findings.html)
   for external-access findings; use [policy validation](https://docs.aws.amazon.com/IAM/latest/UserGuide/access-analyzer-policy-validation.html)
   and a separate unused-access analyzer for those distinct review tasks. Use **SCPs** as organization-level
-  permission guardrails; an SCP does not grant permissions.
+  permission guardrails; an SCP does not grant permissions. For MFA device types,
+  role-session revocation (`AWSRevokeOlderSessions`) and CloudTrail sign-in events,
+  see [Phishing-resistant authentication](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Phishing-Resistant-Authentication),
+  [Token theft and session revocation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Token-Theft-and-Session-Revocation) and
+  [Identity log sources](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Identity-Log-Sources).
 - **Data:** verify encryption choice and key policy (SSE-S3 and SSE-KMS differ), public-access controls and recovery/versioning requirements; encryption does not replace authorization.
 - **Network:** restrict management access to approved administrative paths and
   source ranges; avoid exposing management ports to `0.0.0.0/0` or `::/0`.
@@ -183,6 +189,7 @@ as `GetObject` and `PutObject` are data events. [AWS Event history limits](https
 - [README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cloud) - Cloud Security section index
 - [azure.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Azure-and-Entra-ID-Security) - Azure & Entra ID security
 - [gcp.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/GCP-Security) - Google Cloud Platform security
+- [Identity/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cloud-Identity-Security) - Cloud identity security (AWS IAM, Identity Center and STS identity topics)
 
 * * *
 

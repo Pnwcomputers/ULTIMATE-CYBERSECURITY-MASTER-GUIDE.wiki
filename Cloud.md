@@ -138,7 +138,8 @@ The same issues appear across all three providers:
   in scope.
 - **Weak network exposure** - management ports open to the internet, permissive
   security groups / NSGs / firewall rules.
-- **Identity gaps** - no MFA, long-lived access keys, stale accounts.
+- **Identity gaps** - no MFA, long-lived access keys, stale accounts. See
+  [Cloud Identity Security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cloud-Identity-Security) for the cross-provider identity guides.
 
 ### Logging defaults and coverage
 
@@ -223,6 +224,9 @@ Trivy's [misconfiguration scanner documentation](https://trivy.dev/docs/latest/g
 | **[aws.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AWS-Security)** | AWS security - IAM, S3, IMDS/SSRF credential theft, enumeration & privesc, hardening, logging | ✅ Complete |
 | **[azure.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Azure-and-Entra-ID-Security)** | Azure & Entra ID - roles, consent/illicit-grant attacks, ROADtools/AzureHound, hardening | ✅ Complete |
 | **[gcp.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/GCP-Security)** | GCP - IAM, service accounts, privilege escalation, assessment, hardening | ✅ Complete |
+| **[m365-scuba-assessment.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Microsoft-365-and-Entra-Configuration-Assessment-with-CISA-ScubaGear)** | Microsoft 365/Entra configuration-baseline assessment with CISA ScubaGear | ✅ Complete |
+| **[Identity/](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cloud-Identity-Security)** | Canonical cross-provider identity section - Entra ID, AWS IAM/Identity Center, Google Cloud/Workspace: lifecycle, phishing-resistant authentication, Conditional Access and workload identities, OAuth consent, token revocation, log sources and incident response | 🧪 New |
+| **[Identity/detections/](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Identity-Detections-for-Entra-ID-AWS-and-Google-Cloud)** | Identity Sigma rules for Entra ID, CloudTrail and Cloud Audit Logs, with CI-checked conversions and synthetic sqlite evaluation | 🧪 Experimental |
 
 ---
 
@@ -264,6 +268,9 @@ Trivy's [misconfiguration scanner documentation](https://trivy.dev/docs/latest/g
 - [aws.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AWS-Security) - Amazon Web Services security
 - [azure.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Azure-and-Entra-ID-Security) - Microsoft Azure & Entra ID security
 - [gcp.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/GCP-Security) - Google Cloud Platform security
+- [m365-scuba-assessment.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Microsoft-365-and-Entra-Configuration-Assessment-with-CISA-ScubaGear) - Microsoft 365/Entra ScubaGear assessment
+- [Identity/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cloud-Identity-Security) - Cloud identity security section index
+- [Identity/detections/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Identity-Detections-for-Entra-ID-AWS-and-Google-Cloud) - Identity detection rules and CI evidence
 - [../WebAppSecurity/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Web-App-Security) - Web app security (cloud-hosted apps)
 - [../LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice) - Legal notice and authorized-use terms
 
@@ -274,10 +281,27 @@ Trivy's [misconfiguration scanner documentation](https://trivy.dev/docs/latest/g
 
 ## 📑 All Pages in Cloud
 
+### Guides &amp; Reference
+
 - [🟧 AWS Security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AWS-Security)
 - [🟦 Azure &amp; Entra ID Security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Azure-and-Entra-ID-Security)
 - [🟩 GCP Security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/GCP-Security)
 - [Microsoft 365 and Entra Configuration Assessment with CISA ScubaGear](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Microsoft-365-and-Entra-Configuration-Assessment-with-CISA-ScubaGear)
+
+### Identity
+
+- [🪪 Cloud Identity Security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cloud-Identity-Security)
+- [🛂 Conditional Access &amp; Workload Identities](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Conditional-Access-and-Workload-Identities)
+- [🚑 Identity Incident Response](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Identity-Incident-Response)
+- [🔐 Identity Lifecycle &amp; Privileged Access](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Identity-Lifecycle-and-Privileged-Access)
+- [📒 Identity Log Sources](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Identity-Log-Sources)
+- [🧩 OAuth Consent &amp; App Investigation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OAuth-Consent-and-App-Investigation)
+- [🔑 Phishing-Resistant Authentication](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Phishing-Resistant-Authentication)
+- [🎟️ Token Theft &amp; Session Revocation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Token-Theft-and-Session-Revocation)
+
+### Identity / detections
+
+- [Identity Detections for Entra ID, AWS &amp; Google Cloud](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Identity-Detections-for-Entra-ID-AWS-and-Google-Cloud)
 
 * * *
 
