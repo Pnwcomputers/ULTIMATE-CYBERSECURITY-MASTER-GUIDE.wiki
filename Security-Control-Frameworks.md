@@ -6,7 +6,7 @@ _Last reviewed: 2026-11-20 (targeted version and scope review against primary so
 > Educational reference, **not** compliance advice. Framework versions change -
 > verify against the authoritative source and engage a qualified assessor before
 > relying on this for an audit or certification. See the
-> [section notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Compliance#-important-notice).
+> [section notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Compliance#️-important-notice).
 
 ## 🎯 Purpose
 A working reference to the major security control frameworks - what each is, when
