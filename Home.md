@@ -14,7 +14,7 @@ Welcome to the official wiki of the **Ultimate Cybersecurity Master Guide** by P
 
 ## Introduction
 
-This wiki turns the repository into a browsable reference: **455 guides** across **31 topics**, each on its own page. Pages are rebuilt automatically from the `main` branch after a successful publish. The complete file catalog also links to repository records, downloads, scripts, and configuration files.
+This wiki turns the repository into a browsable reference: **474 guides** across **32 topics**, each on its own page. Pages are rebuilt automatically from the `main` branch after a successful publish. The complete file catalog also links to repository records, downloads, scripts, and configuration files.
 
 ---
 
@@ -84,6 +84,7 @@ This wiki turns the repository into a browsable reference: **455 guides** across
 | [Tradecraft](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tradecraft) | 14 |
 | [Playbooks](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Playbooks) | 16 |
 | [Checklists](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Checklists) | 18 |
+| [Report Templates](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Report-Templates) | 19 |
 | [Technical Guides &amp; Cheat Sheets](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Technical-Guides-and-Cheat-Sheets) | 69 |
 | [Scripts](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Scripts) | 8 |
 

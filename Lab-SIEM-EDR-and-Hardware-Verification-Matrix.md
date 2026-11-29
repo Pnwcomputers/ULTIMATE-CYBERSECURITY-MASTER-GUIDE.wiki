@@ -79,6 +79,10 @@ The audit identified and corrected malformed Wazuh XML: rule `100340` had been p
 | Rollback, data retention and cleanup | **Not performed — document exact completion** |
 | Approval and next action | **Awaiting authorized operator review** |
 
+For a client-facing write-up of these records, the [detection validation report template](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Detection-Validation-Report-Template) carries the same six observed/failed/not-tested dimensions, with a [filled example](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Example-Detection-Lab-Validation-Report) built from a real detection-lab CI run. This per-test record stays the minimum operator entry.
+
+**Canonical reference:** [Detection Validation Report Template](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Detection-Validation-Report-Template) — this section is a summary.
+
 ## Evidence & Publication Policy
 
 Only anonymized fixture outputs, SHA-256 checksums of synthetic data, public documentation references, scoped test commands and non-sensitive summarized outcomes belong in this repository. Do not publish client log streams, telemetry containing personal data, deployment-specific addresses, tokens, proprietary SIEM rules or detailed exploitation output.

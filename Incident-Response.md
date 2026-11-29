@@ -51,6 +51,9 @@ Capture scope and evidence interpretation are separate from Wazuh detection rule
 | [Sigma/Elastic/Wazuh Validation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Detection-Engineering-Sigma-Elastic-and-Wazuh) | Verify detection rules and event mappings |
 | [Atomic Red Team Lab Verification](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Purple-Team-Detection-Validation-Atomic-Red-Team-Sigma-and-Wazuh) | Confirm detections with controlled simulations |
 | [Detection Engineering Labs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Detection-Engineering) | Engine-verified Suricata, Wazuh logtest, Sigma and YARA-X canary fixtures with CI evidence manifests |
+| [Incident Timeline Template](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Incident-Timeline-Template) | UTC event timeline, response actions log, root cause and after-action summary (NIST SP 800-61r3) |
+| [Evidence & Chain-Of-Custody Template](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Evidence-and-Chain-Of-Custody-Template) | Evidence inventory, hashes and contemporaneous custody transfers (NIST SP 800-86, SWGDE) |
+| [Detection Validation Report Template](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Detection-Validation-Report-Template) | Six-dimension observed/failed/not-tested scoring for detection tests |
 
 Scope collection and simulations before using any client environment.
 
@@ -314,6 +317,7 @@ We welcome contributions from SOC Analysts, Threat Hunters, and Incident Respond
 <div align="center">
 
 ## Related Files
+- [../Templates/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Report-Templates) - Report templates for incident timelines, chain of custody and detection validation, with filled examples
 - [log_agg.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Log-Aggregation-and-Visibility-Guide) - Log aggregation and SIEM feed configuration (the visibility prerequisite for all IR work)
 - [network_intrusion.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireless-Intrusion-and-Unauthorized-Network-Access) - Wireless intrusion / rogue AP / plant hack IR procedure (Scenario IR-NET-001)
 - [../Documentation/wireshark.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireshark-Advanced-Capture-and-Protocol-Reference) - Wireshark filters for the PCAP analysis referenced in network_intrusion.md

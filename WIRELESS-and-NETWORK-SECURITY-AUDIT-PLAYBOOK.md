@@ -751,6 +751,9 @@ For software and hardware vulnerabilities, use the client's required scoring pol
 - No immediate risk but worth noting
 - Best practice recommendations
 
+> [!NOTE]
+> The day counts above are this playbook's default reporting aid, not a universal deadline. NIST SP 800-115 and CISA SSVC set no day counts; record the remediation date agreed with the client and owner. The [report templates' limits note](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Report-Templates#-limits) explains how the templates apply these bands.
+
 ### 7.2 FINDING DOCUMENTATION TEMPLATE
 
 For Each Finding:
@@ -791,6 +794,10 @@ References:
 [CVE numbers, vendor advisories, industry standards]
 ```
 
+The validated fill-in version adds CVSS v4.0 nomenclature (CVSS-B/BT/BE/BTE), optional SSVC, CWE/CAPEC mapping and retest criteria; see the [filled finding example](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Example-Vulnerability-Finding-F-001).
+
+**Canonical reference:** [Vulnerability Finding Template](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Vulnerability-Finding-Template) — this section is a summary.
+
 ### 7.3 REPORT STRUCTURE
 
 #### Recommended Section Order:
@@ -824,6 +831,10 @@ References:
 - Network diagrams
 - Tool output samples and raw data (sanitized)
 - Glossary of terms
+
+Companion templates cover the [executive summary](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Executive-Summary-Template), [remediation tracker](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Remediation-Tracker-Template) and [retest and closure report](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Retest-and-Closure-Report-Template).
+
+**Canonical reference:** [Security Assessment Report Template](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Security-Assessment-Report-Template) — this section is a summary.
 
 ---
 

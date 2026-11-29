@@ -41,6 +41,10 @@ _Last reviewed: 2026-11-02 (documentation review; no issue tracker installed)_
 | Retest | New evidence, tester and result |
 | Data handling | Recipients, retention and legal hold |
 
+The [vulnerability finding](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Vulnerability-Finding-Template), [remediation tracker](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Remediation-Tracker-Template) and [retest and closure](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Retest-and-Closure-Report-Template) templates turn this schema into fill-in records checked by `tools/validate_report_templates.py`. This page stays the canonical case process; the templates hold the field-level report format.
+
+**Canonical reference:** [Report Templates](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Report-Templates) — this section is a summary.
+
 ## Integration guardrails
 
 Avoid automatically uploading raw scans, employee identities, network maps or incident evidence to a hosted service without an approved data processing agreement. For later automation use idempotent import keys based on engagement, asset and check ID; never equate a successful import with a verified flaw. Test retention and restoration before use.

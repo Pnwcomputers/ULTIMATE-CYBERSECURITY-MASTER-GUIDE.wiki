@@ -91,6 +91,10 @@ products and current permissions.
 | Exception | Justification, approval, compensating control, review date |
 | Validation | Tool run timestamp, evidence reference and retest outcome |
 
+The [cloud configuration assessment template](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cloud-Configuration-Assessment-Template) expands these fields into a fill-in report that keeps ScubaGear's Control ID, Requirement, Result and Criticality values and its ActionPlan.csv columns; its [example](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Example-Microsoft-365-Configuration-Assessment) uses real baseline controls with labelled, invented results.
+
+**Canonical reference:** [Cloud Configuration Assessment Template](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cloud-Configuration-Assessment-Template) — this section is a summary.
+
 Link issues to [DefectDojo/finding workflow](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Client-Assessment-Findings-DefectDojo-and-Retesting-Workflow)
 using only approved storage and processing arrangements for tenant-wide exports.
 Keep the client's data-handling requirements and authorization with the report.
