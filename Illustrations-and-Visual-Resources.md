@@ -17,6 +17,15 @@ This folder stores diagrams as shared assets. Embed them in the **topic guide wh
 | [Flipper firmware comparison](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Flipper-Zero-Firmware-and-App-Compatibility) | [Firmware migration checkpoints](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/flipper-firmware-migration.svg) | Backup, migration and recovery |
 | [Portable device SD data](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Portable-Device-SD-Card-Data-and-Resources) | [Portable device data paths](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/portable-device-data-paths.svg) | Local storage and export destinations |
 
+## Circuit Design Visuals
+
+| Diagram | Embedded guide & purpose |
+|---|---|
+| [Charge-while-running probe points](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/logger-power-path-probe-points.svg) | [Circuit Design](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Circuit-Design-and-Device-Engineering) shows where to read input, charger, battery and regulator voltages. |
+| [KiCad assembly file handoff](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/kicad-assembly-file-handoff.svg) | [Parts sourcing and assembly](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Circuit-Design-and-Device-Engineering#parts-sourcing-fabrication--assembly) connects fabrication and assembly exports with the placement preview. |
+| [Two-board logger placement](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/kicad-logger-board-partition.svg) | [KiCad two-board tutorial](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Circuit-Design-and-Device-Engineering#tutorial-3--split-the-logger-into-a-baseboard--a-front-panel) illustrates functional placement and a keyed interconnect. |
+| [Battery sense divider & ADC filter](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/adc-battery-sense.svg) | [Circuit Design](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Circuit-Design-and-Device-Engineering) shows voltage scaling, input filtering and ADC settling. |
+
 ## Algorithms & Cryptography Visual Guides
 
 These six original SVG diagrams use descriptive alternative text, avoid external fonts/scripts, and distinguish conceptual examples from validated product implementations.
