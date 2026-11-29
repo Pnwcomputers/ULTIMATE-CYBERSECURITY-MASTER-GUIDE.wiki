@@ -4,6 +4,8 @@ _Last reviewed: 2026-11-24 (source mapping; no rules deployed)_
 
 **Prerequisites:** [SIEM index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SIEM-Deployment-Guides) · [Endpoint visibility](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Endpoint-Visibility-Edr-Telemetry) · [Purple Team exercises](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Purple-Team-Detection-Validation-Atomic-Red-Team-Sigma-and-Wazuh).
 
+**Canonical reference:** [Detection Engineering Labs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Detection-Engineering) — the engine-verified home for reproducible detection fixtures. Its [Wazuh & Suricata canary lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wazuh-and-Suricata-Canary-Detection-Lab) runs Suricata, `wazuh-logtest`, sigma-cli and YARA-X on synthetic positive, negative, malformed and duplicate inputs in CI. This page keeps the upstream source mapping, the promotion workflow and the pass criteria.
+
 ## Sources by role
 
 | Project | Reference application |
@@ -38,6 +40,8 @@ _Last reviewed: 2026-11-24 (source mapping; no rules deployed)_
 | Missing field | Predictable failure, gap documented |
 | Sensor offline | Health alert or acknowledged loss of visibility |
 | Correlation | Correct timestamps, event identity and confidence |
+
+For a worked example of steps 4 and 5 with recorded engine output, see the [canary lab's observed CI evidence](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wazuh-and-Suricata-Canary-Detection-Lab#observed-ci-evidence). It covers synthetic inputs only, not ingestion, sensor health or correlation.
 
 ## PNWC sensor integration
 

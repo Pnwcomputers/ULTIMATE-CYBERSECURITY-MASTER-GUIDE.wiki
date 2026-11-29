@@ -50,6 +50,7 @@ Capture scope and evidence interpretation are separate from Wazuh detection rule
 | [PNWC WinPE Recovery & Triage](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/PNWC-WinPE-Offline-Recovery-and-Triage) | Offline Windows recovery after the live-evidence decision; source disks are not automatically write-protected |
 | [Sigma/Elastic/Wazuh Validation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Detection-Engineering-Sigma-Elastic-and-Wazuh) | Verify detection rules and event mappings |
 | [Atomic Red Team Lab Verification](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Purple-Team-Detection-Validation-Atomic-Red-Team-Sigma-and-Wazuh) | Confirm detections with controlled simulations |
+| [Detection Engineering Labs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Detection-Engineering) | Engine-verified Suricata, Wazuh logtest, Sigma and YARA-X canary fixtures with CI evidence manifests |
 
 Scope collection and simulations before using any client environment.
 
@@ -353,6 +354,20 @@ We welcome contributions from SOC Analysts, Threat Hunters, and Incident Respond
 
 - [📊 Log Aggregation &amp; Visibility Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Log-Aggregation-and-Visibility-Guide)
 - [📖 Wireless Intrusion &amp; Unauthorized Network Access](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireless-Intrusion-and-Unauthorized-Network-Access)
+
+### Detection Engineering
+
+- [🗃️ Alert-To-Case Correlation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Alert-To-Case-Correlation)
+- [🧪 Detection Engineering](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Detection-Engineering)
+- [🔁 Detection Rule Lifecycle](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Detection-Rule-Lifecycle)
+- [🧷 Detection Testing &amp; Fixtures](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Detection-Testing-and-Fixtures)
+- [🔄 Rule Conversion &amp; Field Mapping](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Rule-Conversion-and-Field-Mapping)
+- [📡 Telemetry Requirements &amp; Blind Spots](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Telemetry-Requirements-and-Blind-Spots)
+- [🎚️ Tuning &amp; False Positives](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tuning-and-False-Positives)
+
+### Detection Engineering / labs / wazuh suricata
+
+- [Wazuh &amp; Suricata Canary Detection Lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wazuh-and-Suricata-Canary-Detection-Lab)
 
 ### Digital Forensics
 
