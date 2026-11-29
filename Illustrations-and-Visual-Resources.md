@@ -1300,6 +1300,14 @@ Original conceptual workflow for using an upstream cybersecurity collection to f
 |---|---|
 | [Curated security collection evaluation](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/curated-security-collection-evaluation.svg) | [Curated GitHub security collections](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Curated-GitHub-cybersecurity-collections-source-map-and-integration-decisions) |
 
+## Identity Incident Response Visual
+
+Original conceptual response flow. Revocation behavior and delay vary by provider, service and credential type; the linked guide documents those limits.
+
+| Diagram | Embedded guide |
+|---|---|
+| [Identity token containment boundaries](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/identity-token-revocation-boundaries.svg) | [Token theft & session revocation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Token-Theft-and-Session-Revocation#-theft-patterns) |
+
 ---
 
 ## 📑 All Pages in Illustrations &amp; Visual Resources
