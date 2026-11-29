@@ -161,7 +161,9 @@ Step-by-step containment, eradication, and recovery guides.
 
 | Playbook | Scenario | Focus |
 |----------|----------|-------|
-| **Malware Outbreak** | Ransomware / Worms | Isolation, identification, and eradication steps. |
+| **[Malware Outbreak](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cybersecurity-Operational-Playbooks#playbook-2-ransomware-incident)** | Ransomware / Worms | Isolation, identification, and eradication steps. |
+| **[Incident Recovery & Ransomware Resilience](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Incident-Recovery-and-Ransomware-Resilience)** | Recovery After Destructive Events | Backup isolation, dependency order, identity & DNS recovery, clean rebuild, RPO/RTO, exercises and dated decision records. |
+| **[Backup & Restore Recovery Lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Backup-and-Restore-Recovery-Lab)** | Ransomware Resilience (CI lab) | Append-only backup, simulated destructive event, pre-event restore verified by SHA-256, `restic check --read-data`. |
 | **[Phishing Analysis](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SOP-Phishing-Email-Analysis)** | Malicious Emails | Header analysis, attachment detonation, URL scanning. |
 | **[Unauthorized Access](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Unauthorized-Access-Investigation-Playbook)** | Compromised Credentials | Investigating brute force and impossible travel alerts. |
 | **[Wireless Intrusion](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireless-Intrusion-and-Unauthorized-Network-Access)** | Rogue APs / Network Breaches | Investigating unauthorized access to local/private networks. |
@@ -320,6 +322,8 @@ We welcome contributions from SOC Analysts, Threat Hunters, and Incident Respond
 - [../Templates/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Report-Templates) - Report templates for incident timelines, chain of custody and detection validation, with filled examples
 - [log_agg.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Log-Aggregation-and-Visibility-Guide) - Log aggregation and SIEM feed configuration (the visibility prerequisite for all IR work)
 - [network_intrusion.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireless-Intrusion-and-Unauthorized-Network-Access) - Wireless intrusion / rogue AP / plant hack IR procedure (Scenario IR-NET-001)
+- [Recovery/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Incident-Recovery-and-Ransomware-Resilience) - Incident recovery and ransomware resilience guides (section hub for the recovery phase)
+- [Recovery/labs/backup-restore/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Backup-and-Restore-Recovery-Lab) - CI-verified restore test: restic with an append-only rest-server on synthetic files
 - [../Documentation/wireshark.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireshark-Advanced-Capture-and-Protocol-Reference) - Wireshark filters for the PCAP analysis referenced in network_intrusion.md
 - [../Documentation/bjorn_pi.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bjorn-An-Autonomous-Network-Service-Attacker-on-the-Raspberry-Pi) - Bjorn Pi is exactly the kind of "plant" device described in IR-NET-001
 - [../Homelab/](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Homelab) - Homelab lab setup where this IR infrastructure would be deployed and tested
@@ -436,6 +440,22 @@ We welcome contributions from SOC Analysts, Threat Hunters, and Incident Respond
 - [🧅 Security Onion: Turnkey Network Security Monitoring](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Security-Onion-Turnkey-Network-Security-Monitoring)
 - [🐷 Snort: Signature-Based IDS/IPS](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Snort-Signature-Based-IDS-IPS)
 - [Unified Network Visibility: Wazuh, Snort 3, nzyme, NetAlertX, Kismet &amp; Wireshark](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Unified-Network-Visibility-Wazuh-Snort-3-nzyme-NetAlertX-Kismet-and-Wireshark)
+
+### Recovery
+
+- [🧱 Backup Isolation &amp; Restore Testing](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Backup-Isolation-and-Restore-Testing)
+- [⚖️ Decision Records: Legal, Insurance &amp; Regulatory](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Decision-Records-Legal-Insurance-and-Regulatory)
+- [🧾 Destructive-Event Evidence Collection](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Destructive-Event-Evidence-Collection)
+- [🪪 Identity &amp; DNS Recovery](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Identity-and-DNS-Recovery)
+- [🔁 Incident Recovery &amp; Ransomware Resilience](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Incident-Recovery-and-Ransomware-Resilience)
+- [🧼 Known-Clean Rebuild](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Known-Clean-Rebuild)
+- [🕸️ Recovery Dependency Mapping](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Recovery-Dependency-Mapping)
+- [⏱️ RPO &amp; RTO Validation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/RPO-and-RTO-Validation)
+- [🎲 Tabletop &amp; Functional Recovery Exercises](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tabletop-and-Functional-Recovery-Exercises)
+
+### Recovery / labs / backup restore
+
+- [Backup &amp; Restore Recovery Lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Backup-and-Restore-Recovery-Lab)
 
 ### SIEM
 
