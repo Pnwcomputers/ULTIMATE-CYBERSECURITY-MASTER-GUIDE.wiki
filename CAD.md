@@ -30,7 +30,7 @@ A 3D printer on its own mostly prints other people's files. Pair it with the abi
 | ♻️ **Replace what you can't buy** | Discontinued or proprietary plastic parts, odd one-off brackets, spares for gear you depend on in the field. Keep the design file and you can print another one any time. |
 | 🛡️ **Protect your gear** | Fitted cases, bumpers, sleeves, screen guards, connector covers and antenna caps sized to *your* device, not a generic one. |
 | 🧷 **Mount & organize** | Brackets, rail and tripod adapters, desk and vehicle mounts, cable guides, pegboard and drawer inserts, labeled bit and SD-card holders. |
-| 🧰 **Make the tools you need** | Jigs and alignment fixtures, soldering and probe holders, test-clip guides, drill templates, gauges and spacers for repeatable work. |
+| 🧰 **Make the tools you need** | Jigs and alignment fixtures, soldering and probe holders, test-clip guides, drill templates, gauges and spacers for repeatable work, and moving fixtures such as [toggle clamps and button-press rigs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Mechanical-Movements-Gears-Ratchets-Cams-and-Linkages). |
 | 🚀 **Expand what a device can do** | Add-on pods for GPS, extra radios or batteries, SMA antenna mounts, cooling ducts, button extenders, and the kind of T-Embed + GPS cradle built in the [tutorial](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tutorial-T-Embed-CC1101-Sleeve-With-GT-U7-GPS-Pod). |
 | 💭 **Build your own ideas** | Go from a sketch on a napkin, born of inspiration or necessity, to a physical prototype the same day. Revise it in minutes and reprint. |
 
@@ -58,7 +58,9 @@ A 3D printer on its own mostly prints other people's files. Pair it with the abi
 | [Tutorial: T-Embed + GPS Cradle](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tutorial-T-Embed-CC1101-Sleeve-With-GT-U7-GPS-Pod) | Step-by-step build with SMA bulkhead, cable routing, PCB latches and snap lid |
 | [Design for 3D Printing](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Design-for-3D-Printing-Tolerances-Orientation-and-Snap-Fits) | Tolerances, orientation, snap-fit strain, inlays, materials, troubleshooting |
 | [Keyboard & Mouse Cheat Sheet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenSCAD-Keyboard-and-Mouse-Cheat-Sheet) | Printable one-page reference of the most-used OpenSCAD shortcuts |
+| [Mechanical Movements](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Mechanical-Movements-Gears-Ratchets-Cams-and-Linkages) | Gears, ratchets, Geneva indexing, cams, worms, linkages and toggles after Brown's 1868 catalog, with checked math |
 | [Example: GPS Cradle Source](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Example-T-Embed-CC1101-Sleeve-With-GT-U7-GPS-Pod) | Ready-to-render `.scad` files, parameter presets and `check.sh` |
+| [Example: Mechanical Movements Source](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Example-Mechanical-Movements-for-Security-Hardware) | Eight mechanism demos with a shared `lib/`, presets, `check.sh` and an independent math checker |
 
 ## Typical Projects
 
@@ -69,6 +71,10 @@ A 3D printer on its own mostly prints other people's files. Pair it with the abi
 | Screwless PCB or module carrier | [PCB ledges & snap latches](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tutorial-T-Embed-CC1101-Sleeve-With-GT-U7-GPS-Pod#step-10-pcb-ledges--snap-latches) |
 | Battery door, clip or other replacement part | [Fundamentals](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenSCAD-Fundamentals-Shapes-Transforms-and-Booleans) + [Tolerances & Fits](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Design-for-3D-Printing-Tolerances-Orientation-and-Snap-Fits#tolerances--fits) |
 | Cable exit, strain relief or routing channel | [Cable notch](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tutorial-T-Embed-CC1101-Sleeve-With-GT-U7-GPS-Pod#step-9-cable-entry-notch) + [cable mockups](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Mocking-Up-Hardware-and-Proving-It-Fits#cables--ribbons) |
+| Webcam privacy shutter or sliding cover | [Rack & pinion](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Mechanical-Movements-Gears-Ratchets-Cams-and-Linkages#rack--pinion-webcam-privacy-shutter) |
+| Indexing carousel, one-way spool or cam latch | [Geneva-style carousel](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Mechanical-Movements-Gears-Ratchets-Cams-and-Linkages#intermittent-indexing-geneva-style-carousel), [ratchet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Mechanical-Movements-Gears-Ratchets-Cams-and-Linkages#ratchet--pawl-one-way-seal-spool), [cam latch](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Mechanical-Movements-Gears-Ratchets-Cams-and-Linkages#cam--follower-enclosure-latch) |
+| Test fixture: button-press rig or pogo-pin clamp | [Crank-slider rig](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Mechanical-Movements-Gears-Ratchets-Cams-and-Linkages#crank-slider--scotch-yoke-button-press-rig), [toggle clamp](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Mechanical-Movements-Gears-Ratchets-Cams-and-Linkages#toggle-joint-pogo-pin-fixture-clamp) |
+| Antenna positioner axis that holds its angle | [Worm & worm-wheel](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Mechanical-Movements-Gears-Ratchets-Cams-and-Linkages#worm--worm-wheel-antenna-positioner-axis) |
 
 > [!NOTE]
 > Designs in this section are verified **in software** (they render, export and pass their clash tests and assertions). A design is only "print-verified" when a maintainer records the printer, material and result. Vendor dimensions are starting points; measure your own hardware.
@@ -89,6 +95,7 @@ A 3D printer on its own mostly prints other people's files. Pair it with the abi
 ### Open SCAD
 
 - [🖨️ Design for 3D Printing: Tolerances, Orientation &amp; Snap Fits](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Design-for-3D-Printing-Tolerances-Orientation-and-Snap-Fits)
+- [⚙️ Mechanical Movements: Gears, Ratchets, Cams &amp; Linkages](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Mechanical-Movements-Gears-Ratchets-Cams-and-Linkages)
 - [📐 Mocking Up Hardware &amp; Proving It Fits](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Mocking-Up-Hardware-and-Proving-It-Fits)
 - [🧩 OpenSCAD Functional Design &amp; Prototyping Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenSCAD-Functional-Design-and-Prototyping-Guide)
 - [🧱 OpenSCAD Fundamentals: Shapes, Transforms &amp; Booleans](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenSCAD-Fundamentals-Shapes-Transforms-and-Booleans)
@@ -99,6 +106,10 @@ A 3D printer on its own mostly prints other people's files. Pair it with the abi
 ### Open SCAD / examples / gps cradle
 
 - [🛰️ Example: T-Embed CC1101 Sleeve With GT-U7 GPS Pod](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Example-T-Embed-CC1101-Sleeve-With-GT-U7-GPS-Pod)
+
+### Open SCAD / examples / mechanical movements
+
+- [⚙️ Example: Mechanical Movements for Security Hardware](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Example-Mechanical-Movements-for-Security-Hardware)
 
 * * *
 

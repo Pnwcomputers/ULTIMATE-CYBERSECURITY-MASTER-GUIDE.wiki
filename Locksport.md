@@ -151,6 +151,8 @@ Two main types: **padlock dials** (consumer) and **safe locks** (high-security).
 - Dial controls rotation of cams through detent mechanisms
 - When all notches align, a fence drops, releasing the shackle
 
+See also: [Mechanical Movements](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Mechanical-Movements-Gears-Ratchets-Cams-and-Linkages) has printable, software-verified study models of generic cams, ratchets and indexing wheels for learning how these movements behave; they are not models of any lock.
+
 **Safe combination locks:**
 - Precision-machined; typically 3-wheel (100 positions each = 1,000,000 combinations)
 - Relocking mechanisms, anti-drill plates, anti-manipulation features in high-security models
@@ -1014,6 +1016,7 @@ Common at SSV (safe and vault) trade events and some locksport championships.
 - [bruce_firmware.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bruce-Firmware-A-Multi-Radio-Offensive-Platform-for-ESP32-Hardware) - Bruce firmware includes 125 kHz RFID and 13.56 MHz NFC cloning (electronic complement to physical locksport)
 - [evil_m5.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-M5Cardputer-and-Evil-M5Project) - Evil-M5 NFC/RFID features for badge cloning alongside physical access assessment
 - [../HardwareHacking/Chapter1.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Chapter-1-Threat-Modeling-for-Hardware-Security) - Hardware hacking fundamentals: physical layer access complements lock bypass in red-team engagements
+- [../CAD/OpenSCAD/07-mechanical-movements.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Mechanical-Movements-Gears-Ratchets-Cams-and-Linkages) - Parametric teaching models of generic cam, ratchet-and-pawl and intermittent-indexing movements (study models of the principles, not models of any lock and not bypass tools)
 
 ---
 

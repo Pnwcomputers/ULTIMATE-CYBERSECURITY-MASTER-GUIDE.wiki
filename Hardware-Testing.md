@@ -475,6 +475,7 @@ These hardware testing guides and scripts are provided for:
 - [Manjaro_Intel_TestBench.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Manjaro-Linux-Dedicated-Hardware-Testing-and-Benchmarking-PC-Intel-CPU) - Dedicated Intel test bench guide
 - [py/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/PNWC-Hardware-Testing-Scripts-Manjaro-Linux-Intel-CPU) - Python orchestration scripts for automated testing
 - [../Homelab/HomeLab_Setup.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Penetration-Testing-Home-Lab-Guide) - Homelab context for test bench
+- [../CAD/OpenSCAD/07-mechanical-movements.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Mechanical-Movements-Gears-Ratchets-Cams-and-Linkages) - Printable test fixtures: a crank-driven button-press rig and a toggle clamp for pogo-pin beds (software-verified models)
 
 ---
 

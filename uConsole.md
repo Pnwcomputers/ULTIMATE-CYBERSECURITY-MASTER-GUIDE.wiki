@@ -403,7 +403,7 @@ To contribute to the uConsole section:
 - [scripts/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/uConsole-Setup-Scripts) - Automated post-flash setup scripts for CM4 and CM5
 - [../SDR/sdr.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Software-Defined-Radio-SDR) - SDR fundamentals for the RTL-SDR built into the uConsole
 - [../Documentation/blackarch.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/BlackArch-Linux-Reference) - BlackArch repo for additional pentesting tools on the uConsole
-- [../CAD/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CAD) - CAD & 3D printing: design printed mounts, antenna brackets, port covers and carry accessories for the uConsole
+- [../CAD/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CAD) - CAD & 3D printing: design printed mounts, antenna brackets, port covers and carry accessories for the uConsole; [mechanical movements](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Mechanical-Movements-Gears-Ratchets-Cams-and-Linkages) for sliding covers, latches and antenna positioners
 
 ---
 
