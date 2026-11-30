@@ -457,6 +457,10 @@ We welcome contributions from SOC Analysts, Threat Hunters, and Incident Respond
 
 - [Backup &amp; Restore Recovery Lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Backup-and-Restore-Recovery-Lab)
 
+### Recovery / labs / dependency plan
+
+- [Recovery Dependency Plan Lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Recovery-Dependency-Plan-Lab)
+
 ### SIEM
 
 - [Detection Engineering: Sigma, Elastic and Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Detection-Engineering-Sigma-Elastic-and-Wazuh)

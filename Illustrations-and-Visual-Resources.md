@@ -1308,6 +1308,15 @@ Original conceptual response flow. Revocation behavior and delay vary by provide
 |---|---|
 | [Identity token containment boundaries](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/identity-token-revocation-boundaries.svg) | [Token theft & session revocation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Token-Theft-and-Session-Revocation#-theft-patterns) |
 
+## Recovery and Kubernetes Secret Delivery Visuals
+
+These conceptual diagrams make ordering and storage boundaries explicit. They do not depict a tested production environment.
+
+| Diagram | Embedded guide | Focus |
+|---|---|---|
+| [Recovery dependency-plan waves](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/recovery-dependency-plan-waves.svg) | [Recovery dependency mapping](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Recovery-Dependency-Mapping#-executable-dependency-plan-lab) | Dependency waves, functional/security acceptance gates and the distinction between planning estimates and measured RTO |
+| [Kubernetes external-secret delivery paths](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/kubernetes-external-secret-delivery-paths.svg) | [Workload identity & secrets](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Workload-Identity-and-Secrets#external-secret-stores) | ESO synchronization, direct CSI mounts, optional native-Secret sync, storage boundaries and reload behavior |
+
 ---
 
 ## 📑 All Pages in Illustrations &amp; Visual Resources
