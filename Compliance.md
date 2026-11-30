@@ -173,6 +173,7 @@ cross-framework crosswalks to accelerate this.
 ---
 
 ## Related Files
+- [Destiny Verify](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Software-Supply-Chain-Assessment-and-SBOM-Workflow#destiny-verify) - Optional artifact format and policy checks for SBOM, VEX, SLSA and OSCAL inputs
 - [frameworks.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Security-Control-Frameworks) - Security control frameworks
 - [regulations.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Data-Protection-Regulations) - Data-protection regulations
 - [pci-dss-scoping.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/PCI-DSS-4-0-1-Scoping-and-Segmentation-Field-Guide) - PCI DSS scope decisions and validation
