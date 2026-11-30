@@ -45,4 +45,4 @@ No scans, transmissions, or network actions were run against any host, and repos
 
 * * *
 
-📄 **Source:** [`REVIEW_2026-11-28.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/REVIEW_2026-11-28.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/REVIEW_2026-11-28.md) | ⬅️ [Back to Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference)
+📄 **Source:** [`Reports/REVIEW_2026-11-28.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/REVIEW_2026-11-28.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/Reports/REVIEW_2026-11-28.md) | ⬅️ [Back to Reports](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Reports)

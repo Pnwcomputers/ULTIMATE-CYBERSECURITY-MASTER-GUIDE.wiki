@@ -10,14 +10,12 @@ Every guide in **Master Guides &amp; Repository Reference**, one page each.
 - [Advanced Cybersecurity Techniques: Memory, Identity, Mobile, and Web Defense](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Advanced-Cybersecurity-Techniques-Memory-Identity-Mobile-and-Web-Defense)
 - [Cybersecurity Comprehensive Cliff Notes](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cybersecurity-Comprehensive-Cliff-Notes)
 - [ENHANCED CYBERSECURITY MASTER GUIDE](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ENHANCED-CYBERSECURITY-MASTER-GUIDE)
-- [Factual Accuracy Review — 2026-11-28](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Factual-Accuracy-Review-2026-11-28)
 - [FIRMWARE &amp; HARDWARE COMPATIBILITY CHART](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/FIRMWARE-and-HARDWARE-COMPATIBILITY-CHART)
 - [📖 Glossary](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Glossary)
 - [Legal and Responsible Use Notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice)
 - [SPECIALIZED TOPICS GUIDE](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SPECIALIZED-TOPICS-GUIDE)
 - [🛡️ Start Here - Your Complete Cybersecurity Guide Collection](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Start-Here-Your-Complete-Cybersecurity-Guide-Collection)
 - [The Ultimate Cybersecurity Master Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-Ultimate-Cybersecurity-Master-Guide)
-- [Whole Repository Review — 2026-11-19](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Whole-Repository-Review-2026-11-19)
 
 * * *
 
