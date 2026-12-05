@@ -14,7 +14,7 @@ Welcome to the official wiki of the **Ultimate Cybersecurity Master Guide** by P
 
 ## Introduction
 
-This wiki turns the repository into a browsable reference: **499 guides** across **33 topics**, each on its own page. Pages are rebuilt automatically from the `main` branch after a successful publish. The complete file catalog also links to repository records, downloads, scripts, and configuration files.
+This wiki turns the repository into a browsable reference: **506 guides** across **34 topics**, each on its own page. Pages are rebuilt automatically from the `main` branch after a successful publish. The complete file catalog also links to repository records, downloads, scripts, and configuration files.
 
 ---
 
@@ -102,6 +102,7 @@ This wiki turns the repository into a browsable reference: **499 guides** across
 | [Algorithms](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Algorithms) | 11 |
 | [CAD](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CAD) | 11 |
 | [Reports](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Reports) | 3 |
+| [Rust](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Rust) | 7 |
 
 ---
 

@@ -1317,6 +1317,16 @@ These conceptual diagrams make ordering and storage boundaries explicit. They do
 | [Recovery dependency-plan waves](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/recovery-dependency-plan-waves.svg) | [Recovery dependency mapping](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Recovery-Dependency-Mapping#-executable-dependency-plan-lab) | Dependency waves, functional/security acceptance gates and the distinction between planning estimates and measured RTO |
 | [Kubernetes external-secret delivery paths](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/kubernetes-external-secret-delivery-paths.svg) | [Workload identity & secrets](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Workload-Identity-and-Secrets#external-secret-stores) | ESO synchronization, direct CSI mounts, optional native-Secret sync, storage boundaries and reload behavior |
 
+## Rust Security Visual Guides
+
+These three original SVG diagrams support the [Rust For Cybersecurity](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Rust) section. They are conceptual summaries of the cited sources, not measurements; tool placement is illustrative.
+
+| Diagram | Embedded guide | Focus |
+|---|---|---|
+| [Rust security ecosystem map](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/rust-security-ecosystem-map.svg) | [Rust For Cybersecurity](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Rust) | Language guarantees, toolchain and crate ecosystem feeding defensive tools, platforms, assessment tools and adversary malware |
+| [Ownership & borrowing rules](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/rust-ownership-borrowing-rules.svg) | [Rust fundamentals](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Rust-Fundamentals-For-Security#ownership-borrowing--lifetimes) | Six compiler-enforced rules, the bug class each prevents, and what Rust does not prevent |
+| [Crate supply-chain controls](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/rust-crate-supply-chain-controls.svg) | [Cargo, crates & supply chain](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cargo-Crates-and-Supply-Chain-Security#supply-chain-controls) | Choose, pin, check, trust and ship stages, build-time code execution and real crates.io incidents |
+
 ---
 
 ## 📑 All Pages in Illustrations &amp; Visual Resources

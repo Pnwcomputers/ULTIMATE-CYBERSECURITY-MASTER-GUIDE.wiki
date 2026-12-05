@@ -31,6 +31,8 @@ Last reviewed: 2026-11-24
 
 **Byte-level foundations:** [Hexadecimal & Binary Data Analysis](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hexadecimal-and-Binary-Data-Analysis) · [ASCII, Unicode & Character Encoding](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ASCII-Unicode-and-Character-Encoding) · [Hex & ASCII Field Reference & Offline Labs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hex-and-ASCII-Field-Reference-and-Offline-Labs).
 
+**Rust-compiled samples:** [Rust malware & reverse engineering](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Rust-In-Security-Tooling-Platforms-and-Malware#rust-malware--reverse-engineering) covers the compiler and crate artifacts Rust binaries leave behind, a tested YARA-X heuristic, and Microsoft's RIFT tooling; the [entropy & header inspector lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hands-On-Rust-Security-Labs#lab-2-entropy--header-inspector) is a safe first-pass triage exercise.
+
 ## 🎯 Purpose
 
 Index and entry point for software reverse engineering (SRE) in this repository.

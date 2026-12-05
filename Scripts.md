@@ -13,6 +13,8 @@ requires a separate metadata parser. Use it on systems you are authorized to exa
 
 
 
+**Compiled, memory-safe tools:** for automation that parses untrusted files or must ship as a single binary, see [Rust For Cybersecurity](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Rust) and its tested [Rust security labs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hands-On-Rust-Security-Labs) (log triage, file triage, loopback listener audit, integrity manifests).
+
 **Documentation references:** [Curated technical docs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Curated-Technical-Documentation-and-Documentation-Authoring-Resources) links to GitHub Docs, Git tutorials, and Go by Example for script review and maintenance; prefer vendor docs for current syntax.
 
 **Secret and dependency checks:** [OpenSSF Scorecard, Gitleaks, Syft and OSV supply-chain workflow](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Software-Supply-Chain-Assessment-and-SBOM-Workflow) explains versioned inspection and evidence handling for the scripts collection; source code is not automatically safe because it is published.
