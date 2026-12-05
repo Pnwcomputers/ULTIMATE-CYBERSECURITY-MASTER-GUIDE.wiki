@@ -14,7 +14,7 @@ Welcome to the official wiki of the **Ultimate Cybersecurity Master Guide** by P
 
 ## Introduction
 
-This wiki turns the repository into a browsable reference: **498 guides** across **33 topics**, each on its own page. Pages are rebuilt automatically from the `main` branch after a successful publish. The complete file catalog also links to repository records, downloads, scripts, and configuration files.
+This wiki turns the repository into a browsable reference: **499 guides** across **33 topics**, each on its own page. Pages are rebuilt automatically from the `main` branch after a successful publish. The complete file catalog also links to repository records, downloads, scripts, and configuration files.
 
 ---
 
@@ -42,7 +42,7 @@ This wiki turns the repository into a browsable reference: **498 guides** across
 | [Master Guides &amp; Repository Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Master-Guides-and-Repository-Reference) | 10 |
 | [Case Studies](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Case-Studies) | 7 |
 | [Cryptography](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cryptography) | 16 |
-| [Homelab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Homelab) | 4 |
+| [Homelab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Homelab) | 5 |
 
 ## 🛡️ Defense & Investigations
 

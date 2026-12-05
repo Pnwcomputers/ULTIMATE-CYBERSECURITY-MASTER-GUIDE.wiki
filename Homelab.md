@@ -122,6 +122,7 @@ The routing, switching, and boundary protection of the lab.
 |-------------|------------|-------------|
 | **[PNWC Cyberdeck Public Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/PNWC-Cyberdeck)** | Portable Field Assessment | Hardware roles, segmented topology, staged procedures and evidence handling (private portal not included). |
 | **[Lab Setup & Maintenance](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Penetration-Testing-Home-Lab-Guide)** | Architecture | Core procedures for architecting, deploying, and maintaining homelab environments. |
+| **[Windows Security Workstation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Windows-Security-Workstation-Bare-Metal-and-VM-Toolkit)** | Bare Metal & VM Tooling | Which Windows security tools belong on the host and which belong in VMs, with winget installers for each half. |
 | **[Provisioning Workflows](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/tree/main/Homelab/workflows)** | Automation | Step-by-step guides for deployment workflows (Ansible/Terraform) and automation playbooks. |
 | **[Wireless Lab Security Assessment](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Comprehensive-Wireless-Lab-Security-Assessment-Master-Playbook)** | Authorized Testing | Master playbook with [RaspyJack Pi deployment & six labs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Comprehensive-Wireless-Lab-Security-Assessment-Master-Playbook#raspyjack--raspberry-pi-portable-assessment-workflow), network isolation and defensive validation. |
 | **Incident Response** | Blue Team | SOPs for log ingestion (ELK/Splunk) and artifact analysis within the lab environment. |
@@ -309,6 +310,7 @@ To contribute to the Homelab section:
 
 - [Penetration Testing Home Lab Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Penetration-Testing-Home-Lab-Guide)
 - [Proxmox IDS / Security Onion: confirm packet visibility](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Proxmox-IDS-Security-Onion-confirm-packet-visibility)
+- [🪟 Windows Security Workstation: Bare Metal &amp; VM Toolkit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Windows-Security-Workstation-Bare-Metal-and-VM-Toolkit)
 
 ### workflows
 
