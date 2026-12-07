@@ -17,10 +17,22 @@ This folder stores diagrams as shared assets. Embed them in the **topic guide wh
 | [Flipper firmware comparison](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Flipper-Zero-Firmware-and-App-Compatibility) | [Firmware migration checkpoints](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/flipper-firmware-migration.svg) | Backup, migration and recovery |
 | [Portable device SD data](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Portable-Device-SD-Card-Data-and-Resources) | [Portable device data paths](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/portable-device-data-paths.svg) | Local storage and export destinations |
 
+## Automation & Identity Telemetry Visuals
+
+| Diagram | Embedded guide |
+|---|---|
+| [CLI automation contract](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/cli-automation-contract.svg) | [CLI Programming & Automation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CLI-Programming-and-Automation): make the interface between tools explicit. |
+| [Identity telemetry coverage and readback](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/identity-logs-coverage-readback.svg) | [Identity Log Sources](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Identity-Log-Sources): distinguish collection configuration from verified delivery. |
+| [Windows host and guest tool placement](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/windows-workstation-tool-placement.svg) | [Windows Security Workstation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Windows-Security-Workstation-Bare-Metal-and-VM-Toolkit): distinguish host tools, guest isolation and controlled exports. |
+
 ## Cable & Drive Assessment Visuals
 
 | Diagram | Embedded guide |
 |---|---|
+| [Media selection](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/cable-media-selection.svg) | [Cable Selection & Signal Integrity](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cable-Selection-Signal-Loss-and-Run-Lengths) |
+| [Ethernet permanent link and channel](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/cable-ethernet-channel.svg) | [Cable Selection & Signal Integrity](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cable-Selection-Signal-Loss-and-Run-Lengths) |
+| [Optical loss budget](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/cable-optical-budget.svg) | [Cable Selection & Signal Integrity](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cable-Selection-Signal-Loss-and-Run-Lengths) |
+| [RF connector identification](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/cable-rf-connectors.svg) | [Cable Selection & Signal Integrity](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cable-Selection-Signal-Loss-and-Run-Lengths) |
 | [USB cable and blocker data paths](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/usb-blocker-data-paths.svg) | [Wiring and data cables](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Circuit-Design-and-Device-Engineering#wiring-network-connectors--data-cables) |
 | [Drive acquisition decision paths](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/drive-assessment-paths.svg) | [Drive Assessment & Forensic Write Blocking](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Drive-Assessment-and-Forensic-Write-Blocking) |
 
@@ -1306,7 +1318,7 @@ Original conceptual response flow. Revocation behavior and delay vary by provide
 
 | Diagram | Embedded guide |
 |---|---|
-| [Identity token containment boundaries](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/identity-token-revocation-boundaries.svg) | [Token theft & session revocation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Token-Theft-and-Session-Revocation#-theft-patterns) |
+| [Identity token containment boundaries](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/identity-token-revocation-boundaries.svg) | [Token theft & session revocation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Token-Theft-and-Session-Revocation#theft-patterns) |
 
 ## Recovery and Kubernetes Secret Delivery Visuals
 

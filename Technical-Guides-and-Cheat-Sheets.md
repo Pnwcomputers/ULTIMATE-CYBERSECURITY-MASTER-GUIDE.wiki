@@ -32,6 +32,8 @@
 
 **November 11, 2026 source audits:** [Complete 167-Cell Disposition](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Documentation/MARKDOWN-EMPTY-CELL-REVIEW-2026-11-11.md) (with [machine-readable manifest](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Documentation/MARKDOWN-EMPTY-CELL-REVIEW-2026-11-11.json)) distinguishes corrected missing table headings from intentionally empty case/measurement templates. [External Link Sweep](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Documentation/EXTERNAL-LINK-AUDIT-2026-11-11.md) and [full 205-outcome JSON](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Documentation/EXTERNAL-LINK-AUDIT-2026-11-11.json) identify concrete 404 repairs separately from 403/429/timeout uncertainties. The [December 3 recheck](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/External-Link-Recheck-December-3-2026) replaces the dead links from the November 30 weekly sweep and confirms that its GitHub 503s were throttling. [Audit queue dispositions](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Documentation/AUDIT-QUEUE-DISPOSITIONS.json) record the line-level review decisions the monthly audit queue now honors.
 
+**Navigation and illustrations:** [Guide Navigation & Visual Expansion](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Guide-Navigation-and-Visual-Expansion) records the link and image census, the highest-value gaps, and the checks for future additions.
+
 **Repository-wide quality review:** [Verification & Content Completeness Protocol](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Documentation/REPOSITORY-VERIFICATION-PROTOCOL.md) covers source provenance, technical claims, testable examples, placeholders, external links, confidence levels, and evidence retention. [Maintenance, Workers & Automation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Documentation/REPOSITORY-MAINTENANCE-OPERATIONS.md) covers the CI jobs, local setup, scheduled triage, source-control protections and task lifecycle.
 
 ## Expanded Device & Firmware Coverage
@@ -137,6 +139,7 @@ This directory contains comprehensive technical documentation, operational proce
 | [Passive Bluetooth Scanning & Sniffing](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Passive-Bluetooth-and-BLE-Scanning-Packet-Sniffing-and-Privacy) | Passive/active BLE, `bluetoothctl`, `btmon`, raw sniffers, privacy and address rotation | Protocol guide |
 | [SBC, Firmware & Radio Add-Ons](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SBCs-Portable-Security-Devices-Firmware-and-Radio-Add-On-Compatibility) | Raspberry Pi, uConsole, ESP32/Flipper, USB Wi-Fi/BLE, CC1101, PN532, nRF24, GPS & Pi HATs | Compatibility matrix |
 | [LAN TAPs & Network Visibility](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/LAN-TAPs-Passive-and-Active-Network-Taps-SPAN-and-Packet-Visibility) | Great Scott Throwing Star, copper/fiber TAP, 1G+ active, SPAN, breakout and IDS | Network guide |
+| [Cable Selection & Signal Integrity](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cable-Selection-Signal-Loss-and-Run-Lengths) | Ethernet and fiber/SFP, AV, RF connectors, channel length and loss | Physical-layer guide |
 
 ### Defensive Wireless, DNS, MITM & Segmentation Playbooks
 
@@ -193,6 +196,7 @@ This directory contains comprehensive technical documentation, operational proce
 ### Programming & Scripting
 | File | Description | Size/Type |
 | :--- | :--- | :--- |
+| [CLI Programming & Automation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CLI-Programming-and-Automation) | Runnable local examples, language selection, shell interop and reusable templates | Learning path |
 | [python.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Python-Pen-Testing-Cheat-Sheet) | Python programming reference for security applications | Reference |
 | **[curated-technical-docs.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Curated-Technical-Documentation-and-Documentation-Authoring-Resources)** | Select links from Beautiful Docs for software, security labs, writing and documentation tooling | Curated links |
 | [arduinoIDE.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Arduino-IDE-Multi-Platform-Setup-Guide) | Arduino IDE general setup & configuration guide | Guide |
@@ -409,6 +413,7 @@ These are scoped coverage gaps, not nonexistent documents or promises of complet
 ### Guides &amp; Reference · G–M
 
 - [GhostESP Revival: Setup &amp; Wireless Observation Lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/GhostESP-Revival-Setup-and-Wireless-Observation-Lab)
+- [Guide Navigation &amp; Visual Expansion](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Guide-Navigation-and-Visual-Expansion)
 - [Hashcat: Offline Password Auditing &amp; Recovery](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hashcat-Offline-Password-Auditing-and-Recovery)
 - [HCXTools &amp; Hashcat Cheat Sheet ⚡](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HCXTools-and-Hashcat-Cheat-Sheet)
 - [Lab, SIEM/EDR &amp; Hardware Verification Matrix](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Lab-SIEM-EDR-and-Hardware-Verification-Matrix)

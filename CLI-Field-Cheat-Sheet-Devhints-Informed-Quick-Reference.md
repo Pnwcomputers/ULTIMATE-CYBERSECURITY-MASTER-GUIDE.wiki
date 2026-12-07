@@ -8,6 +8,7 @@ authorized IT administration, security assessments and incident-response labs.
 [Cheat sheet index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Documentation/CHEATSHEET-REFERENCE-AUDIT-2026-10-31.md) ·
 [Linux](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Linux-Command-Cheat-Sheet-and-Reference-Debian-Based) ·
 [Bash scripting](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bash-Scripting-Cheat-Sheet) ·
+[Runnable CLI programs and templates](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CLI-Programming-and-Automation) ·
 [Container security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Container-Security) ·
 [Repository home](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home)
 

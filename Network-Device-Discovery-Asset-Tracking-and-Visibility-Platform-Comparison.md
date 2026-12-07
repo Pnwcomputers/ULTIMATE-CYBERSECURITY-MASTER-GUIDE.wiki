@@ -101,6 +101,8 @@ Recommended minimal event fields: `source`, `timestamp_utc`, `site`, `vlan`, `ob
 
 See [Wireshark Defensive Investigations](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireshark-Defensive-Investigations-Wireless-MITM-DNS-VLANs-and-TAPs), [LAN TAPs & SPAN](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/LAN-TAPs-Passive-and-Active-Network-Taps-SPAN-and-Packet-Visibility), and [VLAN/DMZ/ACL Segmentation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-DMZs-VLANs-ACLs-802-1Q-Tagging-Port-Mirroring-and-Segmentation).
 
+If observations vanish at a physical link, verify the link medium, rated reach and transceiver match before attributing missing data to the discovery tool. See [Cable Selection & Signal Integrity](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cable-Selection-Signal-Loss-and-Run-Lengths).
+
 ## Implementation Acceptance Checklist
 
 1. Inventory network gateways, L2 VLANs, IP prefixes, DHCP authorities, controllers and management zones.

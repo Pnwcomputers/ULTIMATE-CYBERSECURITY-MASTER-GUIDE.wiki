@@ -66,6 +66,8 @@ Printable one-page references for intake, triage and client hand-off. They summa
 
 ### Charging & Power Diagnostics
 
+For cable markings, USB-C power and data capability, and loss across longer copper, fiber, or RF paths, see [Cable Selection & Signal Integrity](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cable-Selection-Signal-Loss-and-Run-Lengths).
+
 ![Charging diagnostics and power reference: USB and mobile charging standards, laptop USB-C and DC barrel voltages and wattages, and meter readings mapped to probable faults](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/charging-diagnostics-power-reference.jpg)
 
 *Typical voltage, current and wattage ranges for USB-PD, Qualcomm QC and common laptop barrel adapters, plus USB-meter readings mapped to likely faults. Values are typical ranges, not a specification: always match the adapter rating printed on the device or its label, and use a current-limited supply for any powered test.*

@@ -25,6 +25,8 @@
 
 ## Dedicated Firmware Labs
 
+Before choosing a receiver or antenna, compare [RF cable, connector and loss considerations](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cable-Selection-Signal-Loss-and-Run-Lengths) with the [NanoVNA cable measurement guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/nanovna-06-Cables-Filters-and-Other-Measurements). A connector that fits does not establish impedance or band compatibility.
+
 | Resource | Role & Compatibility Boundary |
 |---|---|
 | [Evil Crow RF V2](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Evil-Crow-RF-V2-Firmware-Setup-and-Receiver-Validation) | Matched firmware/web assets and narrowband receiver validation. |

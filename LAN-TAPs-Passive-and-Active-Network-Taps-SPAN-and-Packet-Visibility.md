@@ -2,7 +2,7 @@
 
 **Related reading:** [VLAN and segment boundaries](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-DMZs-VLANs-ACLs-802-1Q-Tagging-Port-Mirroring-and-Segmentation)
 
-Use the [Wiring, Network Connectors & Data Cables guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Circuit-Design-and-Device-Engineering#wiring-network-connectors--data-cables) to verify copper category, optical media and polarity before selecting a TAP.
+Use the [Wiring, Network Connectors & Data Cables guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Circuit-Design-and-Device-Engineering#wiring-network-connectors--data-cables) to verify copper category, optical media and polarity before selecting a TAP. Use [Cable Selection & Signal Integrity](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cable-Selection-Signal-Loss-and-Run-Lengths) to check whether the live optical link has enough margin for the splitter before scheduling an insertion.
 
 _Reviewed: 2026-11-24. Product claims were checked against manufacturer documentation; no Ethernet link or throughput was physically tested._
 

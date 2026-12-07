@@ -117,6 +117,8 @@ These areas overlap. Use this section for the data pipeline foundations and the 
 
 ## 🚀 Start Here: Choose Your Entry Point
 
+**Building your first command-line tool?** Start with [CLI Programming & Automation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CLI-Programming-and-Automation) for runnable local examples, language choices, and reusable patterns. Use the [repository script inventory](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Scripts) to find existing tools.
+
 Choose an entry point based on the work you need to do.
 
 | If you want to… | Start with | Why |
@@ -470,6 +472,14 @@ From the repository root, run `python3 -B tools/run_data_labs.py` (or `py -3 -B 
 ### Guides &amp; Reference
 
 - [🛡️ Secure Data Pipelines &amp; Security Automation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Secure-Data-Pipelines-and-Security-Automation)
+
+### CLI Programming
+
+- [Choose a CLI language and make tools interoperate](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Choose-a-CLI-language-and-make-tools-interoperate)
+- [💻 CLI Programming &amp; Automation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CLI-Programming-and-Automation)
+- [CLI recipes and reusable templates](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CLI-recipes-and-reusable-templates)
+- [Existing scripts and programs by purpose and language](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Existing-scripts-and-programs-by-purpose-and-language)
+- [Worked labs: local inventory, backup review and saved HTML](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Worked-labs-local-inventory-backup-review-and-saved-HTML)
 
 ### Phase1
 

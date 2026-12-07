@@ -25,7 +25,7 @@
 
 Start with the [Circuit Design guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Circuit-Design-and-Device-Engineering) to build a low-voltage embedded board. It covers power, charging, USB-C data and PD, display and storage interfaces, programming, PCB tools and first-board testing.
 
-See [Wiring, Network Connectors & Data Cables](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Circuit-Design-and-Device-Engineering#wiring-network-connectors--data-cables) for copper and fiber links, USB-C and Thunderbolt, bench harnesses, and data and write blockers.
+See [Wiring, Network Connectors & Data Cables](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Circuit-Design-and-Device-Engineering#wiring-network-connectors--data-cables) for copper and fiber links, USB-C and Thunderbolt, bench harnesses, and data and write blockers. The dedicated [Cable Selection & Signal Integrity guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cable-Selection-Signal-Loss-and-Run-Lengths) covers reach, attenuation, AV and RF connectors, and verification by installation type.
 
 ## Expanded Device & Firmware Coverage
 
@@ -578,6 +578,7 @@ Reviewed: November 2026
 
 ### Circuit Design
 
+- [Cable Selection, Signal Loss &amp; Run Lengths](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cable-Selection-Signal-Loss-and-Run-Lengths)
 - [Circuit Design &amp; Device Engineering](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Circuit-Design-and-Device-Engineering)
 
 * * *
