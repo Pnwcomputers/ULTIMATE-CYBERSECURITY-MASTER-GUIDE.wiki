@@ -9,6 +9,7 @@ requires a separate metadata parser. Use it on systems you are authorized to exa
 
 # 💻 Security Scripts & Tools
 
+**Find by purpose and language:** the generated [Script & Program Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Script-and-Program-Index) lists all scripts with retired/historical status. [Programming Hub](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Programming) has tested programs, recipes and templates.
 **Learn before you reuse:** [CLI Programming & Automation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CLI-Programming-and-Automation) explains tool selection, cross-language inputs and outputs, and complete offline practice programs.
 **Legacy script collection:** [Cypherpunk toolkit review](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cypherpunk-Symposium-security-pentesting-toolkit-curated-integration) provides safe source attribution and Python 2 → Python 3 modernization cautions. It does not add third-party executables or payloads.
 

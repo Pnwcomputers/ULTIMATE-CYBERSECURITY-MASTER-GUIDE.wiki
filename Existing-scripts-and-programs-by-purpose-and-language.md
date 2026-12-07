@@ -2,7 +2,7 @@
 
 [CLI Programming](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CLI-Programming-and-Automation) · [Script collection](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Scripts) · [Tool pinning policy](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tool-pinning-policy)
 
-This is a reader's map, not a blanket runtime or safety endorsement. Existing entries are indexed by purpose and point straight to their code or lab instructions. Some run only on certain platforms, and some historic entries are retired. New examples are local-only and covered by [verification](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Worked-labs-local-inventory-backup-review-and-saved-HTML#verify-the-examples).
+For every script in the repository grouped by purpose and language, see the generated [Script & Program Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Script-and-Program-Index). This is a reader's map, not a blanket runtime or safety endorsement. Existing entries are indexed by purpose and point straight to their code or lab instructions. Some run only on certain platforms, and some historic entries are retired. New examples are local-only and covered by [verification](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Worked-labs-local-inventory-backup-review-and-saved-HTML#verify-the-examples).
 
 | Purpose | Language | Start here | Notes |
 |---|---|---|---|

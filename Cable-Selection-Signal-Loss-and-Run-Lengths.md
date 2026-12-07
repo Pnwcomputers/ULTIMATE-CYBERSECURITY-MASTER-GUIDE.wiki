@@ -2,7 +2,7 @@
 
 Use this guide when planning a new cable run or troubleshooting a link that works on the bench but fails in the wall, rack or field. Identify the **signal**, **connector at each end**, **performance required**, **installed length**, **power needs** and **environment** first. A cable that clicks into place may carry the wrong signal, lack required power conductors or fail at the target speed.
 
-[Back to Circuit Design](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Circuit-Design-and-Device-Engineering#wiring-network-connectors--data-cables) · [LAN TAPs and packet visibility](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/LAN-TAPs-Passive-and-Active-Network-Taps-SPAN-and-Packet-Visibility) · [NanoVNA bench guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/NanoVNA-Vector-Network-Analysis-Antennas-Feedlines-and-RF-Measurement)
+[Back to Circuit Design](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Circuit-Design-and-Device-Engineering#wiring-network-connectors--data-cables) · [Cabling deep reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cabling) · [LAN TAPs and packet visibility](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/LAN-TAPs-Passive-and-Active-Network-Taps-SPAN-and-Packet-Visibility) · [NanoVNA bench guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/NanoVNA-Vector-Network-Analysis-Antennas-Feedlines-and-RF-Measurement)
 
 ## 1. Choose the link before the cable
 
