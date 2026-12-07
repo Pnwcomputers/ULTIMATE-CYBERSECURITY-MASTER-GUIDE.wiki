@@ -21,6 +21,7 @@ This section teaches programming the way a working IT and security technician us
 
 | Goal | Recommended Route |
 |---|---|
+| Learn the structure every language shares (layout, variables, functions, errors, naming) | [Common Traits Across Languages](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Common-Traits-Structure-Building-Blocks-and-Design-Principles-Shared-Across-Languages-and) |
 | Decide which language to learn or use next | [Languages Compared](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Languages-Compared-Importance-Abilities-and-Where-Each-One-Fits) |
 | Make Bash, PowerShell, Python and Go work together | [Combining Languages](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Combining-Languages-Patterns-Compatibility-and-Pitfalls) |
 | See how each language is used for defense, testing, operations and record keeping | [Security & Operations Uses](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Security-and-Operations-Uses-Defense-Testing-Operations-and-Record-Keeping) |
@@ -61,12 +62,13 @@ python3 -m unittest discover -s Programming/programs -p 'test_*.py' -v
 
 ## Learning Path
 
-1. **Pick one glue language and one "real" language.** For most technicians that is Bash *or* PowerShell (whichever matches the machines you touch most) plus Python. See [Languages Compared](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Languages-Compared-Importance-Abilities-and-Where-Each-One-Fits#which-two-languages-first).
-2. **Read one complete program end to end** before writing your own: [auth_log_triage.py](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Complete-Programs-Explained-Function-By-Function#ssh-authentication-log-triage) is the best first read.
-3. **Copy a template**, change one thing, run it with `--help`, then with a dry run.
-4. **Learn the contract between tools:** JSON on stdout, messages on stderr, a meaningful exit code. See [Combining Languages](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Combining-Languages-Patterns-Compatibility-and-Pitfalls).
-5. **Add a test with a fixture** for each bug you fix. The tests in [`test_programs.py`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Programming/programs/test_programs.py) show the pattern.
-6. **Graduate to compiled tools** when you need a single binary or strict memory safety: [port_policy_check](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Complete-Programs-Explained-Function-By-Function#tcp-port-policy-check-go), then the [Rust labs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hands-On-Rust-Security-Labs).
+1. **Learn the shared skeleton first.** Every language in this section uses the same layout (header, imports, constants, functions, entry point, exit status); see [Common Traits](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Common-Traits-Structure-Building-Blocks-and-Design-Principles-Shared-Across-Languages-and).
+2. **Pick one glue language and one "real" language.** For most technicians that is Bash *or* PowerShell (whichever matches the machines you touch most) plus Python. See [Languages Compared](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Languages-Compared-Importance-Abilities-and-Where-Each-One-Fits#which-two-languages-first).
+3. **Read one complete program end to end** before writing your own: [auth_log_triage.py](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Complete-Programs-Explained-Function-By-Function#ssh-authentication-log-triage) is the best first read.
+4. **Copy a template**, change one thing, run it with `--help`, then with a dry run.
+5. **Learn the contract between tools:** JSON on stdout, messages on stderr, a meaningful exit code. See [Combining Languages](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Combining-Languages-Patterns-Compatibility-and-Pitfalls).
+6. **Add a test with a fixture** for each bug you fix. The tests in [`test_programs.py`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Programming/programs/test_programs.py) show the pattern.
+7. **Graduate to compiled tools** when you need a single binary or strict memory safety: [port_policy_check](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Complete-Programs-Explained-Function-By-Function#tcp-port-policy-check-go), then the [Rust labs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hands-On-Rust-Security-Labs).
 
 ## Rules Every Program Here Follows
 
@@ -100,6 +102,7 @@ python3 -m unittest discover -s Programming/programs -p 'test_*.py' -v
 
 - [Code Recipes: Common Tasks In Python, Bash, PowerShell &amp; Go](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Code-Recipes-Common-Tasks-In-Python-Bash-PowerShell-and-Go)
 - [Combining Languages: Patterns, Compatibility &amp; Pitfalls](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Combining-Languages-Patterns-Compatibility-and-Pitfalls)
+- [Common Traits: Structure, Building Blocks &amp; Design Principles Shared Across Languages &amp; Disciplines](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Common-Traits-Structure-Building-Blocks-and-Design-Principles-Shared-Across-Languages-and)
 - [Complete Programs, Explained Function By Function](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Complete-Programs-Explained-Function-By-Function)
 - [Languages Compared: Importance, Abilities &amp; Where Each One Fits](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Languages-Compared-Importance-Abilities-and-Where-Each-One-Fits)
 - [Script &amp; Program Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Script-and-Program-Index)

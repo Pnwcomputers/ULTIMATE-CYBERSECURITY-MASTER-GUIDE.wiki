@@ -34,7 +34,7 @@ Before starting a story or assignment, ask:
 
 1. Whose physical safety, liberty, livelihood or reputation could be affected?
 2. Which identities, devices, location data, photos, metadata, cloud accounts, logs and colleagues can connect a source to the reporting?
-3. Who could demand, seize, steal, image or remotely access the data? What is their technical and legal power?
+3. Who could demand, seize, steal, image or remotely access the data? What is their technical and legal power? (For providers in Five Eyes countries, see [Five, Nine & Fourteen Eyes](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Five-Nine-and-Fourteen-Eyes-Intelligence-Sharing-Alliances-Explained#laws-worth-knowing-in-five-eyes-countries).)
 4. Can information be **collected less often**, **stored for less time**, **pseudonymized**, or **kept out of the journalist's personal device**?
 5. What must be preserved for journalism, legal, evidentiary, contractual or regulatory reasons?
 6. Who has authority to approve access, retention, transfer, destruction and emergency response?
@@ -97,6 +97,7 @@ Protecting journalism and sources is an important purpose, but this guide **does
 - [OPSEC fundamentals](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Operations-Security-OPSEC)
 - [Tails portable workstation guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tails-OS-USB-Operating-System-Setup-Guide)
 - [Whonix/Kicksecure](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Whonix-Kicksecure-Encrypted-Operating-System-Setup-Guide)
+- [Five, Nine & Fourteen Eyes](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Five-Nine-and-Fourteen-Eyes-Intelligence-Sharing-Alliances-Explained): which intelligence alliances and lawful-access laws may reach a provider
 - [Encrypted storage and backups](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Encrypted-Drives-Removable-Storage-and-Key-Protection)
 - [FIDO2 security keys and passkeys](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hardware-Security-Keys-FIDO2-Passkeys-and-Certification-Levels)
 

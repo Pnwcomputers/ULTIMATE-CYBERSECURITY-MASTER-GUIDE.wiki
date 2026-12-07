@@ -15,6 +15,8 @@ Copy a template instead of starting from an empty file. Each one already does th
 
 ## What Every Template Gives You
 
+Each template follows the cross-language layout described in [Common Traits](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Common-Traits-Structure-Building-Blocks-and-Design-Principles-Shared-Across-Languages-and): header, imports and settings, constants, functions, entry point, exit status.
+
 | Feature | Bash | Python | PowerShell | Go |
 |---|---|---|---|---|
 | Help text | `usage()` + `-h` | `argparse` | Comment-based help (`Get-Help .\X.ps1 -Full`) | `flag.Usage` |

@@ -117,6 +117,7 @@ This directory covers **operational security for authorized security work and pr
 | **[Encrypted USB Drives and Removable Storage](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Encrypted-Drives-Removable-Storage-and-Key-Protection)** | Choose vetted encrypted storage, back up and validate recovery. | BitLocker, LUKS, VeraCrypt, hardware drives, PhantomDrive research limits, and client evidence handling. |
 | **[Hardware Security Keys and Passkeys](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hardware-Security-Keys-FIDO2-Passkeys-and-Certification-Levels)** | Protect accounts used in portable field workflows. | FIDO2, SoloKeys, device-bound/synced passkeys, token custody and recovery. |
 | **[press-freedom/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Press-Freedom-Journalist-Safety-Source-Protection-and-Digital-Security)** | Protect journalists, newsrooms and confidential sources. | [Computers/phones/networks](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Journalist-Device-Mobile-Account-and-Network-Protection), [retention/disposal](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Press-and-Source-Data-Retention-Minimization-Backups-and-Lawful-Disposal), and [duress/seizure response](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Duress-Detention-Device-Seizure-and-Emergency-Digital-Safety-Plan). |
+| **[five-nine-fourteen-eyes.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Five-Nine-and-Fourteen-Eyes-Intelligence-Sharing-Alliances-Explained)** | What the Five, Nine and Fourteen Eyes intelligence alliances are, who belongs, what they do and how they are overseen. | UKUSA history, member agencies, SSEUR/SSPAC, FIORC oversight, myths vs facts, UK/Australia/US lawful-access laws, provider-choice guidance. |
 | **[anonymity-layering.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Anonymity-Layering-for-OSINT-and-Active-Engagements)** | Choose network routes and compartments by task and threat model; VPN use is optional. | Threat-model-driven layering, self-owned VPS exits, paid residential proxy workflows, proxychains-ng leak prevention. |
 
 | **[Proxy types and Froxy research](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Proxy-Types-DNS-Leaks-and-Froxy-Research-Reference)** | Understand HTTP/HTTPS/SOCKS, DNS leaks and free-list discovery risks. | Lab-only Froxy library review; why untrusted proxies are inappropriate for client evidence and source protection. |
@@ -242,7 +243,7 @@ Architecture and retention details: [Whonix design](https://www.whonix.org/wiki/
 
 **A VPN is optional.** Use one only when your threat model or organizational policy identifies a specific benefit and accounts for the provider, routing, and failure risks. A VPN does not inherently improve Tor anonymity; the Tor Project generally does not recommend combining VPN and Tor except for advanced users who understand the configuration and tradeoffs. [^tor-vpn]
 
-A correctly configured full-tunnel VPN encrypts traffic between the device and the VPN endpoint and reduces direct exposure to the local network and ISP. The provider becomes another party you must trust. Continue using HTTPS, supported updates, endpoint protections, and identity separation.
+A correctly configured full-tunnel VPN encrypts traffic between the device and the VPN endpoint and reduces direct exposure to the local network and ISP. The provider becomes another party you must trust. Judge that trust on logging, ownership, audits and the laws that can compel the provider, not on alliance labels alone; see [Five, Nine & Fourteen Eyes](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Five-Nine-and-Fourteen-Eyes-Intelligence-Sharing-Alliances-Explained). Continue using HTTPS, supported updates, endpoint protections, and identity separation.
 
 | Environment | Recommended Approach | Important Qualification |
 |-------------|----------------------|-------------------------|
@@ -462,6 +463,7 @@ Avoid guarantees such as “untraceable,” “zero leaks,” or “leaves no ev
 - [Whonix + Kicksecure USB Setup Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Whonix-Kicksecure-Encrypted-Operating-System-Setup-Guide)
 - [Tails USB Setup Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tails-OS-USB-Operating-System-Setup-Guide)
 - [Anonymity Layering for OSINT & Active Engagements](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Anonymity-Layering-for-OSINT-and-Active-Engagements)
+- [Five, Nine & Fourteen Eyes: Intelligence-Sharing Alliances](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Five-Nine-and-Fourteen-Eyes-Intelligence-Sharing-Alliances-Explained)
 - [Tradecraft](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tradecraft)
 - [Master Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home)
 
@@ -536,6 +538,7 @@ _Whonix/Tails comparison reviewed: 2026-09-30. Off-grid project references check
 
 - [Anonymity Layering for OSINT &amp; Active Engagements](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Anonymity-Layering-for-OSINT-and-Active-Engagements)
 - [Cybersecurity OPSEC Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cybersecurity-OPSEC-Guide)
+- [Five, Nine &amp; Fourteen Eyes: Intelligence-Sharing Alliances Explained](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Five-Nine-and-Fourteen-Eyes-Intelligence-Sharing-Alliances-Explained)
 - [Proxy Types, DNS Leaks and Froxy Research Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Proxy-Types-DNS-Leaks-and-Froxy-Research-Reference)
 - [🔒 Tails OS: USB Operating System Setup Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tails-OS-USB-Operating-System-Setup-Guide)
 - [🔒 Whonix + Kicksecure: Encrypted Operating System Setup Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Whonix-Kicksecure-Encrypted-Operating-System-Setup-Guide)

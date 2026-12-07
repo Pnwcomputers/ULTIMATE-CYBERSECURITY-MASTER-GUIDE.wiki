@@ -16,6 +16,7 @@ This folder stores diagrams as shared assets. Embed them in the **topic guide wh
 | [Counter-surveillance](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Counter-Surveillance-Rogue-Wireless-Devices-and-Defensive-Field-Tactics) | [ALPR privacy review](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/alpr-privacy-review.svg) | Collection, access, sharing and retention |
 | [Flipper firmware comparison](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Flipper-Zero-Firmware-and-App-Compatibility) | [Firmware migration checkpoints](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/flipper-firmware-migration.svg) | Backup, migration and recovery |
 | [Portable device SD data](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Portable-Device-SD-Card-Data-and-Resources) | [Portable device data paths](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/portable-device-data-paths.svg) | Local storage and export destinations |
+| [Five, Nine & Fourteen Eyes](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Five-Nine-and-Fourteen-Eyes-Intelligence-Sharing-Alliances-Explained) | [Alliance rings & related forums](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/opsec-five-nine-fourteen-eyes.svg) | Who shares signals intelligence, and what that means for privacy choices |
 
 ## Automation & Identity Telemetry Visuals
 
@@ -45,6 +46,7 @@ This folder stores diagrams as shared assets. Embed them in the **topic guide wh
 | [Integration patterns](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/programming-interop-patterns.svg) | [Combining Languages](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Combining-Languages-Patterns-Compatibility-and-Pitfalls) |
 | [CLI tool anatomy](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/programming-cli-tool-anatomy.svg) | [Complete Programs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Complete-Programs-Explained-Function-By-Function) |
 | [Four kinds of work](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/programming-security-uses-map.svg) | [Security & Operations Uses](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Security-and-Operations-Uses-Defense-Testing-Operations-and-Record-Keeping) |
+| [Common anatomy of a program](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/programming-common-anatomy.svg) | [Common Traits](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Common-Traits-Structure-Building-Blocks-and-Design-Principles-Shared-Across-Languages-and) |
 
 ## Cabling Section Visuals
 

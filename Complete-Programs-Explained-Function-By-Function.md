@@ -317,6 +317,7 @@ ok     10.0.20.5:22                 open    open      bastion SSH
 
 ## See Also
 
+- [Common Traits Across Languages](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Common-Traits-Structure-Building-Blocks-and-Design-Principles-Shared-Across-Languages-and) for the shared layout every program here follows
 - [Code Recipes](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Code-Recipes-Common-Tasks-In-Python-Bash-PowerShell-and-Go) for the building blocks used above
 - [Script Templates](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Script-Templates-Safe-Starting-Points) to start your own
 - [CLI Programming worked labs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Worked-labs-local-inventory-backup-review-and-saved-HTML) for a three-language inventory pipeline

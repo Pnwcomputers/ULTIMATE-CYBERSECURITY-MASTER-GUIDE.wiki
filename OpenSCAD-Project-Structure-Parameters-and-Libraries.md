@@ -274,6 +274,7 @@ The example ships a ready-made [`check.sh`](https://github.com/Pnwcomputers/ULTI
 - [Fundamentals](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenSCAD-Fundamentals-Shapes-Transforms-and-Booleans)
 - [Mockups & Fit Checks](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Mocking-Up-Hardware-and-Proving-It-Fits)
 - [GPS Cradle Tutorial](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tutorial-T-Embed-CC1101-Sleeve-With-GT-U7-GPS-Pod)
+- [Common Traits Across Languages](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Common-Traits-Structure-Building-Blocks-and-Design-Principles-Shared-Across-Languages-and): the same header → parameters → modules → entry layout in Bash, Python, Go and other languages
 - [Official Customizer documentation](https://en.wikibooks.org/wiki/OpenSCAD_User_Manual/Customizer)
 
 ---

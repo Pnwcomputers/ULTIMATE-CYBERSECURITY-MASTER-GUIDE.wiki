@@ -141,6 +141,7 @@ Ratings are relative and assume typical use, not theoretical limits.
 
 ## See Also
 
+- [Common Traits Across Languages](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Common-Traits-Structure-Building-Blocks-and-Design-Principles-Shared-Across-Languages-and): the layout, building blocks and naming rules all of these languages share
 - [Combining Languages](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Combining-Languages-Patterns-Compatibility-and-Pitfalls): how these languages hand data to each other, and the incompatibilities to watch for
 - [Security & Operations Uses](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Security-and-Operations-Uses-Defense-Testing-Operations-and-Record-Keeping): task-by-task language choices with repository examples
 - [Language and interoperability contract guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Choose-a-CLI-language-and-make-tools-interoperate)
