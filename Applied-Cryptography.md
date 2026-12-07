@@ -666,6 +666,7 @@ See [Encrypted Drives and Removable Storage](https://github.com/Pnwcomputers/ULT
 
 ## Related Files
 
+- [WebAppSecurity/owasp-cheat-sheet-series.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OWASP-Cheat-Sheet-Series-Integrated-Reference#cryptography-tls--secrets) - OWASP cryptographic storage, key, secrets, TLS and post-quantum cheat sheets
 - [README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cryptography) - Cryptography section index
 - [algorithms.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cryptographic-Algorithm-Reference) - Algorithm reference by primitive
 - [security-keys-passkeys.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hardware-Security-Keys-FIDO2-Passkeys-and-Certification-Levels) - FIDO2, passkeys, assurance levels

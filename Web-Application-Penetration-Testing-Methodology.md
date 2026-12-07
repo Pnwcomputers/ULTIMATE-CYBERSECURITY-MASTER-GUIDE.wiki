@@ -460,6 +460,7 @@ flowchart LR
 ---
 
 ## Related Files
+- [WebAppSecurity/owasp-cheat-sheet-series.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OWASP-Cheat-Sheet-Series-Integrated-Reference#finding--fix-quick-lookup) - OWASP Cheat Sheet Series: remediation reference for each finding type
 - [README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Web-App-Security) - Web Application Security section index
 - [owasp-top-10.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OWASP-Top-10-Deep-Dive) - the risk classes this methodology tests for
 - [labs/secure-api/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Secure-API-Lab-Vulnerable-vs-Fixed) - vulnerable vs fixed API lab with CI evidence

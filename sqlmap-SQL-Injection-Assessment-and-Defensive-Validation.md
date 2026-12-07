@@ -91,6 +91,7 @@ HTTP anomaly bursts, atypical SQL error patterns, DB audit exceptions and unexpe
 
 ## Further Reading & References
 
+- [OWASP Cheat Sheet Series reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OWASP-Cheat-Sheet-Series-Integrated-Reference#injection--output-encoding) — all injection-prevention cheat sheets in one place
 - [Web App Security Methodology](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Web-Application-Penetration-Testing-Methodology) — manual-first assessment workflow
 - [OWASP ASVS/WSTG & Nuclei](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OWASP-Standards-Test-Cases-and-Nuclei-Template-Review) — verification & evidence requirements
 - [OWASP SQL Injection Prevention Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html)

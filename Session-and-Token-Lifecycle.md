@@ -166,6 +166,7 @@ The lab injects a fake clock so the timeout tests run in milliseconds. Its sessi
 - [OWASP CSRF Prevention Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html)
 
 ## See also
+- [OWASP Cheat Sheet Series](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OWASP-Cheat-Sheet-Series-Integrated-Reference#browser-session--front-end-security): session, cookie theft, CSRF and header cheat sheets
 - [OAuth & OIDC implementation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OAuth-2-0-and-OpenID-Connect-Implementation)
 - [Token theft & session revocation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Token-Theft-and-Session-Revocation): AiTM cookie theft and per-provider revocation
 - [OWASP Top 10:2025 A07](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OWASP-Top-10-Deep-Dive#a07-authentication-failures)

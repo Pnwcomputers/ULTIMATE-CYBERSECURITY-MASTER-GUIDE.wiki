@@ -143,6 +143,7 @@ The [guide tests workflow](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURIT
 
 ## See also
 
+- [OWASP Cheat Sheet Series finding → fix lookup](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OWASP-Cheat-Sheet-Series-Integrated-Reference#finding--fix-quick-lookup): remediation references for report findings
 - [Checklists](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Checklists)
 - [Playbooks](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Playbooks)
 - [Glossary](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Glossary)

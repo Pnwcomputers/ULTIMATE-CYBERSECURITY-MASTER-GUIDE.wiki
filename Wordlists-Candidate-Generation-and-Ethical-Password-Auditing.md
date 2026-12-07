@@ -82,6 +82,7 @@ Rather than importing leaked lists into a production network, use a reputable br
 
 | Guide | Purpose |
 |---|---|
+| [OWASP Cheat Sheet Series](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OWASP-Cheat-Sheet-Series-Integrated-Reference#authentication--identity) | Password storage, MFA, passkey and credential-stuffing guidance |
 | [Hashcat](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hashcat-Offline-Password-Auditing-and-Recovery) | Offline test workflow |
 | [Rainbow Tables](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Rainbow-Tables-Precomputed-Lookups-and-Modern-Password-Hash-Protection) | Precomputation limitations |
 | [Hydra](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/THC-Hydra-Authentication-Security-and-Controlled-Credential-Auditing) | Separate online-authentication risk and controls |

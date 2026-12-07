@@ -205,6 +205,7 @@ A local offline run against this repository's `.github/workflows/` on 2026-11-28
 
 ## See also
 
+- [OWASP Cheat Sheet Series](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OWASP-Cheat-Sheet-Series-Integrated-Reference#supply-chain-cicd-containers--infrastructure): CI/CD and GitHub Actions cheat sheets
 - [Supply-chain tooling lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Software-Supply-Chain-Tooling-Lab): the sample workflows and observed lint output
 - [Signing & provenance](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Signing-and-Provenance): what to do with the artifacts a hardened pipeline produces
 - [SBOM & dependency analysis](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SBOM-and-Dependency-Analysis): scanner exit codes for pipeline gates

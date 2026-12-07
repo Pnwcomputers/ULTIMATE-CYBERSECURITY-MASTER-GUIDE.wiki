@@ -163,6 +163,7 @@ In [CI run 46241150192](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-M
 - [OWASP ASVS 5.0.0](https://github.com/OWASP/ASVS/tree/v5.0.0_release/5.0): V2.3, V2.4, V4.3, V5.2
 
 ## See also
+- [OWASP Cheat Sheet Series](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OWASP-Cheat-Sheet-Series-Integrated-Reference#apis-web-services--abuse-resistance): denial-of-service and bot-management cheat sheets
 - [API ingestion client retry policy](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/API-and-File-Ingestion): the client side of 429 and `Retry-After`
 - [File upload & parser boundaries](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/File-Upload-and-Parser-Boundaries)
 - [Webhooks, GraphQL & gRPC](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Webhooks-GraphQL-and-gRPC-Security)

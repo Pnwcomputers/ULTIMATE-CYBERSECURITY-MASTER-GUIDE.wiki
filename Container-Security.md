@@ -177,6 +177,7 @@ Each lab README lists its exact pins, the per-case observations and its limitati
 ---
 
 ## Related Files
+- [WebAppSecurity/owasp-cheat-sheet-series.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OWASP-Cheat-Sheet-Series-Integrated-Reference#supply-chain-cicd-containers--infrastructure) - OWASP supply-chain, CI/CD, Docker, Kubernetes and IaC cheat sheets
 - [containers.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Container-Image-and-Runtime-Security) - Container image & runtime security
 - [kubernetes.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kubernetes-Security) - Kubernetes security
 - [software-supply-chain-assessment.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Software-Supply-Chain-Assessment-and-SBOM-Workflow) - Supply-chain assessment engagement workflow

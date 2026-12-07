@@ -173,6 +173,7 @@ The [Secure API lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MAST
 - [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/)
 
 ## See also
+- [OWASP Cheat Sheet Series](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OWASP-Cheat-Sheet-Series-Integrated-Reference#secure-design-architecture--sdlc): threat modeling, abuse case and attack surface cheat sheets
 - [API authorization](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/API-Authorization-Object-Function-and-Property-Level)
 - [OAuth & OIDC implementation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OAuth-2-0-and-OpenID-Connect-Implementation)
 - [Webhooks, GraphQL & gRPC](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Webhooks-GraphQL-and-gRPC-Security)

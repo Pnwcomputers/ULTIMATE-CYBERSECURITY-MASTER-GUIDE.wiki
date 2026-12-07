@@ -227,6 +227,7 @@ The lab runs the redirect, state, PKCE, code reuse, six ID token and refresh rot
 - [PyJWT documentation](https://pyjwt.readthedocs.io/)
 
 ## See also
+- [OWASP Cheat Sheet Series](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OWASP-Cheat-Sheet-Series-Integrated-Reference#authentication--identity): OAuth 2.0, JWT, SAML and identity propagation cheat sheets
 - [OAuth consent & app investigation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OAuth-Consent-and-App-Investigation)
 - [Token theft & session revocation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Token-Theft-and-Session-Revocation)
 - [Workload identities & GitHub OIDC](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Conditional-Access-and-Workload-Identities)

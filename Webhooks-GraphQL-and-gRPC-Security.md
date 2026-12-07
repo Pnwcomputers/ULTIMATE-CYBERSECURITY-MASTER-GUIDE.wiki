@@ -260,6 +260,7 @@ The webhook and GraphQL rows that match lab cases passed in [CI run 46241150192]
 - [Python `hmac`](https://docs.python.org/3/library/hmac.html)
 
 ## See also
+- [OWASP Cheat Sheet Series](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OWASP-Cheat-Sheet-Series-Integrated-Reference#apis-web-services--abuse-resistance): webhook, GraphQL, gRPC and WebSocket cheat sheets
 - [API threat modeling](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/API-Threat-Modeling-REST-GraphQL-gRPC-and-Webhooks)
 - [Rate limiting & resource exhaustion](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Rate-Limiting-and-Resource-Exhaustion)
 - [Methodology Phase 8: API & GraphQL Testing](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Web-Application-Penetration-Testing-Methodology#phase-8-api--graphql-testing)

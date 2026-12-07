@@ -254,6 +254,7 @@ Evidence: [`evidence/ci-run-46241150192.json`](https://github.com/Pnwcomputers/U
 
 ## See also
 
+- [OWASP Cheat Sheet Series reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OWASP-Cheat-Sheet-Series-Integrated-Reference#finding--fix-quick-lookup): the cheat sheet behind each fix in this lab
 - [Web application testing methodology](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Web-Application-Penetration-Testing-Methodology): Phase 4 (authentication and session) and Phase 8 (API and GraphQL)
 - [OWASP ASVS & Nuclei assessment](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OWASP-Standards-Test-Cases-and-Nuclei-Template-Review): how to cite ASVS requirement IDs in a report
 - [OAuth consent investigation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OAuth-Consent-and-App-Investigation) and [token theft & session revocation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Token-Theft-and-Session-Revocation): the identity-provider side
