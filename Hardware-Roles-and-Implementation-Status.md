@@ -31,6 +31,9 @@ The new [wireless field-device runbook](https://github.com/Pnwcomputers/ULTIMATE
 | Case records, guided questions, bounded one-IP Nmap | Implemented privately with safety restrictions | **Not included** |
 | Device export ingestion and draft reports | Manual/partial private implementation | Documentation and example schema only |
 | Device firmware/approval previews | Planning UI, not device drivers | Conceptual reference only |
+| Third-party threat-intel lookups and confirmed submissions | Implemented privately; offline-tested, live provider self-test pending | [Design pattern & provider catalog](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Threat-Intel-API-Integration-Pattern) only |
+| Preview-bound one-click run with result-driven pivots | Implemented privately; offline-tested | [Design reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/One-Click-Orchestrated-Runs-and-Result-Driven-Pivots) only |
+| Health panel, launchers, Git-pull updates, headless service | Implemented privately; partly exercised on Linux only | [Generic patterns](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Updates-Launchers-and-Headless-Operation) only |
 | Offsite runner, automatic live hardware collection | Planned / partially prototyped | **Not included** |
 | Signature provider validation and production evidence vault | Not yet qualified end-to-end | **Not included** |
 | Read-only offline SHA-256 manifest of preexisting files | Public helper implemented here | **Included** |

@@ -33,6 +33,9 @@
 | [Public-to-Private Implementation Roadmap](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Public-Reference-to-Private-Implementation) | Milestones, private data contracts and completion criteria for expanding your own setup |
 | [Architecture & Network Zones](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cyberdeck-Architecture-and-Network-Zones) | Portable layout, GL.iNet/MikroTik boundary and visibility limitations |
 | **[Portable Wireless & Field Device Operations](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Portable-Wireless-and-Field-Device-Operations-for-the-PNWC-Cyberdeck)** | Field deployment and evidence workflows for Flipper Zero, WiFi Pineapple, Bruce, M5StickC Plus2 and standalone/Flipper Marauder, excluding hardware-hacking bench procedures |
+| [One-Click Orchestrated Runs & Pivots](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/One-Click-Orchestrated-Runs-and-Result-Driven-Pivots) | Preview-bound push-button runs, record-and-continue resilience and result-driven follow-ups that never exceed the signed method |
+| [Threat-Intel API Integration](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Threat-Intel-API-Integration-Pattern) | Safe pattern and provider catalog for third-party reputation, scan-data, malware and breach lookups |
+| [Updates, Launchers & Headless Operation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Updates-Launchers-and-Headless-Operation) | Git-pull updates with per-device deploy keys, one launcher per host, headless service and health checks |
 | [Assessment Workflow](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Staged-Cyberdeck-Assessment-Workflow) | Authorization-first staged field process and example engagement profiles |
 | [Evidence, Privacy & Custody](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Evidence-Privacy-and-Integrity) | Local evidence handling, hashes, redaction, retention and limits |
 | [Hardware & Feature Status](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hardware-Roles-and-Implementation-Status) | What the private prototype reports as implemented versus planned, and what is actually in this public edition |
@@ -138,7 +141,7 @@ Never put client data, case folders, credentials, signed authorization forms or 
 | Fictional template examples and a harmless offline SHA-256 utility | Authentication tokens, service endpoints, VPN/router configs or credentials |
 | Hardware categories, integration caveats and staged roadmap | Proprietary deployment scripts, internal SOPs, vendor-connection details and unreviewed implementations |
 
-**Current status:** The separate private prototype has a localhost dashboard, engagement records, bounded authorized single-target Nmap functions, manual device-export intake and draft reports. Wider device automation, public-vantage scanning, real e-sign verification and validated encrypted evidence-vault deployment are not completed by publication of this reference.
+**Current status:** The separate private prototype has a localhost dashboard, engagement records, bounded authorized single-target Nmap functions, manual device-export intake and draft reports. It has since added operator-initiated third-party threat-intel lookups, a preview-bound one-click run with result-driven pivots, a health/update panel and Git-pull updates; these are tested offline but not yet qualified live, and only their **design** is described here ([orchestrated runs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/One-Click-Orchestrated-Runs-and-Result-Driven-Pivots), [threat intel](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Threat-Intel-API-Integration-Pattern), [updates](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Updates-Launchers-and-Headless-Operation)). Wider device automation, public-vantage scanning, real e-sign verification and validated encrypted evidence-vault deployment are not completed by publication of this reference.
 
 ## Related Guides
 
@@ -168,10 +171,13 @@ Copyright © 2026 Pacific Northwest Computers. This public reference has **no se
 - [Evidence, Privacy &amp; Integrity](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Evidence-Privacy-and-Integrity)
 - [Hardware Roles &amp; Implementation Status](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hardware-Roles-and-Implementation-Status)
 - [M5Stack CardputerZero Field Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/M5Stack-CardputerZero-Field-Guide)
+- [One-Click Orchestrated Runs &amp; Result-Driven Pivots](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/One-Click-Orchestrated-Runs-and-Result-Driven-Pivots)
 - [Portable Wireless &amp; Field Device Operations for the PNWC Cyberdeck](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Portable-Wireless-and-Field-Device-Operations-for-the-PNWC-Cyberdeck)
 - [Public Reference to Private Implementation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Public-Reference-to-Private-Implementation)
 - [Public/Private Separation &amp; Publication Checklist](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Public-Private-Separation-and-Publication-Checklist)
 - [Staged Cyberdeck Assessment Workflow](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Staged-Cyberdeck-Assessment-Workflow)
+- [Threat-Intel API Integration Pattern](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Threat-Intel-API-Integration-Pattern)
+- [Updates, Launchers &amp; Headless Operation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Updates-Launchers-and-Headless-Operation)
 
 ### templates
 
