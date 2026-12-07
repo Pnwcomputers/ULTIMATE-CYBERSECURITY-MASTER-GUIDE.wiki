@@ -684,7 +684,7 @@ closed are covered in [Secure error handling](https://github.com/Pnwcomputers/UL
 
 - [OWASP Top 10](https://owasp.org/Top10/) - authoritative source (check current edition)
 - [OWASP Web Security Testing Guide](https://owasp.org/www-project-web-security-testing-guide/) - how to test each category
-- [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/) - defensive guidance per topic
+- [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/) - defensive guidance per topic; the [integrated reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OWASP-Cheat-Sheet-Series-Integrated-Reference#top-102025--cheat-sheet-map) maps each 2025 category to its cheat sheets
 - [MITRE CWE](https://cwe.mitre.org/) - weakness identifiers used above
 - [PortSwigger Web Security Academy](https://portswigger.net/web-security) - hands-on labs per vulnerability class
 
@@ -693,6 +693,7 @@ closed are covered in [Secure error handling](https://github.com/Pnwcomputers/UL
 ## Related Files
 - [README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Web-App-Security) - Web Application Security section index
 - [methodology.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Web-Application-Penetration-Testing-Methodology) - the assessment workflow that applies these categories
+- [owasp-cheat-sheet-series.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OWASP-Cheat-Sheet-Series-Integrated-Reference) - every OWASP cheat sheet, mapped to these 2025 categories
 - [labs/secure-api/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Secure-API-Lab-Vulnerable-vs-Fixed) - vulnerable vs fixed API lab with CI evidence
 - [api-threat-modeling.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/API-Threat-Modeling-REST-GraphQL-gRPC-and-Webhooks) - API threat modeling
 - [api-authorization.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/API-Authorization-Object-Function-and-Property-Level) - API authorization

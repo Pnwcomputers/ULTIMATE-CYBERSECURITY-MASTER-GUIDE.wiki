@@ -16,7 +16,7 @@
 
 **Payment-page scope & third-party checkout:** [PCI DSS 4.0.1 Scoping & Segmentation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/PCI-DSS-4-0-1-Scoping-and-Segmentation-Field-Guide#merchant-checkout--saq-eligibility--avoid-common-shortcuts) distinguishes hosted redirects, processor iframes, merchant-managed scripts, required ASV scanning where applicable, and PCI compliance-assessment boundaries.
 
-**Related application security references:** [OWASP Cheat Sheet Series](https://github.com/OWASP/CheatSheetSeries), [awesome-appsec](https://github.com/paragonie/awesome-appsec) and [the PNWC source map](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Curated-GitHub-cybersecurity-collections-source-map-and-integration-decisions).
+**Related application security references:** [OWASP Cheat Sheet Series - integrated reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OWASP-Cheat-Sheet-Series-Integrated-Reference) ([upstream](https://github.com/OWASP/CheatSheetSeries)), [awesome-appsec](https://github.com/paragonie/awesome-appsec) and [the PNWC source map](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Curated-GitHub-cybersecurity-collections-source-map-and-integration-decisions).
 
 
 **Byte-level foundations:** [Hexadecimal & Binary Data Analysis](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hexadecimal-and-Binary-Data-Analysis) · [ASCII, Unicode & Character Encoding](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ASCII-Unicode-and-Character-Encoding) · [Hex & ASCII Field Reference & Offline Labs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hex-and-ASCII-Field-Reference-and-Offline-Labs).
@@ -89,6 +89,7 @@ it), mirroring the [Tradecraft](https://github.com/Pnwcomputers/ULTIMATE-CYBERSE
 |------|-------------|--------|
 | **[owasp-top-10.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OWASP-Top-10-Deep-Dive)** | OWASP Top 10:2025 final-edition deep-dive - each category with exploitation, testing, and defense, plus a 2021→2025 mapping | ✅ Complete |
 | **[methodology.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Web-Application-Penetration-Testing-Methodology)** | Web app pentest methodology: recon, mapping, Burp Suite workflow, injection/access-control/business-logic testing, API & GraphQL testing, reporting | ✅ Complete |
+| **[owasp-cheat-sheet-series.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OWASP-Cheat-Sheet-Series-Integrated-Reference)** | All 143 OWASP cheat sheets grouped by topic, a Top 10:2025 map, a finding → fix lookup for reports, and an offline/homelab mirror | ✅ Reference |
 | **[owasp-assessment-and-nuclei.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OWASP-Standards-Test-Cases-and-Nuclei-Template-Review)** | Versioned ASVS requirements, WSTG test methods, reviewed Nuclei templates, evidence and retesting workflow | ✅ Reference |
 | **[sqlmap-guide.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/sqlmap-SQL-Injection-Assessment-and-Defensive-Validation)** | SQLi detection in synthetic labs, false positives, remediation & evidence | Guide |
 | **[api-threat-modeling.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/API-Threat-Modeling-REST-GraphQL-gRPC-and-Webhooks)** | API threat modeling: assets, trust boundaries and abuse cases mapped to the OWASP API Security Top 10 2023 | Guide |
@@ -121,7 +122,8 @@ A web assessment generally proceeds in phases (detailed in
 6. **Business logic** - abuse of legitimate functionality and workflows.
 7. **APIs** - REST, GraphQL and gRPC testing, plus webhooks (see
    [API authorization](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/API-Authorization-Object-Function-and-Property-Level), [Rate limiting & resource exhaustion](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Rate-Limiting-and-Resource-Exhaustion) and [Webhooks, GraphQL & gRPC](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Webhooks-GraphQL-and-gRPC-Security)).
-8. **Reporting** - reproducible findings mapped to OWASP / CWE with remediation.
+8. **Reporting** - reproducible findings mapped to OWASP / CWE with remediation
+   (the [cheat sheet finding → fix lookup](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OWASP-Cheat-Sheet-Series-Integrated-Reference#finding--fix-quick-lookup) gives the remediation reference).
 
 ---
 
@@ -163,7 +165,7 @@ A web assessment generally proceeds in phases (detailed in
 - [OWASP Top 10:2025](https://top10.owasp.org/) - current awareness document for broad risk prioritization; it is not a comprehensive test plan or compliance standard.
 - [OWASP Web Security Testing Guide (WSTG) v4.2](https://wstg.owasp.org/v4.2/) - versioned practical test scenarios; adapt them to scope and threat model, and do not treat the guide as a rigid checklist or compliance standard.
 - [OWASP Application Security Verification Standard (ASVS)](https://owasp.org/www-project-application-security-verification-standard/) - verifiable security requirements
-- [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/) - concise defensive guidance per topic
+- [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/) - concise defensive guidance per topic; see the [integrated reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OWASP-Cheat-Sheet-Series-Integrated-Reference) for the full catalog and finding → fix map
 - [PortSwigger Web Security Academy](https://portswigger.net/web-security) - free, hands-on labs
 - [MITRE CWE](https://cwe.mitre.org/) - weakness taxonomy referenced by findings
 
@@ -184,6 +186,7 @@ A web assessment generally proceeds in phases (detailed in
 ## Related Files
 - [owasp-top-10.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OWASP-Top-10-Deep-Dive) - OWASP Top 10:2025 deep-dive with testing and defense
 - [methodology.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Web-Application-Penetration-Testing-Methodology) - Web application penetration testing methodology
+- [owasp-cheat-sheet-series.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OWASP-Cheat-Sheet-Series-Integrated-Reference) - OWASP Cheat Sheet Series catalog, Top 10:2025 map and finding → fix lookup
 - [owasp-assessment-and-nuclei.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OWASP-Standards-Test-Cases-and-Nuclei-Template-Review) - ASVS/WSTG mapping and safe Nuclei review
 - [sqlmap-guide.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/sqlmap-SQL-Injection-Assessment-and-Defensive-Validation) - SQLi detection in synthetic labs
 - [api-threat-modeling.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/API-Threat-Modeling-REST-GraphQL-gRPC-and-Webhooks) - API threat modeling
@@ -208,6 +211,7 @@ A web assessment generally proceeds in phases (detailed in
 - [🗺️ API Threat Modeling: REST, GraphQL, gRPC &amp; Webhooks](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/API-Threat-Modeling-REST-GraphQL-gRPC-and-Webhooks)
 - [📦 File Upload &amp; Parser Boundaries](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/File-Upload-and-Parser-Boundaries)
 - [🪪 OAuth 2.0 &amp; OpenID Connect Implementation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OAuth-2-0-and-OpenID-Connect-Implementation)
+- [📑 OWASP Cheat Sheet Series - Integrated Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OWASP-Cheat-Sheet-Series-Integrated-Reference)
 - [OWASP Standards, Test Cases and Nuclei Template Review](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OWASP-Standards-Test-Cases-and-Nuclei-Template-Review)
 - [🔟 OWASP Top 10 - Deep Dive](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OWASP-Top-10-Deep-Dive)
 - [🚦 Rate Limiting &amp; Resource Exhaustion](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Rate-Limiting-and-Resource-Exhaustion)
