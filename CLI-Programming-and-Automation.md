@@ -10,6 +10,7 @@
 |---|---|
 | Pick a language or make different tools work together | [Language and interoperability guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Choose-a-CLI-language-and-make-tools-interoperate) |
 | Build and run complete programs, with each important function explained | [Worked labs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Worked-labs-local-inventory-backup-review-and-saved-HTML) |
+| Run the same inventory workflow in PowerShell | [PowerShell consumer walkthrough](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Worked-labs-local-inventory-backup-review-and-saved-HTML#4-powershell-swap-the-consumer-without-changing-the-python-producer) |
 | Copy a pattern for ad hoc work or bootstrap a script | [Recipes and reusable templates](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CLI-recipes-and-reusable-templates) |
 | Find code already in this repository by language and purpose | [Script and program map](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Existing-scripts-and-programs-by-purpose-and-language) |
 
