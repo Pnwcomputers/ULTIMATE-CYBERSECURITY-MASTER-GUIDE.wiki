@@ -41,6 +41,8 @@ Use the simplest pattern that meets the requirements. Use Python `cProfile` or G
 
 See the dedicated [program lifecycle and cleanup guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Program-Lifecycle-Self-Cleanup-and-Disposable-Workflows) for distinctions between self-deleting, self-modifying, one-shot, self-healing and self-cleaning programs, language cleanup mechanisms, a synthetic scratch-workspace example and feature flag retirement. Preserve audit records and forensic originals.
 
+Practice these patterns together in the [offline lifecycle lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Offline-Programming-Lifecycle-Lab), which uses synthetic data, deterministic JSON, atomic replacement and failure-path regression tests.
+
 ## Design an auditable utility
 
 ~~~mermaid

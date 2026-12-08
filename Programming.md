@@ -31,7 +31,7 @@ This section teaches programming the way a working IT and security technician us
 | Find code that already exists in this repository | [Script & Program Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Script-and-Program-Index) (all 300+ files by purpose and language) |
 | Maintainable patterns, cleanup and performance | [Practical Programming Techniques](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Practical-Programming-Techniques-and-Code-Lifecycle) |
 | Set up a reproducible CLI workstation | [CLI & Development Environments](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CLI-and-Reproducible-Development-Environments) |
-| Understand program lifecycle and safe cleanup | [Program Lifecycle & Self-Cleanup](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Program-Lifecycle-Self-Cleanup-and-Disposable-Workflows) |
+| Understand program lifecycle and safe cleanup | [Program Lifecycle & Self-Cleanup](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Program-Lifecycle-Self-Cleanup-and-Disposable-Workflows) · [Offline Lifecycle Lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Offline-Programming-Lifecycle-Lab) |
 | Verify changes and secure software delivery | [Debugging, Testing & Secure Delivery](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Debugging-Testing-Secure-Delivery-and-Maintenance) |
 | Organize, test, review and release code | [Testing & Release Workflow](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Efficient-Development-Testing-and-Release-Workflow) |
 | Use hosted and local coding agents safely | [AI Coding & Self-Hosted Agents](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Assisted-and-Self-Hosted-Coding-Workflows) |
@@ -41,6 +41,7 @@ This section teaches programming the way a working IT and security technician us
 | Folder or File | Contents |
 |---|---|
 | [`programs/`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/tree/main/Programming/programs) | Seven complete, tested programs: SSH log triage, file-integrity baseline, CISA KEV inventory matcher, folder organizer with undo, Linux host snapshot, Windows audit snapshot, TCP port-policy checker |
+| [`labs/`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Offline-Programming-Lifecycle-Lab) | Offline lifecycle lab: repeatable report publication, owned scratch cleanup and fault injection |
 | [`templates/`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Script-Templates-Safe-Starting-Points) | Starter skeletons for Bash, Python, PowerShell and Go with argument parsing, logging, dry runs and exit codes already wired |
 | [`tools/build_script_index.py`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Programming/tools/build_script_index.py) | Regenerates the repository-wide script index; CI fails if it is stale |
 | [`programs/test_programs.py`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Programming/programs/test_programs.py) | Offline regression tests for every program and template |
@@ -119,6 +120,10 @@ python3 -m unittest discover -s Programming/programs -p 'test_*.py' -v
 - [♻️ Program Lifecycle, Self-Cleanup &amp; Disposable Workflows](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Program-Lifecycle-Self-Cleanup-and-Disposable-Workflows)
 - [Script &amp; Program Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Script-and-Program-Index)
 - [Security &amp; Operations Uses: Defense, Testing, Operations &amp; Record Keeping](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Security-and-Operations-Uses-Defense-Testing-Operations-and-Record-Keeping)
+
+### labs
+
+- [Offline Programming Lifecycle Lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Offline-Programming-Lifecycle-Lab)
 
 ### templates
 
