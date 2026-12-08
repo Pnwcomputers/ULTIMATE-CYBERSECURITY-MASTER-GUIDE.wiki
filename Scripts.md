@@ -9,7 +9,9 @@ requires a separate metadata parser. Use it on systems you are authorized to exa
 
 # 💻 Security Scripts & Tools
 
-**Development reference:** [Practical Programming Techniques](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Practical-Programming-Techniques-and-Maintainable-Automation) · [Testing & Release Workflow](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Efficient-Development-Testing-and-Release-Workflow).
+**Additional development resources:** [CLI & Development Environments](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CLI-and-Reproducible-Development-Environments) · [Program Lifecycle & Self-Cleanup](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Program-Lifecycle-Self-Cleanup-and-Disposable-Workflows).
+
+**Development reference:** [Practical Programming Techniques](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Practical-Programming-Techniques-and-Code-Lifecycle) · [Testing & Release Workflow](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Efficient-Development-Testing-and-Release-Workflow).
 
 
 **Find by purpose and language:** the generated [Script & Program Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Script-and-Program-Index) lists all scripts with retired/historical status. [Programming Hub](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Programming) has tested programs, recipes and templates.

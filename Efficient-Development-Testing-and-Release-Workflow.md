@@ -2,7 +2,7 @@
 
 _Source review: December 7, 2026. This is a recommended workflow, not a claim of CI or production validation._
 
-[Programming Hub](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Programming) · [Techniques](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Practical-Programming-Techniques-and-Maintainable-Automation) · [Environment](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CLI-and-Reproducible-Development-Environments) · [AI Coding](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Coding-and-Self-Hosted-Development-Agents)
+[Programming Hub](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Programming) · [Techniques](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Practical-Programming-Techniques-and-Code-Lifecycle) · [Environment](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CLI-and-Reproducible-Development-Environments) · [AI Coding](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Assisted-and-Self-Hosted-Coding-Workflows)
 
 ## Issue To Release
 
@@ -45,6 +45,8 @@ Worktrees share objects and many refs; they are not security sandboxes. Remove f
 
 ## Testing Strategy
 
+For specific test evidence, debugging steps, delivery gates and operational acceptance criteria, use the companion [Debugging, Testing & Secure Delivery](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Debugging-Testing-Secure-Delivery-and-Maintenance) reference. For scratch resource lifetimes and interruption behavior, see [Program Lifecycle & Self-Cleanup](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Program-Lifecycle-Self-Cleanup-and-Disposable-Workflows).
+
 | Type | Purpose |
 |---|---|
 | Unit | Test pure functions and edge cases. |
@@ -67,6 +69,8 @@ Use documented project commands; see [Programming Hub](https://github.com/Pnwcom
 - Plan rollback or forward recovery; some firmware/database changes cannot be reversed.
 
 ## Solo Developer Organization
+
+Track verification evidence and separate lifecycle-specific cleanup from the release process; see the companion guides above.
 
 Maintain one backlog, short architecture decision records (ADRs), issue templates and a definition of done. Keep a progress note with branch, decisions, verification commands and unresolved blockers. Measure cycle time, defects and user outcomes, not lines generated.
 

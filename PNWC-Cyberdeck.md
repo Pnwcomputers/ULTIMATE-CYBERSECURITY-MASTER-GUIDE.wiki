@@ -6,6 +6,8 @@
 
 # 🧳 Field/OTG CybSec Audit Cyberdeck: Reference Edition
 
+**Development resources:** [Programming Techniques & Code Lifecycle](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Practical-Programming-Techniques-and-Code-Lifecycle) · [Debugging, Testing & Secure Delivery](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Debugging-Testing-Secure-Delivery-and-Maintenance).
+
 <div align="center">
 
 **Portable Network Security Assessment & Evidence Workflow**
