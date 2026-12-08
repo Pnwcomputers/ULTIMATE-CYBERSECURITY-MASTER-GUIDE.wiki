@@ -29,6 +29,10 @@ This section teaches programming the way a working IT and security technician us
 | Copy a working snippet for a common task in four languages | [Code Recipes](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Code-Recipes-Common-Tasks-In-Python-Bash-PowerShell-and-Go) |
 | Start a new script from a safe skeleton | [Script Templates](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Script-Templates-Safe-Starting-Points) |
 | Find code that already exists in this repository | [Script & Program Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Script-and-Program-Index) (all 300+ files by purpose and language) |
+| Maintainable patterns, cleanup and performance | [Practical Programming Techniques](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Practical-Programming-Techniques-and-Maintainable-Automation) |
+| Set up a reproducible CLI workstation | [CLI & Development Environments](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CLI-and-Reproducible-Development-Environments) |
+| Organize, test, review and release code | [Testing & Release Workflow](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Efficient-Development-Testing-and-Release-Workflow) |
+| Use hosted and local coding agents safely | [AI Coding & Self-Hosted Agents](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Coding-and-Self-Hosted-Development-Agents) |
 
 ## What Is In This Section
 
@@ -100,11 +104,15 @@ python3 -m unittest discover -s Programming/programs -p 'test_*.py' -v
 
 ### Guides &amp; Reference
 
+- [AI Coding &amp; Self-Hosted Development Agents](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Coding-and-Self-Hosted-Development-Agents)
+- [CLI &amp; Reproducible Development Environments](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CLI-and-Reproducible-Development-Environments)
 - [Code Recipes: Common Tasks In Python, Bash, PowerShell &amp; Go](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Code-Recipes-Common-Tasks-In-Python-Bash-PowerShell-and-Go)
 - [Combining Languages: Patterns, Compatibility &amp; Pitfalls](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Combining-Languages-Patterns-Compatibility-and-Pitfalls)
 - [Common Traits: Structure, Building Blocks &amp; Design Principles Shared Across Languages &amp; Disciplines](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Common-Traits-Structure-Building-Blocks-and-Design-Principles-Shared-Across-Languages-and)
 - [Complete Programs, Explained Function By Function](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Complete-Programs-Explained-Function-By-Function)
+- [Efficient Development, Testing &amp; Release Workflow](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Efficient-Development-Testing-and-Release-Workflow)
 - [Languages Compared: Importance, Abilities &amp; Where Each One Fits](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Languages-Compared-Importance-Abilities-and-Where-Each-One-Fits)
+- [Practical Programming Techniques &amp; Maintainable Automation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Practical-Programming-Techniques-and-Maintainable-Automation)
 - [Script &amp; Program Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Script-and-Program-Index)
 - [Security &amp; Operations Uses: Defense, Testing, Operations &amp; Record Keeping](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Security-and-Operations-Uses-Defense-Testing-Operations-and-Record-Keeping)
 
