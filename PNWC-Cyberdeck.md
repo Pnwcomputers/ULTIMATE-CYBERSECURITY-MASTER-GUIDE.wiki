@@ -6,6 +6,8 @@
 
 # 🧳 Field/OTG CybSec Audit Cyberdeck: Reference Edition
 
+**Developer handbook:** [Software Engineering & Developer Productivity Handbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Software-Engineering-and-Developer-Productivity-Handbook) · [Applied reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Applied-Engineering-Playbooks-Security-IT-Automation-Firmware-and-Repositories).
+
 **Development resources:** [Programming Techniques & Code Lifecycle](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Practical-Programming-Techniques-and-Code-Lifecycle) · [Debugging, Testing & Secure Delivery](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Debugging-Testing-Secure-Delivery-and-Maintenance).
 
 <div align="center">

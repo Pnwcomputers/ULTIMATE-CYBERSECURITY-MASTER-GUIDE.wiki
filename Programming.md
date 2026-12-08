@@ -19,6 +19,8 @@ This section teaches programming the way a working IT and security technician us
 
 ## Start Here
 
+**[Software Engineering & Developer Productivity Handbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Software-Engineering-and-Developer-Productivity-Handbook)** — advanced patterns, Git recovery, build optimization, applied project playbooks, AI workflows and reusable templates.
+
 | Goal | Recommended Route |
 |---|---|
 | Learn the structure every language shares (layout, variables, functions, errors, naming) | [Common Traits Across Languages](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Common-Traits-Structure-Building-Blocks-and-Design-Principles-Shared-Across-Languages-and) |
@@ -120,6 +122,15 @@ python3 -m unittest discover -s Programming/programs -p 'test_*.py' -v
 - [♻️ Program Lifecycle, Self-Cleanup &amp; Disposable Workflows](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Program-Lifecycle-Self-Cleanup-and-Disposable-Workflows)
 - [Script &amp; Program Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Script-and-Program-Index)
 - [Security &amp; Operations Uses: Defense, Testing, Operations &amp; Record Keeping](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Security-and-Operations-Uses-Defense-Testing-Operations-and-Record-Keeping)
+
+### Handbook
+
+- [Advanced Programming Patterns](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Advanced-Programming-Patterns)
+- [AI Development Operating Model](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Development-Operating-Model)
+- [Applied Engineering Playbooks: Security, IT Automation, Firmware &amp; Repositories](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Applied-Engineering-Playbooks-Security-IT-Automation-Firmware-and-Repositories)
+- [Code Intelligence, Git Recovery &amp; Build Efficiency](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Code-Intelligence-Git-Recovery-and-Build-Efficiency)
+- [Copyable Developer Productivity Templates](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Copyable-Developer-Productivity-Templates)
+- [🛠️ Software Engineering &amp; Developer Productivity Handbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Software-Engineering-and-Developer-Productivity-Handbook)
 
 ### labs
 
