@@ -62,13 +62,13 @@ This sub-section favors **hands-on, from-a-real-build detail** where it exists; 
 
 ## 🗂️ Platform Comparison
 
-| Platform | Guide | Type | Resource Footprint | Captures / Emulates |
-|---|---|---|---|---|
+| Platform | Type | Resource Footprint | Captures / Emulates |
+|---|---|---|---|
 | 🐍 **[OpenCanary](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Open-Source-Honeypot-Deployment-with-OpenCanary)** | Low-interaction | Very low — runs on a Pi 3B | SSH, FTP, HTTP(S), Telnet, MySQL, MSSQL, SMB, RDP, TFTP, NTP, SNMP, port-scan detection |
 | 🐚 **[Cowrie](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cowrie-High-Fidelity-SSH-Telnet-Honeypot)** | Medium-to-high interaction | Low-moderate | Full emulated SSH/Telnet shell session — records real attacker commands, keystrokes, and file up/downloads, not just the login attempt |
 | 🕷️ **[Dionaea](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Dionaea-Malware-Capturing-Honeypot)** | Low-interaction, payload-focused | Low (Docker) | FTP, SMB, MySQL, MSSQL, TFTP, MQTT, SIP, Memcached — captures the actual **malware payload** dropped by an exploit, not just the connection |
 | 🍯🐝 **[HoneyPi](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HoneyPi-Simple-Internal-Network-Honeypot-PSAD-based)** | Low-interaction | Very low — runs on a Pi | Port-scan detection (via PSAD), FTP, Telnet, VNC — built for **internal**-network placement rather than internet-facing decoys |
-| 🐳 **[T-Pot](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/T-Pot-The-All-In-One-Multi-Honeypot-Platform)** | Multi-platform (20+ honeypots at once) | High — 8-16 GB RAM, 128+ GB disk | Everything above plus ~15 more (ConPot, Honeytrap, ADBHoney, Heralding, Log4Pot, and more), with Elastic Stack dashboards and an attack map bundled in |
+| 🐳 **[T-Pot](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/T-Pot-The-All-In-One-Multi-Honeypot-Platform)** | Multi-platform (20+ honeypots at once) | High — 8-16 GB RAM, 128+ GB disk | Cowrie and Dionaea plus many more (ConPot, Honeytrap, ADBHoney, Heralding, Log4Pot, and more; not OpenCanary or HoneyPi), with Elastic Stack dashboards and an attack map bundled in |
 
 ---
 

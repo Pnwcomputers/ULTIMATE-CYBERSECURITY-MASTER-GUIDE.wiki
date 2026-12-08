@@ -87,7 +87,7 @@ These playbooks serve as:
 |----------|-------------|------------|
 | **[PurpleTeam_Simple.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Purple-Team-Playbook-Simple)** | Basic purple team collaboration playbook | Beginner-Friendly |
 | **[PurpleTeam_Detailed.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Purple-Team-Playbook-Detailed)** | Detailed purple team operations and procedures | Intermediate |
-| **[PurpleTeam_Multi-Scrip.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Purple-Team-Playbook-Multi-Platform-Scripts)** | Multi-scenario purple team playbook with various attack simulations | Advanced |
+| **[PurpleTeam_Multi-Scrip.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Purple-Team-Playbook-Multi-Platform-Scripts)** | Script-based harmless telemetry canaries (Python/PowerShell/Batch) for detection-pipeline validation | Advanced |
 
 ### Network Security & Auditing
 
@@ -102,7 +102,7 @@ These playbooks serve as:
 
 | Playbook | Description | Complexity |
 |----------|-------------|------------|
-| **[GitHubPlaybooks.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/GitHub-Security-Playbooks-and-DevSecOps-Resources)** | GitHub security operations and DevSecOps procedures | Intermediate |
+| **[GitHubPlaybooks.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/GitHub-Security-Playbooks-and-DevSecOps-Resources)** | Curated index of community blue/red/purple-team GitHub repositories (resource list, not procedures) | Intermediate |
 
 ### General Cybersecurity Operations
 
@@ -175,7 +175,7 @@ These playbooks serve as:
 **Playbooks:**
 - **PurpleTeam_Simple.md**: Basic collaborative testing framework
 - **PurpleTeam_Detailed.md**: Comprehensive purple team methodology
-- **PurpleTeam_Multi-Scrip.md**: Multiple attack scenario simulations
+- **PurpleTeam_Multi-Scrip.md**: Script-based harmless telemetry canaries for detection-pipeline validation
 
 **Use Cases:**
 - Security control validation
@@ -247,7 +247,7 @@ These playbooks serve as:
 - Supply chain security
 
 **Playbooks:**
-- **GitHubPlaybooks.md**: GitHub security operations procedures
+- **GitHubPlaybooks.md**: Curated index of community blue/red/purple-team GitHub repositories (resource list, not procedures)
 
 **Use Cases:**
 - Code repository security

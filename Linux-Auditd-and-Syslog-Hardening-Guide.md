@@ -353,10 +353,10 @@ The upstream rules are a multi-file bundle, not a standalone file: `30-stig.rule
 - [Upstream audit-userspace rules](https://github.com/linux-audit/audit-userspace/tree/master/rules)
 - [STIG rules and their dependencies](https://github.com/linux-audit/audit-userspace/blob/master/rules/30-stig.rules)
 
-**Laurel (MITRE ATT&CK Focused):**
+**Laurel (JSON enrichment for auditd):**
 
 ```bash
-# Laurel transforms audit logs into JSON with ATT&CK tagging
+# Laurel turns auditd events into enriched JSON (parent-process context, process labels)
 # https://github.com/threathunters-io/laurel
 ```
 
@@ -766,7 +766,7 @@ type=SYSCALL msg=audit(1641234567.123:456): arch=c000003e syscall=59 success=yes
 | `ppid` | Parent process ID |
 | `pid` | Process ID |
 | `auid` | Audit UID (original login user) |
-| `uid` | Effective user ID |
+| `uid` | Real user ID (the effective user ID is the separate `euid` field) |
 | `comm` | Command name |
 | `exe` | Full executable path |
 | `key` | Rule key that triggered this |
@@ -887,7 +887,7 @@ sudo journalctl --vacuum-time=7d
 
 ### Tools
 
-- [Laurel](https://github.com/threathunters-io/laurel) - Transform audit logs to JSON with ATT&CK mapping
+- [Laurel](https://github.com/threathunters-io/laurel) - auditd plugin that writes enriched JSON audit logs
 - [go-audit](https://github.com/slackhq/go-audit) - Alternative audit daemon with JSON output
 
 ---

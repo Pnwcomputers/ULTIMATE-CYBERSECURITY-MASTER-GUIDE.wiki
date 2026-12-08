@@ -176,7 +176,7 @@ Post-incident artifact extraction and timeline reconstruction.
 
 | Domain | Description | Primary Tools |
 |--------|-------------|---------------|
-| **[Memory Analysis](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/tree/main/IncidentResponse/Digital-Forensics/Memory)** | Cheatsheets for extracting malware, processes, and keys from RAM. | Volatility, Rekall |
+| **[Memory Analysis](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/tree/main/IncidentResponse/Digital-Forensics/Memory)** | Cheatsheets for extracting malware, processes, and keys from RAM. | Volatility 3, MemProcFS |
 | **[Disk Forensics](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/tree/main/IncidentResponse/Digital-Forensics/Disks)** | Guides for parsing NTFS artifacts, registry hives, and event logs. | Autopsy, KAPE, FTK Imager |
 | **[Live Response](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Live-Response-Collection-Guide)** | Scripts for gathering volatile data safely from a compromised host. | KAPE, Custom Scripts |
 | **[Tsurugi Bento Portable DFIR](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tsurugi-Bento-Portable-DFIR-and-Live-Response-Field-Guide)** | Windows-first field response USB, triage workflows, evidence export and verification. | Bento / SyMenu, Sysinternals, imaging and hashing tools |
