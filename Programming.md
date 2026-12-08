@@ -38,6 +38,8 @@ This section teaches programming the way a working IT and security technician us
 | Organize, test, review and release code | [Testing & Release Workflow](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Efficient-Development-Testing-and-Release-Workflow) |
 | Use hosted and local coding agents safely | [AI Coding & Self-Hosted Agents](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Assisted-and-Self-Hosted-Coding-Workflows) |
 
+**Advanced handbook:** [Compiler optimization & build caching](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Compiler-Optimization-and-Build-Caching) · [Local AI coding benchmarks](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Local-AI-Model-Benchmarking-for-Programming) · [Multi-agent development](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Multi-Agent-Software-Development-Workflows) · [Specification & test-driven AI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Specification-Driven-and-Test-Driven-AI-Development) · [Automated release engineering](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Automated-Release-Engineering-and-Software-Distribution) · [Reusable AI skills & instructions](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Reusable-AI-Skills-Prompts-and-Project-Instructions).
+
 ## What Is In This Section
 
 | Folder or File | Contents |
@@ -128,9 +130,15 @@ python3 -m unittest discover -s Programming/programs -p 'test_*.py' -v
 - [Advanced Programming Patterns](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Advanced-Programming-Patterns)
 - [AI Development Operating Model](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Development-Operating-Model)
 - [Applied Engineering Playbooks: Security, IT Automation, Firmware &amp; Repositories](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Applied-Engineering-Playbooks-Security-IT-Automation-Firmware-and-Repositories)
+- [Automated Release Engineering &amp; Software Distribution](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Automated-Release-Engineering-and-Software-Distribution)
 - [Code Intelligence, Git Recovery &amp; Build Efficiency](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Code-Intelligence-Git-Recovery-and-Build-Efficiency)
+- [Compiler Optimization &amp; Build Caching](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Compiler-Optimization-and-Build-Caching)
 - [Copyable Developer Productivity Templates](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Copyable-Developer-Productivity-Templates)
+- [Local AI Model Benchmarking for Programming](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Local-AI-Model-Benchmarking-for-Programming)
+- [Multi-Agent Software Development Workflows](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Multi-Agent-Software-Development-Workflows)
+- [Reusable AI Skills, Prompts &amp; Project Instructions](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Reusable-AI-Skills-Prompts-and-Project-Instructions)
 - [🛠️ Software Engineering &amp; Developer Productivity Handbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Software-Engineering-and-Developer-Productivity-Handbook)
+- [Specification-Driven &amp; Test-Driven AI Development](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Specification-Driven-and-Test-Driven-AI-Development)
 
 ### labs
 
