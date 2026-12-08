@@ -13,6 +13,7 @@ Every guide in **Master Guides &amp; Repository Reference**, one page each.
 - [FIRMWARE &amp; HARDWARE COMPATIBILITY CHART](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/FIRMWARE-and-HARDWARE-COMPATIBILITY-CHART)
 - [📖 Glossary](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Glossary)
 - [Legal and Responsible Use Notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice)
+- [Licensing Notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Licensing-Notice)
 - [SPECIALIZED TOPICS GUIDE](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SPECIALIZED-TOPICS-GUIDE)
 - [🛡️ Start Here - Your Complete Cybersecurity Guide Collection](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Start-Here-Your-Complete-Cybersecurity-Guide-Collection)
 - [The Ultimate Cybersecurity Master Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-Ultimate-Cybersecurity-Master-Guide)

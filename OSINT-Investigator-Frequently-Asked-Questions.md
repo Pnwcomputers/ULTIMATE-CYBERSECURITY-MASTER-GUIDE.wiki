@@ -88,7 +88,7 @@ Some Nmap modes require elevated privileges or capabilities; the OSINT case menu
 
 ## Related References
 
-[OSINT Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Open-Source-Intelligence-OSINT) · [Investigator Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OSINT-Investigator-Playbook-Case-Management-and-Evidence-Collection) · [Verification Protocol](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Documentation/REPOSITORY-VERIFICATION-PROTOCOL.md) · [Main Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home)
+[OSINT Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Open-Source-Intelligence-OSINT) · [Investigator Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OSINT-Investigator-Playbook-Case-Management-and-Evidence-Collection) · [Verification Protocol](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/maintenance/REPOSITORY-VERIFICATION-PROTOCOL.md) · [Main Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home)
 
 * * *
 

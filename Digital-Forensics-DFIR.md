@@ -16,7 +16,7 @@ For evidence media and unstable originals, start with [Drive Assessment & Forens
 
 ---
 
-**Memory reference:** [Volatility 3 cheat sheet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Volatility-3-Memory-Forensics-Guide) · [cheat-sheet audit index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Documentation/CHEATSHEET-REFERENCE-AUDIT-2026-10-31.md). Keep original memory evidence immutable; confirm supported plugin names, dependencies and symbols locally.
+**Memory reference:** [Volatility 3 cheat sheet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Volatility-3-Memory-Forensics-Guide) · [cheat-sheet audit index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/audits/CHEATSHEET-REFERENCE-AUDIT-2026-10-31.md). Keep original memory evidence immutable; confirm supported plugin names, dependencies and symbols locally.
 
 **Algorithmic evidence integrity:** [Cryptographic Hashes, Merkle Trees & Source Trust](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Algorithmic-Parallels-To-Cryptography-Encryption-and-Trust#8-integrity-merkle-trees-signed-updates--forensics) explains why SHA-256, signatures, timeline sorting and source provenance are complementary, and why a matching digest alone cannot establish chain of custody.
 

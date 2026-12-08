@@ -86,7 +86,7 @@ Keep all private infrastructure, real BSSIDs, customer identities, tokens and fo
 
 ---
 
-[Lab Verification Matrix](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Lab-SIEM-EDR-and-Hardware-Verification-Matrix) · [Documentation Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Technical-Guides-and-Cheat-Sheets) · [Verification Protocol](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Documentation/REPOSITORY-VERIFICATION-PROTOCOL.md)
+[Lab Verification Matrix](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Lab-SIEM-EDR-and-Hardware-Verification-Matrix) · [Documentation Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Technical-Guides-and-Cheat-Sheets) · [Verification Protocol](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/maintenance/REPOSITORY-VERIFICATION-PROTOCOL.md)
 
 * * *
 

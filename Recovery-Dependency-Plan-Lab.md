@@ -92,7 +92,7 @@ python3 -B -m unittest tools.tests.test_recovery_dependency_plan -v
 
 ---
 
-[Recovery dependency mapping](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Recovery-Dependency-Mapping) · [Recovery index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Incident-Recovery-and-Ransomware-Resilience) · [Verification protocol](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Documentation/REPOSITORY-VERIFICATION-PROTOCOL.md)
+[Recovery dependency mapping](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Recovery-Dependency-Mapping) · [Recovery index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Incident-Recovery-and-Ransomware-Resilience) · [Verification protocol](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/maintenance/REPOSITORY-VERIFICATION-PROTOCOL.md)
 
 * * *
 

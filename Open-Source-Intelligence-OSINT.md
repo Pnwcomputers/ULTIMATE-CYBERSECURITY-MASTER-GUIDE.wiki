@@ -32,7 +32,7 @@
 | Reference | Description |
 |---|---|
 | [OSINT Investigator Cheat Sheet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Comprehensive-OSINT-Investigator-Cheat-Sheet) | Fast syntax and field references |
-| [Cheat Sheet & Reference Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Documentation/CHEATSHEET-REFERENCE-AUDIT-2026-10-31.md) | Cross-section reference inventory |
+| [Cheat Sheet & Reference Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/audits/CHEATSHEET-REFERENCE-AUDIT-2026-10-31.md) | Cross-section reference inventory |
 
 For evidence handling, verification and case files, use the investigation playbook.
 

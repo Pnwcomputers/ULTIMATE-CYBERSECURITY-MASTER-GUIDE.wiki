@@ -3,7 +3,7 @@
 <a id="top"></a>
 
 
-**Reference index and audit status:** [Reviewed cheat sheets and references](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Documentation/CHEATSHEET-REFERENCE-AUDIT-2026-10-31.md).
+**Reference index and audit status:** [Reviewed cheat sheets and references](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/audits/CHEATSHEET-REFERENCE-AUDIT-2026-10-31.md).
 
 > [!NOTE]
 > **Selected formula and usage audit: October 31, 2026.** Numeric values are rounded; dynamic range, resonance, calibration and band limits depend on exact NanoVNA hardware, clones, firmware and test fixtures. Do not assume a calibration at one sweep range is valid across arbitrary spans. See the [NanoVNA index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/NanoVNA-Vector-Network-Analysis-Antennas-Feedlines-and-RF-Measurement) and [calibration procedures](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/nanovna-03-Calibration-and-Reference-Planes) for required prerequisites.
