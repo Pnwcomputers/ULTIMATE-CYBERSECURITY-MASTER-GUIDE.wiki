@@ -2,6 +2,16 @@
 
 <a id="diagram-and-image-asset-index"></a>
 
+**Start here**
+
+| Resource | Best for |
+|---|---|
+| [Browse the guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) | Topic-first navigation |
+| [Find a document](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Browse-by-Topic) | Full documentation catalog |
+| [Image placement notes](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Visual-Reference-Notes-and-Original-Captions) | Where diagrams are used |
+| [Visual audit record](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/audits/VISUAL-AUDIT-2026-11-02.md) | Historical inventory and limitations |
+
+
 _Visual placements updated 2026-11-25. Figures show conceptual examples unless their captions identify live evidence._
 
 Return to [the main guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) or [the visual reference notes](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Visual-Reference-Notes-and-Original-Captions).

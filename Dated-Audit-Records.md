@@ -7,6 +7,7 @@ _Last reviewed: 2026-12-07_
 
 | Record | Date | What it covers |
 |---|---|---|
+| [Professional Layout & Evidence Review](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/audits/PROFESSIONAL-LAYOUT-AND-EVIDENCE-REVIEW-2026-12-07.md) | 2026-12-07 | Full-tree inventory, navigation fixes, worker changes and sampled fact checks |
 | [External Link Recheck](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/External-Link-Recheck-December-3-2026) | 2026-12-03 | Follow-up check of external links flagged earlier |
 | [Expansion Review](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/audits/EXPANSION-REVIEW-2026-11-29.md) | 2026-11-29 | Source checks, parser corrections and test results for the November expansion |
 | [External URL Audit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/audits/EXTERNAL-LINK-AUDIT-2026-11-11.md) ([JSON](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/audits/EXTERNAL-LINK-AUDIT-2026-11-11.json)) | 2026-11-11 | Repository-wide external URL status |
