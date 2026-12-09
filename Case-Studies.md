@@ -31,8 +31,7 @@ boundaries.
 ## ⚙️ Function
 
 Connect each case to its analysis, source material, explanatory visuals, and related
-defensive guides. Enterprise incident analyses live in the Enhanced Master Guide;
-the detailed hardware cases live in this section.
+defensive guides. Enterprise incident analyses live in the Enhanced Master Guide; standalone historical and hardware cases live in this section.
 
 ## 🏆 Goal
 
@@ -61,9 +60,11 @@ engineering or operational lessons apply to a similar system.
 
 | If You Want To Understand… | Open |
 |---|---|
+| How a small accounting anomaly led to an espionage investigation | [Stalking the Wily Hacker](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Stalking-the-Wily-Hacker-The-Cuckoo-s-Egg-1986-1987) |
 | Worm propagation versus a ransomware payload | [WannaCry](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ENHANCED-CYBERSECURITY-MASTER-GUIDE#wannacry-breakdown) and [EternalBlue](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ENHANCED-CYBERSECURITY-MASTER-GUIDE#eternalblue-exploitation) |
 | A trusted update becoming an intrusion path | [SolarWinds](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ENHANCED-CYBERSECURITY-MASTER-GUIDE#solarwinds-attack) and [NotPetya](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ENHANCED-CYBERSECURITY-MASTER-GUIDE#notpetya-ransomware) |
-| Software changing a physical process | [Stuxnet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ENHANCED-CYBERSECURITY-MASTER-GUIDE#stuxnet-analysis) |
+| Software changing a physical process | [Stalking the Wily Hacker (1986–1987)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Stalking-the-Wily-Hacker-The-Cuckoo-s-Egg-1986-1987) | Early documented espionage investigation, anomaly detection and defensive deception · [Stoll's 1988 paper](https://doi.org/10.1145/42411.42412) |
+| [Stuxnet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ENHANCED-CYBERSECURITY-MASTER-GUIDE#stuxnet-analysis) |
 | A technical foothold becoming financial fraud | [Carbanak](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ENHANCED-CYBERSECURITY-MASTER-GUIDE#carbanak-apt-campaign) |
 | Historical surveillance collection pathways | [Snowden disclosures](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ENHANCED-CYBERSECURITY-MASTER-GUIDE#edward-snowden-revelations) |
 | Physical interfaces and credential trust | [Onity](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Onity-Hotel-Lock-Physical-Interface-Research-2012), [Unsaflok](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Unsaflok-Approximately-Three-Million-Hotel-Doors-2024), and [DirecTV DSS](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/DirecTV-DSS-Smart-Card-Cracking-and-Black-Sunday) |
@@ -74,7 +75,7 @@ engineering or operational lessons apply to a similar system.
 
 ## Attack Case Studies (Historical References)
 
-Each incident title opens its analysis in the Enhanced Master Guide. The source links provide external background references; the detailed hardware research entries follow below.
+Incident titles open either a standalone study or an analysis in the Enhanced Master Guide. The source links provide external background references; the detailed hardware research entries follow below.
 
 | Incident | Type |
 |---|---|
@@ -142,6 +143,12 @@ vendor advisories, court records, and later reporting.
 ---
 
 ## 📑 All Pages in Case Studies
+
+### Guides &amp; Reference
+
+- [Stalking the Wily Hacker — The Cuckoo's Egg (1986–1987)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Stalking-the-Wily-Hacker-The-Cuckoo-s-Egg-1986-1987)
+
+### hardware
 
 - [DirecTV DSS Smart-Card Cracking &amp; Black Sunday](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/DirecTV-DSS-Smart-Card-Cracking-and-Black-Sunday)
 - [EUCLEAK: ECDSA Side-Channel Exposure in Infineon Secure Elements (2024)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/EUCLEAK-ECDSA-Side-Channel-Exposure-in-Infineon-Secure-Elements-2024)

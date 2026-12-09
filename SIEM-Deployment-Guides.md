@@ -22,6 +22,8 @@
 
 Validate source content and rules before production use.
 
+**Historical detection case:** [Stalking the Wily Hacker](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Stalking-the-Wily-Hacker-The-Cuckoo-s-Egg-1986-1987) illustrates accounting reconciliation, independent logging and cross-source correlation; the tabletop uses synthetic data only.
+
 | Reference | Description |
 |---|---|
 | [Honeypot → Wazuh JSON Integration](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Honeypot-Telemetry-in-Wazuh-OpenCanary-Cowrie-DIY-and-IoT) | Forward OpenCanary, Cowrie and DIY decoy metadata |
