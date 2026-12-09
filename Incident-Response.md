@@ -6,6 +6,7 @@
 |---|---|
 | [Digital forensics](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Digital-Forensics-DFIR) | Evidence acquisition and triage |
 | [Stalking the Wily Hacker](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Stalking-the-Wily-Hacker-The-Cuckoo-s-Egg-1986-1987) | Historical incident analysis and offline response tabletop |
+| [Historical Investigations](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/History-of-Cybersecurity-and-Landmark-Investigations) | Compare worm outbreaks, espionage, coordinated response and vendor breaches |
 | [Endpoint visibility](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Endpoint-Visibility-Edr-Telemetry) | Host telemetry |
 | [SIEM & log analysis](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SIEM-Deployment-Guides) | Centralized monitoring and detection |
 | [Detection engineering](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Detection-Engineering) | Engine-verified synthetic labs |

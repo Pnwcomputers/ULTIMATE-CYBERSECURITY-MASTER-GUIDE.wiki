@@ -14,6 +14,8 @@
 
 ---
 
+**Historical tabletop collection:** [History of Cybersecurity & Landmark Investigations](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/History-of-Cybersecurity-and-Landmark-Investigations) provides synthetic incident-response scenarios, including [Solar Sunrise](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Solar-Sunrise-1998).
+
 **Training-to-field progression:** [Safe CTF and cybersecurity learning pathways](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Ethical-CTF-research-and-professional-assessment-training-pathways) maps exercises into scoped PNWC assessment and reporting workflows.
 
 **Field system:** [PNWC Cyberdeck Public Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/PNWC-Cyberdeck) covers architecture, an authorization-first assessment process and evidence-handling examples. The new [Portable Wireless Device Workflow](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Portable-Wireless-and-Field-Device-Operations-for-the-PNWC-Cyberdeck) covers Flipper, Pineapple, Bruce and Marauder as supervised field tools. The private portal is not part of this public companion.

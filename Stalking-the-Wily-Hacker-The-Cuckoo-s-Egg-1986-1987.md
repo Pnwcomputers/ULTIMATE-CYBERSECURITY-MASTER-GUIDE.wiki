@@ -103,6 +103,8 @@ Historical decisions to continue monitoring a compromised production system are 
 
 **Expected deliverable:** A short incident record distinguishing confirmed facts, uncertainties, competing explanations, evidence needs, response ownership and recommendations. A tabletop is not a validated SIEM rule or production deployment.
 
+**Continue the historical learning path:** [History of Cybersecurity & Landmark Investigations](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/History-of-Cybersecurity-and-Landmark-Investigations) · [Morris Worm](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-Morris-Worm-1988) · [Moonlight Maze](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Moonlight-Maze-Late-1990s) · [Operation Sundevil](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Operation-Sundevil-1990).
+
 ## Related Guides
 
 | Guide | Application |

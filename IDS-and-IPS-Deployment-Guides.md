@@ -25,6 +25,8 @@ Position your sensor correctly and corroborate telemetry before labeling an inci
 
 **Deception complement:** [Honeypot labs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Honeypot-Deployment-Guides) cover Raspberry Pi, ESP32-S3, VMs and [Wazuh reporting](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Honeypot-Telemetry-in-Wazuh-OpenCanary-Cowrie-DIY-and-IoT). Decoys only see attempts aimed at them and do not replace actual Wi-Fi management-frame monitoring.
 
+**Historical network defense studies:** [Morris Worm](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-Morris-Worm-1988) · [Solar Sunrise](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Solar-Sunrise-1998) · [Moonlight Maze](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Moonlight-Maze-Late-1990s).
+
 ## 🎯 Purpose
 Index for network and host intrusion detection/prevention guides, including wireless RF monitoring, wired packet inspection, turnkey NSM, and log-triggered host actions. These tools have different sensor placement, evidence, and response scopes; the guides do not guarantee complete environment coverage.
 

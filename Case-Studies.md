@@ -50,6 +50,7 @@ engineering or operational lessons apply to a similar system.
 ## 📋 Table Of Contents
 
 - [Start Here](#start-here)
+- [History of Cybersecurity & Landmark Investigations](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/History-of-Cybersecurity-and-Landmark-Investigations)
 - [Attack Case Studies](#attack-case-studies-historical-references)
 - [Hardware, RFID & Embedded Security](#hardware-rfid--embedded-security)
 - [Reading The Visuals](#reading-the-visuals)
@@ -60,11 +61,11 @@ engineering or operational lessons apply to a similar system.
 
 | If You Want To Understand… | Open |
 |---|---|
+| How cybersecurity response and digital rights evolved | [History of Cybersecurity & Landmark Investigations](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/History-of-Cybersecurity-and-Landmark-Investigations) |
 | How a small accounting anomaly led to an espionage investigation | [Stalking the Wily Hacker](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Stalking-the-Wily-Hacker-The-Cuckoo-s-Egg-1986-1987) |
 | Worm propagation versus a ransomware payload | [WannaCry](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ENHANCED-CYBERSECURITY-MASTER-GUIDE#wannacry-breakdown) and [EternalBlue](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ENHANCED-CYBERSECURITY-MASTER-GUIDE#eternalblue-exploitation) |
 | A trusted update becoming an intrusion path | [SolarWinds](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ENHANCED-CYBERSECURITY-MASTER-GUIDE#solarwinds-attack) and [NotPetya](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ENHANCED-CYBERSECURITY-MASTER-GUIDE#notpetya-ransomware) |
-| Software changing a physical process | [Stalking the Wily Hacker (1986–1987)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Stalking-the-Wily-Hacker-The-Cuckoo-s-Egg-1986-1987) | Early documented espionage investigation, anomaly detection and defensive deception · [Stoll's 1988 paper](https://doi.org/10.1145/42411.42412) |
-| [Stuxnet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ENHANCED-CYBERSECURITY-MASTER-GUIDE#stuxnet-analysis) |
+| Software changing a physical process | [Stuxnet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ENHANCED-CYBERSECURITY-MASTER-GUIDE#stuxnet-analysis) |
 | A technical foothold becoming financial fraud | [Carbanak](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ENHANCED-CYBERSECURITY-MASTER-GUIDE#carbanak-apt-campaign) |
 | Historical surveillance collection pathways | [Snowden disclosures](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ENHANCED-CYBERSECURITY-MASTER-GUIDE#edward-snowden-revelations) |
 | Physical interfaces and credential trust | [Onity](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Onity-Hotel-Lock-Physical-Interface-Research-2012), [Unsaflok](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Unsaflok-Approximately-Three-Million-Hotel-Doors-2024), and [DirecTV DSS](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/DirecTV-DSS-Smart-Card-Cracking-and-Black-Sunday) |
@@ -79,6 +80,14 @@ Incident titles open either a standalone study or an analysis in the Enhanced Ma
 
 | Incident | Type |
 |---|---|
+| [Stalking the Wily Hacker](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Stalking-the-Wily-Hacker-The-Cuckoo-s-Egg-1986-1987) | Anomaly detection and espionage investigation |
+| [Morris Worm](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-Morris-Worm-1988) | Worm propagation and CERT/CC |
+| [Operation Sundevil](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Operation-Sundevil-1990) | Computer crime investigation and digital rights |
+| [Kevin Mitnick Investigation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-Kevin-Mitnick-Investigation-1990s) | Social engineering and identity trust |
+| [Solar Sunrise](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Solar-Sunrise-1998) | Known vulnerabilities and crisis coordination |
+| [Moonlight Maze](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Moonlight-Maze-Late-1990s) | Persistent espionage and attribution limits |
+| [Operation Aurora](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Operation-Aurora-2009-2010) | Targeted corporate intrusion |
+| [RSA SecurID Breach](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-RSA-SecurID-Breach-2011) | Authentication vendor trust |
 | [Stuxnet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ENHANCED-CYBERSECURITY-MASTER-GUIDE#stuxnet-analysis) | Nation-state cyberweapon - Iranian nuclear facilities · [Technical analysis: Symantec Stuxnet dossier](https://nsarchive.gwu.edu/sites/default/files/documents/2700124/Document-44.pdf) |
 | [WannaCry](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ENHANCED-CYBERSECURITY-MASTER-GUIDE#wannacry-breakdown) | Global ransomware outbreak · [Source](https://www.cisa.gov/news-events/alerts/2017/05/12/indicators-associated-wannacry-ransomware) |
 | [EternalBlue / NSA Leak](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ENHANCED-CYBERSECURITY-MASTER-GUIDE#eternalblue-exploitation) | NSA exploit leaked by Shadow Brokers · [Source](https://www.microsoft.com/en-us/security/blog/2017/05/12/wannacrypt-ransomware-worm-targets-out-of-date-systems/) |
@@ -146,7 +155,15 @@ vendor advisories, court records, and later reporting.
 
 ### Guides &amp; Reference
 
+- [History of Cybersecurity &amp; Landmark Investigations](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/History-of-Cybersecurity-and-Landmark-Investigations)
+- [Moonlight Maze (Late 1990s)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Moonlight-Maze-Late-1990s)
+- [Operation Aurora (2009–2010)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Operation-Aurora-2009-2010)
+- [Operation Sundevil (1990)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Operation-Sundevil-1990)
+- [Solar Sunrise (1998)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Solar-Sunrise-1998)
 - [Stalking the Wily Hacker — The Cuckoo's Egg (1986–1987)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Stalking-the-Wily-Hacker-The-Cuckoo-s-Egg-1986-1987)
+- [The Kevin Mitnick Investigation (1990s)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-Kevin-Mitnick-Investigation-1990s)
+- [The Morris Worm (1988)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-Morris-Worm-1988)
+- [The RSA SecurID Breach (2011)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-RSA-SecurID-Breach-2011)
 
 ### hardware
 

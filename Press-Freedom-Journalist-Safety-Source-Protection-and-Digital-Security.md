@@ -6,6 +6,8 @@ _Last reviewed: 2026-11-01 (documentation and primary-source review; not a legal
 
 Part of [OPSEC](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Operations-Security-OPSEC) and the [Ultimate Cybersecurity Master Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home).
 
+**Historical context:** [Operation Sundevil](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Operation-Sundevil-1990) distinguishes the 1990 investigation from the separate Steve Jackson Games raid and discusses evidence scope and digital rights.
+
 > [!IMPORTANT]
 > This section supports journalists, press-freedom advocates, whistleblower-support teams and newsrooms in **lawful, preventive protection** of people and information. It is **not legal advice**. Legal privileges, search powers, compelled unlocking, data-preservation orders and retention duties vary greatly by jurisdiction and context. Involve qualified local counsel before high-risk work, border crossings or responding to a demand for access.
 

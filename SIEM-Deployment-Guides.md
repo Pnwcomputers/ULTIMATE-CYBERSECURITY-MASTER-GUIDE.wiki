@@ -20,6 +20,8 @@
 | [Awesome Detection Engineering](https://github.com/infosecB/awesome-detection-engineering) | Detection engineering resources |
 | [Curated Source Mapping](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Curated-GitHub-cybersecurity-collections-source-map-and-integration-decisions) | How external projects relate to local guides |
 
+**Historical detection studies:** [Moonlight Maze](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Moonlight-Maze-Late-1990s) · [Operation Aurora](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Operation-Aurora-2009-2010). Compare long-duration correlation with targeted endpoint events.
+
 Validate source content and rules before production use.
 
 **Historical detection case:** [Stalking the Wily Hacker](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Stalking-the-Wily-Hacker-The-Cuckoo-s-Egg-1986-1987) illustrates accounting reconciliation, independent logging and cross-source correlation; the tabletop uses synthetic data only.
