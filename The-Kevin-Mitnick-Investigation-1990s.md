@@ -57,7 +57,7 @@ A fictional help desk receives a request to reset an engineer's account without 
 - [Report Templates](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Report-Templates)
 - [Legal & Responsible Use](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice)
 
-Compare the trust and identity issues with the [RSA breach](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-RSA-SecurID-Breach-2011). Technical controls need independently verified recovery and administration processes.
+Compare the trust and identity issues with the [RSA breach](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-RSA-SecurID-Breach-2011). For Tsutomu Shimomura and other contemporaries, see [Notable Hackers, Phreakers & Security Researchers](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Notable-Hackers-Phreakers-and-Security-Researchers). Technical controls need independently verified recovery and administration processes.
 
 ## Sources & Further Reading
 

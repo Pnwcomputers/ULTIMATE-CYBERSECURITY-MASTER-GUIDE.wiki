@@ -51,6 +51,7 @@ engineering or operational lessons apply to a similar system.
 
 - [Start Here](#start-here)
 - [History of Cybersecurity & Landmark Investigations](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/History-of-Cybersecurity-and-Landmark-Investigations)
+- [Notable Hackers, Phreakers & Security Researchers](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Notable-Hackers-Phreakers-and-Security-Researchers)
 - [Attack Case Studies](#attack-case-studies-historical-references)
 - [Hardware, RFID & Embedded Security](#hardware-rfid--embedded-security)
 - [Reading The Visuals](#reading-the-visuals)
@@ -62,6 +63,7 @@ engineering or operational lessons apply to a similar system.
 | If You Want To Understand… | Open |
 |---|---|
 | How cybersecurity response and digital rights evolved | [History of Cybersecurity & Landmark Investigations](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/History-of-Cybersecurity-and-Landmark-Investigations) |
+| Who Mitnick's contemporaries, pursuers & successors were | [Notable Hackers, Phreakers & Security Researchers](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Notable-Hackers-Phreakers-and-Security-Researchers) |
 | How a small accounting anomaly led to an espionage investigation | [Stalking the Wily Hacker](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Stalking-the-Wily-Hacker-The-Cuckoo-s-Egg-1986-1987) |
 | Worm propagation versus a ransomware payload | [WannaCry](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ENHANCED-CYBERSECURITY-MASTER-GUIDE#wannacry-breakdown) and [EternalBlue](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ENHANCED-CYBERSECURITY-MASTER-GUIDE#eternalblue-exploitation) |
 | A trusted update becoming an intrusion path | [SolarWinds](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ENHANCED-CYBERSECURITY-MASTER-GUIDE#solarwinds-attack) and [NotPetya](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ENHANCED-CYBERSECURITY-MASTER-GUIDE#notpetya-ransomware) |
@@ -84,6 +86,7 @@ Incident titles open either a standalone study or an analysis in the Enhanced Ma
 | [Morris Worm](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-Morris-Worm-1988) | Worm propagation and CERT/CC |
 | [Operation Sundevil](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Operation-Sundevil-1990) | Computer crime investigation and digital rights |
 | [Kevin Mitnick Investigation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-Kevin-Mitnick-Investigation-1990s) | Social engineering and identity trust |
+| [Notable Hackers, Phreakers & Security Researchers](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Notable-Hackers-Phreakers-and-Security-Researchers) | Sourced profiles of 18 figures, from phone phreaks to bug-bounty pioneers |
 | [Solar Sunrise](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Solar-Sunrise-1998) | Known vulnerabilities and crisis coordination |
 | [Moonlight Maze](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Moonlight-Maze-Late-1990s) | Persistent espionage and attribution limits |
 | [Operation Aurora](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Operation-Aurora-2009-2010) | Targeted corporate intrusion |
@@ -157,6 +160,7 @@ vendor advisories, court records, and later reporting.
 
 - [History of Cybersecurity &amp; Landmark Investigations](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/History-of-Cybersecurity-and-Landmark-Investigations)
 - [Moonlight Maze (Late 1990s)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Moonlight-Maze-Late-1990s)
+- [Notable Hackers, Phreakers &amp; Security Researchers](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Notable-Hackers-Phreakers-and-Security-Researchers)
 - [Operation Aurora (2009–2010)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Operation-Aurora-2009-2010)
 - [Operation Sundevil (1990)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Operation-Sundevil-1990)
 - [Solar Sunrise (1998)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Solar-Sunrise-1998)
