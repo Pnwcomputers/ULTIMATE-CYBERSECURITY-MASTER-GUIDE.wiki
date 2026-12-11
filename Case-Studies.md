@@ -86,7 +86,7 @@ Incident titles open either a standalone study or an analysis in the Enhanced Ma
 | [Morris Worm](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-Morris-Worm-1988) | Worm propagation and CERT/CC |
 | [Operation Sundevil](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Operation-Sundevil-1990) | Computer crime investigation and digital rights |
 | [Kevin Mitnick Investigation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-Kevin-Mitnick-Investigation-1990s) | Social engineering and identity trust |
-| [Notable Hackers, Phreakers & Security Researchers](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Notable-Hackers-Phreakers-and-Security-Researchers) | Sourced profiles of 18 figures, from phone phreaks to bug-bounty pioneers |
+| [Notable Hackers, Phreakers & Security Researchers](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Notable-Hackers-Phreakers-and-Security-Researchers) | Sourced profiles of 21 figures, from phone phreaks to bug-bounty pioneers |
 | [Solar Sunrise](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Solar-Sunrise-1998) | Known vulnerabilities and crisis coordination |
 | [Moonlight Maze](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Moonlight-Maze-Late-1990s) | Persistent espionage and attribution limits |
 | [Operation Aurora](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Operation-Aurora-2009-2010) | Targeted corporate intrusion |
