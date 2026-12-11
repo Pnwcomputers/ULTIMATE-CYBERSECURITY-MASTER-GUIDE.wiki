@@ -52,6 +52,7 @@ engineering or operational lessons apply to a similar system.
 - [Start Here](#start-here)
 - [History of Cybersecurity & Landmark Investigations](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/History-of-Cybersecurity-and-Landmark-Investigations)
 - [Notable Hackers, Phreakers & Security Researchers](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Notable-Hackers-Phreakers-and-Security-Researchers)
+- [The Zodiac Killer Ciphers](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-Zodiac-Killer-Ciphers-1969-2020)
 - [Attack Case Studies](#attack-case-studies-historical-references)
 - [Hardware, RFID & Embedded Security](#hardware-rfid--embedded-security)
 - [Reading The Visuals](#reading-the-visuals)
@@ -63,6 +64,7 @@ engineering or operational lessons apply to a similar system.
 | If You Want To Understand… | Open |
 |---|---|
 | How cybersecurity response and digital rights evolved | [History of Cybersecurity & Landmark Investigations](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/History-of-Cybersecurity-and-Landmark-Investigations) |
+| How hobbyists broke a killer's ciphers, 51 years apart | [The Zodiac Killer Ciphers](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-Zodiac-Killer-Ciphers-1969-2020) |
 | Who Mitnick's contemporaries, pursuers & successors were | [Notable Hackers, Phreakers & Security Researchers](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Notable-Hackers-Phreakers-and-Security-Researchers) |
 | How a small accounting anomaly led to an espionage investigation | [Stalking the Wily Hacker](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Stalking-the-Wily-Hacker-The-Cuckoo-s-Egg-1986-1987) |
 | Worm propagation versus a ransomware payload | [WannaCry](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ENHANCED-CYBERSECURITY-MASTER-GUIDE#wannacry-breakdown) and [EternalBlue](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ENHANCED-CYBERSECURITY-MASTER-GUIDE#eternalblue-exploitation) |
@@ -83,6 +85,7 @@ Incident titles open either a standalone study or an analysis in the Enhanced Ma
 | Incident | Type |
 |---|---|
 | [Stalking the Wily Hacker](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Stalking-the-Wily-Hacker-The-Cuckoo-s-Egg-1986-1987) | Anomaly detection and espionage investigation |
+| [The Zodiac Killer Ciphers](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-Zodiac-Killer-Ciphers-1969-2020) | Classical cryptanalysis, crowdsourced codebreaking and verifying claimed solutions |
 | [Morris Worm](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-Morris-Worm-1988) | Worm propagation and CERT/CC |
 | [Operation Sundevil](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Operation-Sundevil-1990) | Computer crime investigation and digital rights |
 | [Kevin Mitnick Investigation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-Kevin-Mitnick-Investigation-1990s) | Social engineering and identity trust |
@@ -168,6 +171,7 @@ vendor advisories, court records, and later reporting.
 - [The Kevin Mitnick Investigation (1990s)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-Kevin-Mitnick-Investigation-1990s)
 - [The Morris Worm (1988)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-Morris-Worm-1988)
 - [The RSA SecurID Breach (2011)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-RSA-SecurID-Breach-2011)
+- [The Zodiac Killer Ciphers (1969–2020)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-Zodiac-Killer-Ciphers-1969-2020)
 
 ### hardware
 

@@ -188,6 +188,7 @@ For OpenPGP key inspection, file encryption, detached signatures and verificatio
 | **[security-keys-passkeys.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hardware-Security-Keys-FIDO2-Passkeys-and-Certification-Levels)** | FIDO2, WebAuthn, passkey types, authenticator security certification levels and audits | ✅ Reference |
 | **[solokeys-guide.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SoloKeys-and-Solo-2-FIDO2-Passkeys-and-Multi-Protocol-Keys)** | Solo 2 Secure/Hacker, key enrollment, verification, firmware and OpenPGP/PIV boundaries | ✅ Device guide |
 | **[Mary, Queen of Scots](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Mary-Queen-of-Scots-Ciphers-Codebreaking-and-Compromised-Letters)** | Historical cipher case study, intercepted correspondence, and a worked teaching example | ✅ Complete |
+| **[The Zodiac Ciphers](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-Zodiac-Ciphers-How-Z408-and-Z340-Were-Broken)** | How Z408 and Z340 were broken (cribs; homophonic substitution + transposition with AZdecrypt), why Z13/Z32 remain unverifiable, toy demo | ✅ Complete |
 | **[Deciphering workbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cipher-Types-and-a-Practical-Deciphering-Workbook)** | Cipher comparisons, worked decryption, unknown-key methods, practice exercises, and a MIT Press reading connection | ✅ Complete |
 | **[Classical/](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Classical-Ciphers-Leetspeak-and-Alternative-Alphabets)** | Classical ciphers, leetspeak, Unicode alphabets and homoglyphs, cryptanalysis (frequency analysis, Kasiski, IC), and a Python toolkit | ✅ Complete |
 
@@ -264,6 +265,7 @@ For OpenPGP key inspection, file encryption, detached signatures and verificatio
 - [🔢 Leetspeak (1337)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Leetspeak-1337)
 - [Mary, Queen of Scots: Ciphers, Codebreaking, and Compromised Letters](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Mary-Queen-of-Scots-Ciphers-Codebreaking-and-Compromised-Letters)
 - [🛡️ Security Relevance](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Security-Relevance)
+- [The Zodiac Ciphers: How Z408 &amp; Z340 Were Broken](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-Zodiac-Ciphers-How-Z408-and-Z340-Were-Broken)
 
 * * *
 

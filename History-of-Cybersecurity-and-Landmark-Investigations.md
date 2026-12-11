@@ -8,6 +8,7 @@
 
 | Period | Case | Core Lesson |
 |---|---|---|
+| 1969–2020 | [Zodiac Killer Ciphers](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-Zodiac-Killer-Ciphers-1969-2020) | Classical cryptanalysis, computing power and verifying claimed solutions |
 | 1986–1987 | [Stalking the Wily Hacker](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Stalking-the-Wily-Hacker-The-Cuckoo-s-Egg-1986-1987) | Anomaly detection, independent evidence and deception |
 | 1988 | [Morris Worm](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-Morris-Worm-1988) | Systemic trust, propagation and coordinated incident management |
 | 1990 | [Operation Sundevil](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Operation-Sundevil-1990) | Investigative authority, evidence scope and digital rights |
