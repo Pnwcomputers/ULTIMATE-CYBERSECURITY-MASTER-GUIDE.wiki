@@ -12,6 +12,9 @@
 
 </div>
 
+**Defensive counterpart:** [Hardening & Defensive Baselines](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hardening) covers the configurations these checklists test.
+
+
 ---
 
 ## 📋 Table Of Contents

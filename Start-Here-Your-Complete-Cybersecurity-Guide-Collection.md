@@ -196,6 +196,7 @@ Choose your goal, follow the linked guides, and return here for the next stage. 
 | 💻 **[Scripts](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Scripts)** | Security automation; Bash, Python, PowerShell, C, Go, Ducky scripts |
 | 🦀 **[Rust For Cybersecurity](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Rust)** | Memory safety and its limits, Cargo crates and supply-chain controls, secure coding, Rust tools and malware, and four tested offline labs |
 | 📋 **[Checklists](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Checklists)** | Pre-engagement, testing, and post-engagement checklists |
+| 🛡️ **[Hardening & Defensive Baselines](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hardening)** | Email authentication, patch management and endpoint baselines for Windows, Linux & macOS |
 | 🔬 **[Reverse Engineering](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Reverse-Engineering)** | Ghidra binary analysis, scripting, headless processing, and comparison workflows |
 | 🗄️ **[Data Engineering](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Data-Engineering)** | Phased learning path, ingestion, storage, orchestration, observability, testing, and recovery |
 | 📄 **[PDF Resources](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/PDF-Reference-Library)** | Curated PDF references and guides |
