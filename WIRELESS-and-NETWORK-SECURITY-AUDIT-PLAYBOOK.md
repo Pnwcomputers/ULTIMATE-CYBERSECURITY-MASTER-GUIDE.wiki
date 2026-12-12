@@ -9,6 +9,8 @@
 
 **Broader assessment workflow:** [Staged client audit blueprint](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/PNWC-Staged-Security-Assessment-Integration-Blueprint) connects the scope and evidence rules below to [OWASP web/API checks](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OWASP-Standards-Test-Cases-and-Nuclei-Template-Review), [M365 SCuBA](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Microsoft-365-and-Entra-Configuration-Assessment-with-CISA-ScubaGear), [SBOM checks](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Software-Supply-Chain-Assessment-and-SBOM-Workflow) and [findings/retesting](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Client-Assessment-Findings-DefectDojo-and-Retesting-Workflow) where explicitly included in customer authorization.
 
+**Device inventory and read-only configuration checks:** [Network Device CLI Reference & Cheat Sheets](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Device-CLI-Reference-and-Cheat-Sheets).
+
 ## 🎯 Purpose
 Provide a complete, engagement-ready procedure for auditing an organization's wireless and network security posture - from pre-engagement paperwork through evidence collection to final reporting - so that nothing gets skipped under time pressure and every finding is defensible.
 

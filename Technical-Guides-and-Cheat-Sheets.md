@@ -5,6 +5,7 @@
 | Resource | Best for |
 |---|---|
 | [Find every reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Browse-by-Topic) | Complete documentation catalog |
+| [Network device CLI reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Device-CLI-Reference-and-Cheat-Sheets) | OpenWrt, MikroTik RouterOS and Cisco commands and cheat sheets |
 | [CLI field commands](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CLI-Field-Cheat-Sheet-Devhints-Informed-Quick-Reference) | Command-line and operations reference |
 | [Portable device guides](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Portable-Security-Device-Field-Checkouts) | Hardware selection and checkouts |
 | [Check lab evidence](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Lab-SIEM-EDR-and-Hardware-Verification-Matrix) | Scope and verification limitations |
@@ -474,6 +475,14 @@ These are scoped coverage gaps, not nonexistent documents or promises of complet
 - [Wireshark Field Cheat Sheet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireshark-Field-Cheat-Sheet)
 - [Wireshark Master Filter List — Display, Capture and TShark](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireshark-Master-Filter-List-Display-Capture-and-TShark)
 - [Wordlists, Candidate Generation &amp; Ethical Password Auditing](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wordlists-Candidate-Generation-and-Ethical-Password-Auditing)
+
+### Network CLI
+
+- [Cisco IOS &amp; IOS XE CLI Instructions &amp; Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cisco-IOS-and-IOS-XE-CLI-Instructions-and-Reference)
+- [MikroTik RouterOS v7 CLI Instructions &amp; Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/MikroTik-RouterOS-v7-CLI-Instructions-and-Reference)
+- [Network Device CLI Reference &amp; Cheat Sheets](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Device-CLI-Reference-and-Cheat-Sheets)
+- [Network Device CLI — Cross-Vendor Field Cheat Sheet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Device-CLI-Cross-Vendor-Field-Cheat-Sheet)
+- [OpenWrt CLI Instructions &amp; Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenWrt-CLI-Instructions-and-Reference)
 
 * * *
 

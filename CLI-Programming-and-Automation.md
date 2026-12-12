@@ -11,6 +11,8 @@
 
 ## Start here
 
+**[Network Device CLI Reference & Cheat Sheets](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Device-CLI-Reference-and-Cheat-Sheets)** — vendor-specific commands, safe inspection and network automation boundaries.
+
 | I want to… | Start with |
 |---|---|
 | Pick a language or make different tools work together | [Language and interoperability guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Choose-a-CLI-language-and-make-tools-interoperate) |

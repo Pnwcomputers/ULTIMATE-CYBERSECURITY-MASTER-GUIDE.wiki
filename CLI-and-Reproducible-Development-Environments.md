@@ -8,6 +8,8 @@ Set up productive development workstations without mixing dependencies, administ
 
 [Programming Hub](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Programming) · [Development Techniques](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Practical-Programming-Techniques-and-Code-Lifecycle) · [Testing & Delivery](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Debugging-Testing-Secure-Delivery-and-Maintenance) · [AI Coding](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Assisted-and-Self-Hosted-Coding-Workflows)
 
+**Network equipment CLI:** [OpenWrt, MikroTik and Cisco reference library](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Device-CLI-Reference-and-Cheat-Sheets).
+
 ## Workstation Profiles
 
 | Profile | Starting stack | Boundary |
