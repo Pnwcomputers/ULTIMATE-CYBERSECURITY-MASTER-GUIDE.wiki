@@ -476,19 +476,39 @@ These are scoped coverage gaps, not nonexistent documents or promises of complet
 - [Wireshark Master Filter List — Display, Capture and TShark](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireshark-Master-Filter-List-Display-Capture-and-TShark)
 - [Wordlists, Candidate Generation &amp; Ethical Password Auditing](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wordlists-Candidate-Generation-and-Ethical-Password-Auditing)
 
-### Network CLI
+### Network CLI · A–F
 
+- [Cisco ASA — Security Appliance CLI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cisco-ASA-Security-Appliance-CLI)
 - [Cisco IOS &amp; IOS XE CLI Instructions &amp; Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cisco-IOS-and-IOS-XE-CLI-Instructions-and-Reference)
+- [Cisco IOS XR — Router CLI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cisco-IOS-XR-Router-CLI)
+- [Cisco Nexus — NX-OS CLI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cisco-Nexus-NX-OS-CLI)
+- [Fortinet FortiGate — FortiOS CLI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Fortinet-FortiGate-FortiOS-CLI)
+
+### Network CLI · G–M
+
+- [HPE Aruba Networking AOS-8 — Wireless Controller CLI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HPE-Aruba-Networking-AOS-8-Wireless-Controller-CLI)
+- [HPE Aruba Networking AOS-CX — Switch CLI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HPE-Aruba-Networking-AOS-CX-Switch-CLI)
 - [Juniper Junos OS — CLI Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Juniper-Junos-OS-CLI-Reference)
+- [Linux Networking — iproute2, nftables and Namespaces](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Linux-Networking-iproute2-nftables-and-Namespaces)
 - [MikroTik RouterOS v7 CLI Instructions &amp; Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/MikroTik-RouterOS-v7-CLI-Instructions-and-Reference)
+
+### Network CLI · N–S
+
 - [Netgate pfSense — CE and Plus CLI Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Netgate-pfSense-CE-and-Plus-CLI-Reference)
+- [Network Automation — Offline Drift Lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Automation-Offline-Drift-Lab)
+- [Network Configuration Management and Drift Detection](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Configuration-Management-and-Drift-Detection)
 - [Network Device CLI Reference &amp; Cheat Sheets](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Device-CLI-Reference-and-Cheat-Sheets)
 - [Network Device CLI — Cross-Vendor Field Cheat Sheet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Device-CLI-Cross-Vendor-Field-Cheat-Sheet)
 - [OpenWrt CLI Instructions &amp; Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenWrt-CLI-Instructions-and-Reference)
 - [OPNsense — CLI, PF and API Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OPNsense-CLI-PF-and-API-Reference)
 - [Python Network Automation — Multivendor Operations](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Python-Network-Automation-Multivendor-Operations)
+
+### Network CLI · T–Z
+
 - [Ubiquiti EdgeRouter — EdgeOS CLI Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Ubiquiti-EdgeRouter-EdgeOS-CLI-Reference)
 - [Ubiquiti UniFi — Gateway and Device CLI Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Ubiquiti-UniFi-Gateway-and-Device-CLI-Reference)
+- [VyOS — Routing and Firewall CLI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/VyOS-Routing-and-Firewall-CLI)
+- [Windows Networking — PowerShell and CMD](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Windows-Networking-PowerShell-and-CMD)
 
 * * *
 

@@ -51,6 +51,20 @@ Read-only inspection unless labeled otherwise. Cisco examples target IOS/IOS XE;
 
 See [UniFi](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Ubiquiti-UniFi-Gateway-and-Device-CLI-Reference), [EdgeOS](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Ubiquiti-EdgeRouter-EdgeOS-CLI-Reference), [pfSense](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Netgate-pfSense-CE-and-Plus-CLI-Reference), [OPNsense](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OPNsense-CLI-PF-and-API-Reference), [Junos](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Juniper-Junos-OS-CLI-Reference) and [Python automation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Python-Network-Automation-Multivendor-Operations) for platform boundaries and sources.
 
+## Enterprise and host CLI quick reference
+
+| Platform | Version / status | Interfaces | Routes / policy |
+|---|---|---|---|
+| [FortiOS](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Fortinet-FortiGate-FortiOS-CLI) | `get system status` | `get system interface` | `get router info routing-table all`; `show firewall policy` |
+| [AOS-CX](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HPE-Aruba-Networking-AOS-CX-Switch-CLI) | `show version` | `show interface brief` | `show ip route`; `show access-list` |
+| [AOS-8](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HPE-Aruba-Networking-AOS-8-Wireless-Controller-CLI) | `show version` | `show ap active` | `show ap database` (AP inventory, not routing) |
+| [VyOS](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/VyOS-Routing-and-Firewall-CLI) | `show version` | `show interfaces` | `show ip route` |
+| [NX-OS](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cisco-Nexus-NX-OS-CLI) | `show version` | `show interface brief` | `show ip route` |
+| [IOS XR](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cisco-IOS-XR-Router-CLI) | `show version` | `show interfaces brief` | `show route` |
+| [ASA](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cisco-ASA-Security-Appliance-CLI) | `show version` | `show interface ip brief` | `show route`; `show access-list` |
+| [Linux](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Linux-Networking-iproute2-nftables-and-Namespaces) | `uname -a` | `ip -br addr` | `ip route show`; `nft list ruleset` |
+| [Windows](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Windows-Networking-PowerShell-and-CMD) | `Get-ComputerInfo` | `Get-NetIPConfiguration` | `Get-NetRoute`; `Get-NetFirewallProfile` |
+
 ## Change-control reminders
 
 | Task (state-changing or sensitive) | OpenWrt | RouterOS | IOS/XE |

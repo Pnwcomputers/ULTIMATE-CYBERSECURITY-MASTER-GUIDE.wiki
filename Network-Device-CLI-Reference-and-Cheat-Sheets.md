@@ -17,6 +17,17 @@ Reviewed: 2026-12-11. Vendor-documentation review; no live device execution.
 | OPNsense | [OPNsense CLI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OPNsense-CLI-PF-and-API-Reference) | PF, configd, API |
 | Juniper | [Junos CLI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Juniper-Junos-OS-CLI-Reference) | Junos routers, switches and SRX |
 | Automation | [Python network automation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Python-Network-Automation-Multivendor-Operations) | Netmiko, NAPALM, Ansible and Nornir |
+| Fortinet | [Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Fortinet-FortiGate-FortiOS-CLI) | FortiGate VDOMs and policy |
+| Aruba AOS-CX | [Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HPE-Aruba-Networking-AOS-CX-Switch-CLI) | Switching and checkpoints |
+| Aruba AOS-8 | [Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HPE-Aruba-Networking-AOS-8-Wireless-Controller-CLI) | Wireless controller diagnostics |
+| VyOS | [Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/VyOS-Routing-and-Firewall-CLI) | Candidate routing and firewall configuration |
+| Cisco NX-OS | [Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cisco-Nexus-NX-OS-CLI) | Nexus switching and checkpoints |
+| Cisco IOS XR | [Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cisco-IOS-XR-Router-CLI) | Router candidate transactions |
+| Cisco ASA | [Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cisco-ASA-Security-Appliance-CLI) | Security appliance inspection |
+| Linux | [Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Linux-Networking-iproute2-nftables-and-Namespaces) | iproute2, nftables and namespaces |
+| Windows | [Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Windows-Networking-PowerShell-and-CMD) | PowerShell and CMD |
+| Configuration management | [Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Configuration-Management-and-Drift-Detection) | NetBox, Oxidized, RANCID and drift |
+| Offline automation lab | [Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Automation-Offline-Drift-Lab) | Python snapshot comparison and tests |
 | All platforms | [Cross-vendor cheat sheet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Device-CLI-Cross-Vendor-Field-Cheat-Sheet) | Fast task-to-command lookup |
 
 ## Safe operational workflow
@@ -37,6 +48,13 @@ Reviewed: 2026-12-11. Vendor-documentation review; no live device execution.
 | EdgeOS | Candidate changes require commit to apply, then save to persist. |
 | pfSense / OPNsense | Appliance configuration generates PF and services; use supported UI/API where available. |
 | Junos | Candidate changes activate on commit; confirmed commit can roll back on timeout. |
+| FortiOS | Save mode and VDOM/HA context determine change behavior. |
+| AOS-CX / NX-OS | Running changes and explicit save; platform checkpoints where supported. |
+| AOS-8 | Hierarchical management node and inherited settings; use supported management workflows. |
+| VyOS | Candidate commit and explicit save; confirmed commit recovery varies. |
+| IOS XR | Candidate commit activates configuration; commit history and confirmed commit. |
+| ASA | Running changes and write memory; FTD has a separate controller. |
+| Linux / Windows | Runtime and persistent settings depend on the OS manager or policy source. |
 
 Use SSH with verified host keys, least-privilege accounts, and management VLAN/VPN access. Serial settings depend on hardware; check the vendor manual. Avoid Telnet. Configurations, serial numbers, logs, DHCP leases, VPN details and packet captures may contain secrets or customer identifiers; keep them encrypted and redact before publishing.
 
@@ -51,7 +69,7 @@ Check both directions. Counters may not represent hardware-offloaded, FastTrack 
 
 Use a known inventory of approved targets. OpenWrt: SSH plus ubus JSON; RouterOS: authenticated API/REST where supported or SSH; IOS XE: NETCONF/RESTCONF with supported YANG models or SSH. Prefer structured output, pinned dependencies, verified host keys and read-only commands. Never interpolate untrusted values into device CLI. Record device version, timestamp, command, exit/transport errors, output completeness and redacted results. A failed or unsupported command means unknown state, not a clean audit. Test changes in a disposable lab, not a production fleet.
 
-See [Python network automation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Python-Network-Automation-Multivendor-Operations) for a dry-run-first example and tooling comparison.
+See [Python network automation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Python-Network-Automation-Multivendor-Operations) for a dry-run-first example, [configuration management](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Configuration-Management-and-Drift-Detection) for inventory and drift, and [offline automation lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Automation-Offline-Drift-Lab) for executable exercises.
 
 ## Practice labs
 
