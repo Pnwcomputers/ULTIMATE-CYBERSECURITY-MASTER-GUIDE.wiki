@@ -21,6 +21,8 @@ This section teaches programming the way a working IT and security technician us
 
 **[Network Device CLI Reference & Cheat Sheets](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Device-CLI-Reference-and-Cheat-Sheets)** — OpenWrt, MikroTik RouterOS and Cisco IOS/XE commands, configuration semantics and automation.
 
+**[Python Network Automation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Python-Network-Automation-Multivendor-Operations)** — Netmiko, NAPALM, Ansible, Nornir and vendor APIs.
+
 **[Software Engineering & Developer Productivity Handbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Software-Engineering-and-Developer-Productivity-Handbook)** — advanced patterns, Git recovery, build optimization, applied project playbooks, AI workflows and reusable templates.
 
 | Goal | Recommended Route |

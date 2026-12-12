@@ -5,7 +5,7 @@
 | Resource | Best for |
 |---|---|
 | [Find every reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Browse-by-Topic) | Complete documentation catalog |
-| [Network device CLI reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Device-CLI-Reference-and-Cheat-Sheets) | OpenWrt, MikroTik RouterOS and Cisco commands and cheat sheets |
+| [Network device CLI reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Device-CLI-Reference-and-Cheat-Sheets) | OpenWrt, MikroTik, Cisco, UniFi, EdgeOS, pfSense, OPNsense and Junos commands and cheat sheets |
 | [CLI field commands](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CLI-Field-Cheat-Sheet-Devhints-Informed-Quick-Reference) | Command-line and operations reference |
 | [Portable device guides](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Portable-Security-Device-Field-Checkouts) | Hardware selection and checkouts |
 | [Check lab evidence](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Lab-SIEM-EDR-and-Hardware-Verification-Matrix) | Scope and verification limitations |
@@ -479,10 +479,16 @@ These are scoped coverage gaps, not nonexistent documents or promises of complet
 ### Network CLI
 
 - [Cisco IOS &amp; IOS XE CLI Instructions &amp; Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cisco-IOS-and-IOS-XE-CLI-Instructions-and-Reference)
+- [Juniper Junos OS — CLI Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Juniper-Junos-OS-CLI-Reference)
 - [MikroTik RouterOS v7 CLI Instructions &amp; Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/MikroTik-RouterOS-v7-CLI-Instructions-and-Reference)
+- [Netgate pfSense — CE and Plus CLI Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Netgate-pfSense-CE-and-Plus-CLI-Reference)
 - [Network Device CLI Reference &amp; Cheat Sheets](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Device-CLI-Reference-and-Cheat-Sheets)
 - [Network Device CLI — Cross-Vendor Field Cheat Sheet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Device-CLI-Cross-Vendor-Field-Cheat-Sheet)
 - [OpenWrt CLI Instructions &amp; Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenWrt-CLI-Instructions-and-Reference)
+- [OPNsense — CLI, PF and API Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OPNsense-CLI-PF-and-API-Reference)
+- [Python Network Automation — Multivendor Operations](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Python-Network-Automation-Multivendor-Operations)
+- [Ubiquiti EdgeRouter — EdgeOS CLI Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Ubiquiti-EdgeRouter-EdgeOS-CLI-Reference)
+- [Ubiquiti UniFi — Gateway and Device CLI Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Ubiquiti-UniFi-Gateway-and-Device-CLI-Reference)
 
 * * *
 
