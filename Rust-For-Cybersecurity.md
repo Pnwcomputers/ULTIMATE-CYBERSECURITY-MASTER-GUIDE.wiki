@@ -6,7 +6,7 @@
 
 **Memory-Safe Systems Programming For Defenders, Tool Builders & Analysts**
 
-*Part of the [ULTIMATE CYBERSECURITY MASTER GUIDE](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home)*
+*Part of [Programming](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Programming) · [ULTIMATE CYBERSECURITY MASTER GUIDE](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home)*
 
 ![Focus](https://img.shields.io/badge/Focus-Rust_%26_Memory_Safety-orange?style=for-the-badge)
 ![Type](https://img.shields.io/badge/Type-Guides_%2B_Labs-blue?style=for-the-badge)
@@ -152,24 +152,8 @@ Lab code was compiled, linted with Clippy (`-D warnings`) and tested (25 tests p
 
 ---
 
-[Main Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) | [Role Navigation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Start-Here-Your-Complete-Cybersecurity-Guide-Collection) | [Legal Notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice)
-
----
-
-## 📑 All Pages in Rust
-
-### Guides &amp; Reference
-
-- [📦 Cargo, Crates &amp; Supply-Chain Security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cargo-Crates-and-Supply-Chain-Security)
-- [🦀 Rust Fundamentals For Security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Rust-Fundamentals-For-Security)
-- [🧰 Rust In Security Tooling, Platforms &amp; Malware](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Rust-In-Security-Tooling-Platforms-and-Malware)
-- [🚀 Rust Security Project Ideas](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Rust-Security-Project-Ideas)
-- [🛡️ Secure Rust Development](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Secure-Rust-Development)
-
-### labs
-
-- [🧪 Hands-On Rust Security Labs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hands-On-Rust-Security-Labs)
+[Programming Hub](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Programming) | [Main Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) | [Role Navigation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Start-Here-Your-Complete-Cybersecurity-Guide-Collection) | [Legal Notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice)
 
 * * *
 
-📂 **Folder:** [`Rust`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/tree/main/Rust) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/Rust/README.md) | 🗺️ [Browse by Topic](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Browse-by-Topic)
+📄 **Source:** [`Programming/Rust/README.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Programming/Rust/README.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/Programming/Rust/README.md) | ⬅️ [Back to Programming](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Programming)

@@ -148,7 +148,7 @@ Use a restricted account for remote development, separate CI and deployment cred
 - [Windows security workstation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Windows-Security-Workstation-Bare-Metal-and-VM-Toolkit)
 - [VS Code](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Visual-Studio-Code-The-Ultimate-Developer-Setup-Guide)
 
-- [Rust](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Rust)
+- [Rust](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Rust-For-Cybersecurity)
 - [OPSEC](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Operations-Security-OPSEC)
 - [Supply-chain assessment](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Software-Supply-Chain-Assessment-and-SBOM-Workflow)
 - [Circuit design](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Circuit-Design-and-Device-Engineering)

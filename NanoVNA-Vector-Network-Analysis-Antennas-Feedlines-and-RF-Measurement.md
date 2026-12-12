@@ -19,7 +19,7 @@ Antenna testing, impedance matching, cable fault location, and defensible RF mea
 | Resource | Description |
 |---|---|
 | [NanoVNA Field Card](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/nanovna-07-Quick-Reference-Card) | Compact measurement workflow reference |
-| [Cheat Sheet & Reference Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/audits/CHEATSHEET-REFERENCE-AUDIT-2026-10-31.md) | Related technical quick-reference material |
+| [Cheat Sheet & Reference Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Repo-Reports/audits/CHEATSHEET-REFERENCE-AUDIT-2026-10-31.md) | Related technical quick-reference material |
 
 Confirm calibration, cables, fixtures and model frequency limits before measurements.
 

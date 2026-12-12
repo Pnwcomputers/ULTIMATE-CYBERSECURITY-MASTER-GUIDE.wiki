@@ -50,7 +50,7 @@ Use the documented configuration flow and protect private settings (including `~
 
 If the problem persists, open a [GitHub issue using an appropriate template](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/.github/CONTRIBUTING.md#-reporting-issues). Provide the OS and tool versions, the exact **redacted** command, exit code, observed vs expected result, relevant sanitized stderr, and whether evidence was marked `complete`, `partial`, or `not_run`.
 
-**Related:** [Investigator Feature Matrix](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OSINT-Investigator-Playbook-Case-Management-and-Evidence-Collection#actual-feature-status) · [Manual Investigation Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OSINT-Investigation-Procedures-Guide) · [Verification Protocol](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/maintenance/REPOSITORY-VERIFICATION-PROTOCOL.md).
+**Related:** [Investigator Feature Matrix](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OSINT-Investigator-Playbook-Case-Management-and-Evidence-Collection#actual-feature-status) · [Manual Investigation Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OSINT-Investigation-Procedures-Guide) · [Verification Protocol](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Repo-Reports/maintenance/REPOSITORY-VERIFICATION-PROTOCOL.md).
 
 * * *
 

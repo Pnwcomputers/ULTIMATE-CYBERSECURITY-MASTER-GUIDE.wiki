@@ -31,7 +31,7 @@ requires a separate metadata parser. Use it on systems you are authorized to exa
 
 
 
-**Compiled, memory-safe tools:** for automation that parses untrusted files or must ship as a single binary, see [Rust For Cybersecurity](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Rust) and its tested [Rust security labs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hands-On-Rust-Security-Labs) (log triage, file triage, loopback listener audit, integrity manifests).
+**Compiled, memory-safe tools:** for automation that parses untrusted files or must ship as a single binary, see [Rust For Cybersecurity](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Rust-For-Cybersecurity) and its tested [Rust security labs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hands-On-Rust-Security-Labs) (log triage, file triage, loopback listener audit, integrity manifests).
 
 **Documentation references:** [Curated technical docs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Curated-Technical-Documentation-and-Documentation-Authoring-Resources) links to GitHub Docs, Git tutorials, and Go by Example for script review and maintenance; prefer vendor docs for current syntax.
 
@@ -41,7 +41,7 @@ requires a separate metadata parser. Use it on systems you are authorized to exa
 |---|---|
 | [Bash Cheat Sheet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bash-Scripting-Cheat-Sheet) | Shell syntax and reusable patterns |
 | [CLI Field Commands](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CLI-Field-Cheat-Sheet-Devhints-Informed-Quick-Reference) | Everyday command-line reference |
-| [Reviewed Reference Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/audits/CHEATSHEET-REFERENCE-AUDIT-2026-10-31.md) | Cross-section cheat sheets |
+| [Reviewed Reference Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Repo-Reports/audits/CHEATSHEET-REFERENCE-AUDIT-2026-10-31.md) | Cross-section cheat sheets |
 | [Tool Pinning Policy](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tool-pinning-policy) | Version and dependency controls |
 | [Curated Rubber Ducky GitHub Projects](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/USB-Rubber-Ducky-Script-Compilation-Guide#curated-github-payload-projects--popularity-compatibility--trust) | Popular official/community source libraries, GitHub popularity, firmware compatibility and code-review boundaries |
 | [Curated Bash Bunny GitHub Projects](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bash-Bunny-Payload-Setup-Guide#curated-github-bash-bunny-payload-collections--compatibility) | Official/legacy repositories, archived-status checks, helper compatibility and lab review workflow |

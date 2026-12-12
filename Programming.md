@@ -101,7 +101,7 @@ python3 -m unittest discover -s Programming/programs -p 'test_*.py' -v
 
 - [CLI Programming & Automation labs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CLI-Programming-and-Automation): interchange contracts and a three-language pipeline
 - [Bash cheat sheet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bash-Scripting-Cheat-Sheet) and [CLI field reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CLI-Field-Cheat-Sheet-Devhints-Informed-Quick-Reference)
-- [Rust for cybersecurity](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Rust) and the [Rust security labs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hands-On-Rust-Security-Labs)
+- [Rust for cybersecurity](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Rust-For-Cybersecurity) and the [Rust security labs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hands-On-Rust-Security-Labs)
 - [Algorithms for security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Algorithms): hashing, search and detection logic behind many of these tools
 - [Software supply-chain assessment](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Software-Supply-Chain-Assessment-and-SBOM-Workflow): pinning and scanning the dependencies your scripts pull in
 - [Glossary](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Glossary)
@@ -143,6 +143,19 @@ python3 -m unittest discover -s Programming/programs -p 'test_*.py' -v
 - [Reusable AI Skills, Prompts &amp; Project Instructions](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Reusable-AI-Skills-Prompts-and-Project-Instructions)
 - [🛠️ Software Engineering &amp; Developer Productivity Handbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Software-Engineering-and-Developer-Productivity-Handbook)
 - [Specification-Driven &amp; Test-Driven AI Development](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Specification-Driven-and-Test-Driven-AI-Development)
+
+### Rust
+
+- [📦 Cargo, Crates &amp; Supply-Chain Security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cargo-Crates-and-Supply-Chain-Security)
+- [🦀 Rust For Cybersecurity](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Rust-For-Cybersecurity)
+- [🦀 Rust Fundamentals For Security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Rust-Fundamentals-For-Security)
+- [🧰 Rust In Security Tooling, Platforms &amp; Malware](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Rust-In-Security-Tooling-Platforms-and-Malware)
+- [🚀 Rust Security Project Ideas](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Rust-Security-Project-Ideas)
+- [🛡️ Secure Rust Development](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Secure-Rust-Development)
+
+### Rust / labs
+
+- [🧪 Hands-On Rust Security Labs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hands-On-Rust-Security-Labs)
 
 ### labs
 

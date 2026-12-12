@@ -1211,6 +1211,68 @@ Source links open the original repository files. Guide links open the correspond
 - [Programming/Handbook/reusable-ai-development-skills.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Programming/Handbook/reusable-ai-development-skills.md) · [Read in wiki](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Reusable-AI-Skills-Prompts-and-Project-Instructions)
 - [Programming/Handbook/spec-and-test-driven-ai.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Programming/Handbook/spec-and-test-driven-ai.md) · [Read in wiki](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Specification-Driven-and-Test-Driven-AI-Development)
 
+## Programming/Rust
+
+- [Programming/Rust/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Programming/Rust/README.md) · [Read in wiki](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Rust-For-Cybersecurity)
+- [Programming/Rust/cargo-crates-and-supply-chain.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Programming/Rust/cargo-crates-and-supply-chain.md) · [Read in wiki](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cargo-Crates-and-Supply-Chain-Security)
+- [Programming/Rust/project-ideas.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Programming/Rust/project-ideas.md) · [Read in wiki](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Rust-Security-Project-Ideas)
+- [Programming/Rust/rust-fundamentals-for-security.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Programming/Rust/rust-fundamentals-for-security.md) · [Read in wiki](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Rust-Fundamentals-For-Security)
+- [Programming/Rust/rust-in-security-tooling.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Programming/Rust/rust-in-security-tooling.md) · [Read in wiki](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Rust-In-Security-Tooling-Platforms-and-Malware)
+- [Programming/Rust/secure-rust-development.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Programming/Rust/secure-rust-development.md) · [Read in wiki](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Secure-Rust-Development)
+
+## Programming/Rust/labs
+
+- [Programming/Rust/labs/.gitignore](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Programming/Rust/labs/.gitignore)
+- [Programming/Rust/labs/Cargo.lock](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Programming/Rust/labs/Cargo.lock)
+- [Programming/Rust/labs/Cargo.toml](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Programming/Rust/labs/Cargo.toml)
+- [Programming/Rust/labs/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Programming/Rust/labs/README.md) · [Read in wiki](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hands-On-Rust-Security-Labs)
+- [Programming/Rust/labs/clippy.toml](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Programming/Rust/labs/clippy.toml)
+- [Programming/Rust/labs/deny.toml](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Programming/Rust/labs/deny.toml)
+
+## Programming/Rust/labs/crates/entropy-inspector
+
+- [Programming/Rust/labs/crates/entropy-inspector/Cargo.toml](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Programming/Rust/labs/crates/entropy-inspector/Cargo.toml)
+
+## Programming/Rust/labs/crates/entropy-inspector/src
+
+- [Programming/Rust/labs/crates/entropy-inspector/src/lib.rs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Programming/Rust/labs/crates/entropy-inspector/src/lib.rs)
+- [Programming/Rust/labs/crates/entropy-inspector/src/main.rs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Programming/Rust/labs/crates/entropy-inspector/src/main.rs)
+
+## Programming/Rust/labs/crates/integrity-manifest
+
+- [Programming/Rust/labs/crates/integrity-manifest/Cargo.toml](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Programming/Rust/labs/crates/integrity-manifest/Cargo.toml)
+
+## Programming/Rust/labs/crates/integrity-manifest/src
+
+- [Programming/Rust/labs/crates/integrity-manifest/src/lib.rs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Programming/Rust/labs/crates/integrity-manifest/src/lib.rs)
+- [Programming/Rust/labs/crates/integrity-manifest/src/main.rs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Programming/Rust/labs/crates/integrity-manifest/src/main.rs)
+
+## Programming/Rust/labs/crates/log-triage
+
+- [Programming/Rust/labs/crates/log-triage/Cargo.toml](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Programming/Rust/labs/crates/log-triage/Cargo.toml)
+
+## Programming/Rust/labs/crates/log-triage/src
+
+- [Programming/Rust/labs/crates/log-triage/src/lib.rs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Programming/Rust/labs/crates/log-triage/src/lib.rs)
+- [Programming/Rust/labs/crates/log-triage/src/main.rs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Programming/Rust/labs/crates/log-triage/src/main.rs)
+
+## Programming/Rust/labs/crates/log-triage/tests
+
+- [Programming/Rust/labs/crates/log-triage/tests/fixture.rs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Programming/Rust/labs/crates/log-triage/tests/fixture.rs)
+
+## Programming/Rust/labs/crates/loopback-port-check
+
+- [Programming/Rust/labs/crates/loopback-port-check/Cargo.toml](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Programming/Rust/labs/crates/loopback-port-check/Cargo.toml)
+
+## Programming/Rust/labs/crates/loopback-port-check/src
+
+- [Programming/Rust/labs/crates/loopback-port-check/src/lib.rs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Programming/Rust/labs/crates/loopback-port-check/src/lib.rs)
+- [Programming/Rust/labs/crates/loopback-port-check/src/main.rs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Programming/Rust/labs/crates/loopback-port-check/src/main.rs)
+
+## Programming/Rust/labs/fixtures
+
+- [Programming/Rust/labs/fixtures/synthetic-ssh-auth.txt](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Programming/Rust/labs/fixtures/synthetic-ssh-auth.txt)
+
 ## Programming/labs
 
 - [Programming/labs/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Programming/labs/README.md) · [Read in wiki](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Offline-Programming-Lifecycle-Lab)
@@ -1256,38 +1318,38 @@ Source links open the original repository files. Guide links open the correspond
 
 - [Programming/tools/build_script_index.py](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Programming/tools/build_script_index.py)
 
-## Reports
+## Repo-Reports
 
-- [Reports/AUDIT_FINDINGS.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/AUDIT_FINDINGS.md)
-- [Reports/AUDIT_REPORT.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/AUDIT_REPORT.md)
-- [Reports/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/README.md) · [Read in wiki](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Reports)
-- [Reports/REVIEW_2026-11-19.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/REVIEW_2026-11-19.md) · [Read in wiki](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Whole-Repository-Review-2026-11-19)
-- [Reports/REVIEW_2026-11-28.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/REVIEW_2026-11-28.md) · [Read in wiki](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Factual-Accuracy-Review-2026-11-28)
-- [Reports/SECURITY_REMEDIATION_PLAN.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/SECURITY_REMEDIATION_PLAN.md)
+- [Repo-Reports/AUDIT_FINDINGS.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Repo-Reports/AUDIT_FINDINGS.md)
+- [Repo-Reports/AUDIT_REPORT.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Repo-Reports/AUDIT_REPORT.md)
+- [Repo-Reports/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Repo-Reports/README.md) · [Read in wiki](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Repo-Reports)
+- [Repo-Reports/REVIEW_2026-11-19.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Repo-Reports/REVIEW_2026-11-19.md) · [Read in wiki](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Whole-Repository-Review-2026-11-19)
+- [Repo-Reports/REVIEW_2026-11-28.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Repo-Reports/REVIEW_2026-11-28.md) · [Read in wiki](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Factual-Accuracy-Review-2026-11-28)
+- [Repo-Reports/SECURITY_REMEDIATION_PLAN.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Repo-Reports/SECURITY_REMEDIATION_PLAN.md)
 
-## Reports/audits
+## Repo-Reports/audits
 
-- [Reports/audits/CHEATSHEET-REFERENCE-AUDIT-2026-10-31.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/audits/CHEATSHEET-REFERENCE-AUDIT-2026-10-31.md)
-- [Reports/audits/EXPANSION-REVIEW-2026-11-29.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/audits/EXPANSION-REVIEW-2026-11-29.md)
-- [Reports/audits/EXTERNAL-LINK-AUDIT-2026-11-11.json](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/audits/EXTERNAL-LINK-AUDIT-2026-11-11.json)
-- [Reports/audits/EXTERNAL-LINK-AUDIT-2026-11-11.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/audits/EXTERNAL-LINK-AUDIT-2026-11-11.md)
-- [Reports/audits/EXTERNAL-LINK-RECHECK-2026-12-03.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/audits/EXTERNAL-LINK-RECHECK-2026-12-03.md) · [Read in wiki](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/External-Link-Recheck-December-3-2026)
-- [Reports/audits/INTEGRATION-QUALITY-REVIEW-2026-11-03.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/audits/INTEGRATION-QUALITY-REVIEW-2026-11-03.md)
-- [Reports/audits/MARKDOWN-EMPTY-CELL-REVIEW-2026-11-11.json](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/audits/MARKDOWN-EMPTY-CELL-REVIEW-2026-11-11.json)
-- [Reports/audits/MARKDOWN-EMPTY-CELL-REVIEW-2026-11-11.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/audits/MARKDOWN-EMPTY-CELL-REVIEW-2026-11-11.md)
-- [Reports/audits/PROFESSIONAL-LAYOUT-AND-EVIDENCE-REVIEW-2026-12-07.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/audits/PROFESSIONAL-LAYOUT-AND-EVIDENCE-REVIEW-2026-12-07.md)
-- [Reports/audits/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/audits/README.md) · [Read in wiki](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Dated-Audit-Records)
-- [Reports/audits/VISUAL-AUDIT-2026-11-02.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/audits/VISUAL-AUDIT-2026-11-02.md)
+- [Repo-Reports/audits/CHEATSHEET-REFERENCE-AUDIT-2026-10-31.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Repo-Reports/audits/CHEATSHEET-REFERENCE-AUDIT-2026-10-31.md)
+- [Repo-Reports/audits/EXPANSION-REVIEW-2026-11-29.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Repo-Reports/audits/EXPANSION-REVIEW-2026-11-29.md)
+- [Repo-Reports/audits/EXTERNAL-LINK-AUDIT-2026-11-11.json](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Repo-Reports/audits/EXTERNAL-LINK-AUDIT-2026-11-11.json)
+- [Repo-Reports/audits/EXTERNAL-LINK-AUDIT-2026-11-11.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Repo-Reports/audits/EXTERNAL-LINK-AUDIT-2026-11-11.md)
+- [Repo-Reports/audits/EXTERNAL-LINK-RECHECK-2026-12-03.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Repo-Reports/audits/EXTERNAL-LINK-RECHECK-2026-12-03.md) · [Read in wiki](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/External-Link-Recheck-December-3-2026)
+- [Repo-Reports/audits/INTEGRATION-QUALITY-REVIEW-2026-11-03.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Repo-Reports/audits/INTEGRATION-QUALITY-REVIEW-2026-11-03.md)
+- [Repo-Reports/audits/MARKDOWN-EMPTY-CELL-REVIEW-2026-11-11.json](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Repo-Reports/audits/MARKDOWN-EMPTY-CELL-REVIEW-2026-11-11.json)
+- [Repo-Reports/audits/MARKDOWN-EMPTY-CELL-REVIEW-2026-11-11.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Repo-Reports/audits/MARKDOWN-EMPTY-CELL-REVIEW-2026-11-11.md)
+- [Repo-Reports/audits/PROFESSIONAL-LAYOUT-AND-EVIDENCE-REVIEW-2026-12-07.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Repo-Reports/audits/PROFESSIONAL-LAYOUT-AND-EVIDENCE-REVIEW-2026-12-07.md)
+- [Repo-Reports/audits/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Repo-Reports/audits/README.md) · [Read in wiki](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Dated-Audit-Records)
+- [Repo-Reports/audits/VISUAL-AUDIT-2026-11-02.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Repo-Reports/audits/VISUAL-AUDIT-2026-11-02.md)
 
-## Reports/maintenance
+## Repo-Reports/maintenance
 
-- [Reports/maintenance/AUDIT-QUEUE-DISPOSITIONS.json](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/maintenance/AUDIT-QUEUE-DISPOSITIONS.json)
-- [Reports/maintenance/BRANCH-PROTECTION-SETUP.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/maintenance/BRANCH-PROTECTION-SETUP.md)
-- [Reports/maintenance/HTTP-LINKS-CLASSIFICATION.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/maintenance/HTTP-LINKS-CLASSIFICATION.md)
-- [Reports/maintenance/MARKDOWN-COMPLETENESS-DISPOSITIONS.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/maintenance/MARKDOWN-COMPLETENESS-DISPOSITIONS.md)
-- [Reports/maintenance/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/maintenance/README.md) · [Read in wiki](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Maintainer-Process)
-- [Reports/maintenance/REPOSITORY-MAINTENANCE-OPERATIONS.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/maintenance/REPOSITORY-MAINTENANCE-OPERATIONS.md)
-- [Reports/maintenance/REPOSITORY-VERIFICATION-PROTOCOL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/maintenance/REPOSITORY-VERIFICATION-PROTOCOL.md)
+- [Repo-Reports/maintenance/AUDIT-QUEUE-DISPOSITIONS.json](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Repo-Reports/maintenance/AUDIT-QUEUE-DISPOSITIONS.json)
+- [Repo-Reports/maintenance/BRANCH-PROTECTION-SETUP.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Repo-Reports/maintenance/BRANCH-PROTECTION-SETUP.md)
+- [Repo-Reports/maintenance/HTTP-LINKS-CLASSIFICATION.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Repo-Reports/maintenance/HTTP-LINKS-CLASSIFICATION.md)
+- [Repo-Reports/maintenance/MARKDOWN-COMPLETENESS-DISPOSITIONS.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Repo-Reports/maintenance/MARKDOWN-COMPLETENESS-DISPOSITIONS.md)
+- [Repo-Reports/maintenance/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Repo-Reports/maintenance/README.md) · [Read in wiki](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Maintainer-Process)
+- [Repo-Reports/maintenance/REPOSITORY-MAINTENANCE-OPERATIONS.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Repo-Reports/maintenance/REPOSITORY-MAINTENANCE-OPERATIONS.md)
+- [Repo-Reports/maintenance/REPOSITORY-VERIFICATION-PROTOCOL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Repo-Reports/maintenance/REPOSITORY-VERIFICATION-PROTOCOL.md)
 
 ## ReverseEngineering
 
@@ -1297,68 +1359,6 @@ Source links open the original repository files. Guide links open the correspond
 - [ReverseEngineering/remnux-malware-analysis-guide.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/ReverseEngineering/remnux-malware-analysis-guide.md) · [Read in wiki](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/REMnux-Malware-Analysis-Reverse-Engineering-and-DFIR-Workstation-Guide)
 - [ReverseEngineering/vx-underground.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/ReverseEngineering/vx-underground.md) · [Read in wiki](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/vx-underground-Malware-Research-Library)
 - [ReverseEngineering/yara-x-rule-lab.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/ReverseEngineering/yara-x-rule-lab.md) · [Read in wiki](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/YARA-X-Rule-Authoring-and-Malware-Triage-Lab)
-
-## Rust
-
-- [Rust/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Rust/README.md) · [Read in wiki](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Rust)
-- [Rust/cargo-crates-and-supply-chain.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Rust/cargo-crates-and-supply-chain.md) · [Read in wiki](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cargo-Crates-and-Supply-Chain-Security)
-- [Rust/project-ideas.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Rust/project-ideas.md) · [Read in wiki](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Rust-Security-Project-Ideas)
-- [Rust/rust-fundamentals-for-security.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Rust/rust-fundamentals-for-security.md) · [Read in wiki](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Rust-Fundamentals-For-Security)
-- [Rust/rust-in-security-tooling.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Rust/rust-in-security-tooling.md) · [Read in wiki](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Rust-In-Security-Tooling-Platforms-and-Malware)
-- [Rust/secure-rust-development.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Rust/secure-rust-development.md) · [Read in wiki](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Secure-Rust-Development)
-
-## Rust/labs
-
-- [Rust/labs/.gitignore](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Rust/labs/.gitignore)
-- [Rust/labs/Cargo.lock](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Rust/labs/Cargo.lock)
-- [Rust/labs/Cargo.toml](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Rust/labs/Cargo.toml)
-- [Rust/labs/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Rust/labs/README.md) · [Read in wiki](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hands-On-Rust-Security-Labs)
-- [Rust/labs/clippy.toml](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Rust/labs/clippy.toml)
-- [Rust/labs/deny.toml](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Rust/labs/deny.toml)
-
-## Rust/labs/crates/entropy-inspector
-
-- [Rust/labs/crates/entropy-inspector/Cargo.toml](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Rust/labs/crates/entropy-inspector/Cargo.toml)
-
-## Rust/labs/crates/entropy-inspector/src
-
-- [Rust/labs/crates/entropy-inspector/src/lib.rs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Rust/labs/crates/entropy-inspector/src/lib.rs)
-- [Rust/labs/crates/entropy-inspector/src/main.rs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Rust/labs/crates/entropy-inspector/src/main.rs)
-
-## Rust/labs/crates/integrity-manifest
-
-- [Rust/labs/crates/integrity-manifest/Cargo.toml](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Rust/labs/crates/integrity-manifest/Cargo.toml)
-
-## Rust/labs/crates/integrity-manifest/src
-
-- [Rust/labs/crates/integrity-manifest/src/lib.rs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Rust/labs/crates/integrity-manifest/src/lib.rs)
-- [Rust/labs/crates/integrity-manifest/src/main.rs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Rust/labs/crates/integrity-manifest/src/main.rs)
-
-## Rust/labs/crates/log-triage
-
-- [Rust/labs/crates/log-triage/Cargo.toml](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Rust/labs/crates/log-triage/Cargo.toml)
-
-## Rust/labs/crates/log-triage/src
-
-- [Rust/labs/crates/log-triage/src/lib.rs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Rust/labs/crates/log-triage/src/lib.rs)
-- [Rust/labs/crates/log-triage/src/main.rs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Rust/labs/crates/log-triage/src/main.rs)
-
-## Rust/labs/crates/log-triage/tests
-
-- [Rust/labs/crates/log-triage/tests/fixture.rs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Rust/labs/crates/log-triage/tests/fixture.rs)
-
-## Rust/labs/crates/loopback-port-check
-
-- [Rust/labs/crates/loopback-port-check/Cargo.toml](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Rust/labs/crates/loopback-port-check/Cargo.toml)
-
-## Rust/labs/crates/loopback-port-check/src
-
-- [Rust/labs/crates/loopback-port-check/src/lib.rs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Rust/labs/crates/loopback-port-check/src/lib.rs)
-- [Rust/labs/crates/loopback-port-check/src/main.rs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Rust/labs/crates/loopback-port-check/src/main.rs)
-
-## Rust/labs/fixtures
-
-- [Rust/labs/fixtures/synthetic-ssh-auth.txt](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Rust/labs/fixtures/synthetic-ssh-auth.txt)
 
 ## SDR
 

@@ -92,7 +92,7 @@ For installers, check OS/architecture, dependencies, permissions and free space;
 - [SBOM & dependency analysis](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SBOM-and-Dependency-Analysis)
 - [Signing & provenance](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Signing-and-Provenance)
 - [AI verification](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Fact-Checking-Independent-Verification-and-AI-Agent-Audits)
-- [Repository verification protocol](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/maintenance/REPOSITORY-VERIFICATION-PROTOCOL.md)
+- [Repository verification protocol](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Repo-Reports/maintenance/REPOSITORY-VERIFICATION-PROTOCOL.md)
 - [Script templates](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Script-Templates-Safe-Starting-Points)
 
 ---

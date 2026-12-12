@@ -10,7 +10,7 @@
 **Scope:** Practical Linux, shell, network, transfer, Git and container commands for
 authorized IT administration, security assessments and incident-response labs.
 
-[Cheat sheet index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/audits/CHEATSHEET-REFERENCE-AUDIT-2026-10-31.md) ·
+[Cheat sheet index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Repo-Reports/audits/CHEATSHEET-REFERENCE-AUDIT-2026-10-31.md) ·
 [Linux](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Linux-Command-Cheat-Sheet-and-Reference-Debian-Based) ·
 [Bash scripting](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bash-Scripting-Cheat-Sheet) ·
 [Runnable CLI programs and templates](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CLI-Programming-and-Automation) ·

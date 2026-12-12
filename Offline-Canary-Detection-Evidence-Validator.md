@@ -72,7 +72,7 @@ This strict validator rejects timezone-less or malformed timestamps, mismatched 
 
 ## Related Resources
 
-[Lab/Hardware Verification Matrix](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Lab-SIEM-EDR-and-Hardware-Verification-Matrix) · [Wazuh Synthetic Rule Validation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wazuh-Synthetic-Rule-Validation-and-Recovery) · [Verification Protocol](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/maintenance/REPOSITORY-VERIFICATION-PROTOCOL.md) · [Case Studies](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Case-Studies)
+[Lab/Hardware Verification Matrix](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Lab-SIEM-EDR-and-Hardware-Verification-Matrix) · [Wazuh Synthetic Rule Validation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wazuh-Synthetic-Rule-Validation-and-Recovery) · [Verification Protocol](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Repo-Reports/maintenance/REPOSITORY-VERIFICATION-PROTOCOL.md) · [Case Studies](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Case-Studies)
 
 * * *
 

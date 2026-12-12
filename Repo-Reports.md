@@ -26,9 +26,9 @@ Make past review decisions traceable while making clear which document is curren
 |---|---|---|
 | [Factual Accuracy Review](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Factual-Accuracy-Review-2026-11-28) | 2026-11-28 | Most recent repository-wide review: method, results, owner decisions and limits |
 | [Whole Repository Review](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Whole-Repository-Review-2026-11-19) | 2026-11-19 | Earlier broad review and its section-by-section follow-ups |
-| [Audit Report — Planning Deliverables](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/AUDIT_REPORT.md) | 2026-08-03 (status notes updated later) | Historical planning proposals; holds the canonical-source table and expansion status |
-| [Audit Findings Register](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/AUDIT_FINDINGS.md) | 2026-08-03 | Historical findings register; read its scope notice |
-| [Repository Security Remediation & Staging Plan](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/SECURITY_REMEDIATION_PLAN.md) | 2026-10-12 | Historical draft; re-verify claims against the current branch |
+| [Audit Report — Planning Deliverables](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Repo-Reports/AUDIT_REPORT.md) | 2026-08-03 (status notes updated later) | Historical planning proposals; holds the canonical-source table and expansion status |
+| [Audit Findings Register](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Repo-Reports/AUDIT_FINDINGS.md) | 2026-08-03 | Historical findings register; read its scope notice |
+| [Repository Security Remediation & Staging Plan](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Repo-Reports/SECURITY_REMEDIATION_PLAN.md) | 2026-10-12 | Historical draft; re-verify claims against the current branch |
 
 ## 🗂️ Folders
 
@@ -38,18 +38,18 @@ Make past review decisions traceable while making clear which document is curren
 | [Maintainer Process](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Maintainer-Process) | Verification protocol, automation roles, branch protection and recorded audit decisions |
 
 > [!NOTE]
-> For the current verification process, use the [Repository Verification & Content Completeness Protocol](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/maintenance/REPOSITORY-VERIFICATION-PROTOCOL.md). The reports above are dated records, not current certifications.
+> For the current verification process, use the [Repository Verification & Content Completeness Protocol](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Repo-Reports/maintenance/REPOSITORY-VERIFICATION-PROTOCOL.md). The reports above are dated records, not current certifications.
 
 ## Related Files
 
-- [Repository Verification & Content Completeness Protocol](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/maintenance/REPOSITORY-VERIFICATION-PROTOCOL.md)
+- [Repository Verification & Content Completeness Protocol](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Repo-Reports/maintenance/REPOSITORY-VERIFICATION-PROTOCOL.md)
 - [Lab, SIEM/EDR & Hardware Verification Matrix](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Lab-SIEM-EDR-and-Hardware-Verification-Matrix)
 - [CHANGELOG](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/CHANGELOG.md)
 - [Documentation Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Browse-by-Topic)
 
 ---
 
-## 📑 All Pages in Reports
+## 📑 All Pages in Repo Reports
 
 ### Guides &amp; Reference
 
@@ -67,4 +67,4 @@ Make past review decisions traceable while making clear which document is curren
 
 * * *
 
-📂 **Folder:** [`Reports`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/tree/main/Reports) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/Reports/README.md) | 🗺️ [Browse by Topic](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Browse-by-Topic)
+📂 **Folder:** [`Repo-Reports`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/tree/main/Repo-Reports) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/Repo-Reports/README.md) | 🗺️ [Browse by Topic](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Browse-by-Topic)

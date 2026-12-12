@@ -145,7 +145,7 @@ Ratings are relative and assume typical use, not theoretical limits.
 - [Combining Languages](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Combining-Languages-Patterns-Compatibility-and-Pitfalls): how these languages hand data to each other, and the incompatibilities to watch for
 - [Security & Operations Uses](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Security-and-Operations-Uses-Defense-Testing-Operations-and-Record-Keeping): task-by-task language choices with repository examples
 - [Language and interoperability contract guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Choose-a-CLI-language-and-make-tools-interoperate)
-- [Rust for cybersecurity](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Rust)
+- [Rust for cybersecurity](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Rust-For-Cybersecurity)
 - [endoflife.date](https://endoflife.date/) for current support windows of every runtime named here
 
 ---
