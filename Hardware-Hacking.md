@@ -136,6 +136,13 @@ The [Case Studies Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-
 | [DirecTV DSS Cards & Black Sunday](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/DirecTV-DSS-Smart-Card-Cracking-and-Black-Sunday) | Smart-card authorization & countermeasure recovery | [Threat Modeling](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Chapter-1-Threat-Modeling-for-Hardware-Security) |
 | [Xerox DocuColor Tracking Dots](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Xerox-DocuColor-Machine-Identification-Code-Decoding) | Hidden physical-output metadata & privacy | [OPSEC](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Operations-Security-OPSEC) |
 
+## Automotive & Medical Device Security
+
+| Guide | Scope |
+|---|---|
+| [Automotive & CAN Bus Security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Automotive-and-CAN-Bus-Security) | In-vehicle buses, attack surfaces, UN R155/R156, ISO/SAE 21434, the BIS connected-vehicle rule, and a virtual-CAN lab |
+| [Medical Device Security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Medical-Device-Security) | FDA Section 524B and premarket guidance, SBOMs, and protecting devices in clinics |
+
 ---
 
 ## 📂 Chapter Guides
@@ -572,6 +579,7 @@ Reviewed: November 2026
 
 ### Guides &amp; Reference
 
+- [Automotive &amp; CAN Bus Security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Automotive-and-CAN-Bus-Security)
 - [🏴‍☠️ Bus Pirate](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bus-Pirate)
 - [Chapter 1: Threat Modeling for Hardware Security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Chapter-1-Threat-Modeling-for-Hardware-Security)
 - [Chapter 2: Electrical Fundamentals](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Chapter-2-Electrical-Fundamentals)
@@ -584,6 +592,7 @@ Reviewed: November 2026
 - [🔍 InnoMaker LA1010 USB Logic Analyzer](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/InnoMaker-LA1010-USB-Logic-Analyzer)
 - [🕷️ JTAGulator](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/JTAGulator)
 - [M5StickC Plus2 — HackStarterPack lab integration](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/M5StickC-Plus2-HackStarterPack-lab-integration)
+- [Medical Device Security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Medical-Device-Security)
 - [Pico-Ducky: Safe USB HID Setup &amp; Validation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Pico-Ducky-Safe-USB-HID-Setup-and-Validation)
 - [💾 T48 TL866-3G IC Programmer](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/T48-TL866-3G-IC-Programmer)
 - [USB-to-UART Adapter (CH340 / FT232R)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/USB-to-UART-Adapter-CH340-FT232R)

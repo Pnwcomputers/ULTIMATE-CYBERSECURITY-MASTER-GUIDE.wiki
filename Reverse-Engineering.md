@@ -82,6 +82,7 @@ Practice only in an isolated lab: [Homelab](https://github.com/Pnwcomputers/ULTI
 | If you need… | Open |
 | --- | --- |
 | Build a malware-analysis and DFIR lab with REMnux | [REMnux Malware Analysis Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/REMnux-Malware-Analysis-Reverse-Engineering-and-DFIR-Workstation-Guide) |
+| Run samples safely and watch their behavior (FLARE-VM, Procmon, x64dbg, CAPE) | [Dynamic Malware Analysis](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Dynamic-Malware-Analysis-Sandboxes-and-Debuggers) |
 | The full standalone guide | [ghidra-guide-index.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Ghidra-Master-Guide) |
 | Official release zip only | [Ghidra Releases](https://github.com/NationalSecurityAgency/ghidra/releases) (`ghidra_<version>_PUBLIC_<date>.zip`) |
 | Current JDK / launch / server notes | [GettingStarted.md](https://github.com/NationalSecurityAgency/ghidra/blob/master/GhidraDocs/GettingStarted.md) |
@@ -153,6 +154,7 @@ Need a pipeline, not a GUI?
 
 ## 📑 All Pages in Reverse Engineering
 
+- [Dynamic Malware Analysis: Sandboxes &amp; Debuggers](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Dynamic-Malware-Analysis-Sandboxes-and-Debuggers)
 - [🔍 Ghidra Master Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Ghidra-Master-Guide)
 - [🧪 REMnux — Malware Analysis, Reverse Engineering &amp; DFIR Workstation Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/REMnux-Malware-Analysis-Reverse-Engineering-and-DFIR-Workstation-Guide)
 - [🦠 vx-underground: Malware Research Library](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/vx-underground-Malware-Research-Library)

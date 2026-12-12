@@ -10,6 +10,7 @@
 | [Endpoint visibility](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Endpoint-Visibility-Edr-Telemetry) | Host telemetry |
 | [SIEM & log analysis](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SIEM-Deployment-Guides) | Centralized monitoring and detection |
 | [Detection engineering](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Detection-Engineering) | Engine-verified synthetic labs |
+| [Threat hunting](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Threat-Hunting) | PEAK hunt types, ABLE hypotheses, starter hunt library, ATT&CK v19/v20 tactic changes |
 | [IDS & IPS](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/IDS-and-IPS-Deployment-Guides) | Network and wireless monitoring |
 
 
@@ -374,6 +375,7 @@ We welcome contributions from SOC Analysts, Threat Hunters, and Incident Respond
 ### Guides &amp; Reference
 
 - [📊 Log Aggregation &amp; Visibility Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Log-Aggregation-and-Visibility-Guide)
+- [Threat Hunting](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Threat-Hunting)
 - [📖 Wireless Intrusion &amp; Unauthorized Network Access](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireless-Intrusion-and-Unauthorized-Network-Access)
 
 ### Detection Engineering

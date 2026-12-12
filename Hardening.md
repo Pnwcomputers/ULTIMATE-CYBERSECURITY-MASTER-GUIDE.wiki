@@ -45,6 +45,12 @@ Give a small IT team or a consultant a repeatable baseline they can apply to a n
 | [Vulnerability & Patch Management](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Vulnerability-and-Patch-Management) | Asset inventory, CVSS 4.0, EPSS v4, CISA KEV, SSVC, patch timelines and the 2026 NVD changes |
 | [Windows Endpoint Hardening](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Windows-Endpoint-Hardening) | Microsoft security baselines, Windows LAPS, ASR rules, BitLocker, Administrator protection and Defender |
 | [Linux & macOS Endpoint Hardening](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Linux-and-macOS-Endpoint-Hardening) | CIS benchmarks, Ubuntu Security Guide, SSH, updates, mSCP, FileVault and Gatekeeper |
+| [Zero Trust Architecture](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Zero-Trust-Architecture) | NIST SP 800-207 and SP 1800-35, CISA maturity model, a practical path for small organizations |
+| [Security Awareness & Phishing Simulation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Security-Awareness-and-Phishing-Simulation) | What the evidence says, behaviors to train, simulation ethics and better metrics |
+| [Deepfake & Voice-Clone Defense](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Deepfake-and-Voice-Clone-Defense) | AI impersonation cases, callback and two-person controls, tabletop |
+| [Vendor & Third-Party Risk](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Vendor-and-Third-Party-Risk) | Tiering, evidence, contract clauses and vendor access control |
+| [Small-Business Security Program](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Small-Business-Security-Program) | CSF 2.0 on one page, first 30 days, insurer evidence, FTC Safeguards Rule, WA/OR breach laws |
+| [OT, ICS & SCADA Security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OT-ICS-and-SCADA-Security) | OT vs IT, Purdue model, NIST 800-82r3, ISA/IEC 62443, CISA's five primary OT mitigations, passive assessment |
 
 ## 🧭 Suggested Order For A New Environment
 
@@ -85,10 +91,16 @@ flowchart LR
 
 ## 📑 All Pages in Hardening
 
+- [Deepfake &amp; Voice-Clone Defense](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Deepfake-and-Voice-Clone-Defense)
 - [Email Authentication &amp; BEC Defense](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Email-Authentication-and-BEC-Defense)
 - [Linux &amp; macOS Endpoint Hardening](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Linux-and-macOS-Endpoint-Hardening)
+- [OT, ICS &amp; SCADA Security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OT-ICS-and-SCADA-Security)
+- [Security Awareness &amp; Phishing Simulation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Security-Awareness-and-Phishing-Simulation)
+- [Small-Business Security Program](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Small-Business-Security-Program)
+- [Vendor &amp; Third-Party Risk](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Vendor-and-Third-Party-Risk)
 - [Vulnerability &amp; Patch Management](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Vulnerability-and-Patch-Management)
 - [Windows Endpoint Hardening](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Windows-Endpoint-Hardening)
+- [Zero Trust Architecture](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Zero-Trust-Architecture)
 
 * * *
 

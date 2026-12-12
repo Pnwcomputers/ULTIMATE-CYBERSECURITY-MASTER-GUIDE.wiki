@@ -2,6 +2,8 @@
 
 _Last reviewed: 2026-11-29 (release metadata rechecked; one engine-verified lab; see its evidence section for what CI observed)_
 
+**Related:** [Threat Hunting](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Threat-Hunting) turns hunt findings into detections.
+
 **Prerequisites:** [Incident Response index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Incident-Response) · [Detection content validation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Detection-Engineering-Sigma-Elastic-and-Wazuh) · [Wazuh deployment](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wazuh-Deployment-Guide).
 
 ## 🎯 Purpose

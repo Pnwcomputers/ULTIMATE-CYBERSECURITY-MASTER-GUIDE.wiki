@@ -82,6 +82,7 @@ These playbooks serve as:
 |----------|-------------|------------|
 | **[BlueTeam_IncResp_Simple.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Incident-Response-Playbook)** | Simplified blue team incident response playbook for quick reference | Beginner-Friendly |
 | **[BlueTeam_IncResp_Enhanced.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Incident-Response-Playbook-Enhanced)** | Comprehensive blue team incident response with detailed procedures | Advanced |
+| **[Ransomware Response Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Ransomware-Response-Playbook)** | Prepare, detect, contain, scope, notify (incl. CIRCIA status), ransom decision, eradicate, recover | Intermediate |
 
 ### Purple Team Operations
 
@@ -989,6 +990,7 @@ This folder includes playbooks, workflows, and templates. Use the table of conte
 - [Purple Team Playbook (Detailed)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Purple-Team-Playbook-Detailed)
 - [Purple Team Playbook (Simple)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Purple-Team-Playbook-Simple)
 - [Purple Team Playbook - Multi-Platform Scripts](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Purple-Team-Playbook-Multi-Platform-Scripts)
+- [Ransomware Response Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Ransomware-Response-Playbook)
 - [🎣 SOP: Phishing Email Analysis](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SOP-Phishing-Email-Analysis)
 - [🔓 Unauthorized Access Investigation Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Unauthorized-Access-Investigation-Playbook)
 - [WIRELESS &amp; NETWORK SECURITY AUDIT PLAYBOOK](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/WIRELESS-and-NETWORK-SECURITY-AUDIT-PLAYBOOK)

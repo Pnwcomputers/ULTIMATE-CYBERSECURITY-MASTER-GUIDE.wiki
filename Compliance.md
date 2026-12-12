@@ -137,6 +137,8 @@ cross-framework crosswalks to accelerate this.
 | **[pci-dss-scoping.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/PCI-DSS-4-0-1-Scoping-and-Segmentation-Field-Guide)** | PCI DSS 4.0.1 scoping workflow, connected-to systems, segmentation evidence and third-party responsibilities | ✅ Reference guide |
 | **[pci-scope-review-template.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/PCI-DSS-Scope-Review-Reusable-Evidence-Worksheet)** | Blank, privacy-conscious scoping review, exclusion and shared-responsibility worksheet | ✅ Reusable template |
 | **[regulations.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Data-Protection-Regulations)** | Data-protection regulations - GDPR, HIPAA, CCPA/CPRA, and breach-notification duties | ✅ Complete |
+| **[cmmc.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CMMC-Cybersecurity-Maturity-Model-Certification)** | CMMC levels, rollout phases and the July 2026 Phase 2 suspension, small-supplier preparation | ✅ Complete |
+| **[hipaa-security-rule.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HIPAA-Security-Rule-Current-Requirements-and-The-Proposed-Update)** | Current HIPAA Security Rule safeguards and breach notice, the January 2025 proposed overhaul (now targeted no earlier than July 2027), what to do now | ✅ Complete |
 
 ---
 
@@ -187,7 +189,9 @@ cross-framework crosswalks to accelerate this.
 
 ## 📑 All Pages in Compliance
 
+- [CMMC (Cybersecurity Maturity Model Certification)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CMMC-Cybersecurity-Maturity-Model-Certification)
 - [⚖️ Data-Protection Regulations](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Data-Protection-Regulations)
+- [HIPAA Security Rule: Current Requirements &amp; The Proposed Update](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HIPAA-Security-Rule-Current-Requirements-and-The-Proposed-Update)
 - [PCI DSS 4.0.1 — Scoping &amp; Segmentation Field Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/PCI-DSS-4-0-1-Scoping-and-Segmentation-Field-Guide)
 - [PCI DSS Scope Review — Reusable Evidence Worksheet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/PCI-DSS-Scope-Review-Reusable-Evidence-Worksheet)
 - [🏛️ Security Control Frameworks](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Security-Control-Frameworks)
