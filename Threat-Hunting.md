@@ -98,6 +98,7 @@ For engine-specific, tested rules, use the repository's [Detection Engineering l
 - [Detection Engineering](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Detection-Engineering) · [Telemetry & Blind Spots](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Telemetry-Requirements-and-Blind-Spots)
 - [Purple Team Detection Validation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Purple-Team-Detection-Validation-Atomic-Red-Team-Sigma-and-Wazuh)
 - [Ransomware Response Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Ransomware-Response-Playbook)
+- [Dynamic Malware Analysis](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Dynamic-Malware-Analysis-Sandboxes-and-Debuggers), for turning a suspicious sample into new hunt hypotheses
 
 ## Sources
 

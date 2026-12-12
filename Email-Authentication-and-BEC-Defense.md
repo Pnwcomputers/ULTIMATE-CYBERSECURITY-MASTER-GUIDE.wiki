@@ -157,6 +157,7 @@ Get-InboxRule -Mailbox user@example.com |
 - [DNS Hijacking & Secure DNS](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/DNS-Hijacking-Secure-DNS-DNSSEC-DoH-DoT-and-Resolver-Defense)
 - [M365 SCuBA Assessment](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Microsoft-365-and-Entra-Configuration-Assessment-with-CISA-ScubaGear)
 - [Cloud Identity](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cloud-Identity-Security)
+- [Microsoft Exchange checklist](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Microsoft-Exchange), historical on-premises Exchange attack paths for defensive review
 
 ## Sources
 

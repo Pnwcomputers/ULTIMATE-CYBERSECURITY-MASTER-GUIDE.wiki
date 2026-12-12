@@ -95,6 +95,7 @@ Remove everything the attacker may have added. Review the full incident window, 
 - [Incident Response index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Incident-Response)
 - [Detection Engineering](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Detection-Engineering)
 - [Phishing analysis SOP](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SOP-Phishing-Email-Analysis)
+- [Microsoft Exchange checklist](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Microsoft-Exchange) (on-premises Exchange attack paths)
 
 ---
 

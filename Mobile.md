@@ -17,7 +17,7 @@
 **Other mobile security references:** [Android Security](https://github.com/ashishb/android-security-awesome), [OSX and iOS Security](https://github.com/ashishb/osx-and-ios-security-awesome), and [curated source map](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Curated-GitHub-cybersecurity-collections-source-map-and-integration-decisions).
 
 
-**Linux-on-Android companion:** [UserLAnd Setup & Operations](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Userland-Linux-On-Android) explains userspace Linux on Android, scope and platform limitations.
+**Linux-on-Android companion:** [UserLAnd Setup & Operations](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Userland-Linux-On-Android) explains userspace Linux on Android, scope and platform limitations. Its [Alpine Linux network auditing toolkit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Alpine-Linux-Network-Auditing-Toolkit-Guide) covers a lightweight distro option.
 
 **Forensic triage companion:** [MVT mobile verification workflow](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Mobile-Verification-Toolkit-MVT-Authorized-Forensic-Triage) addresses owner consent, iOS/Android backup/artifact limitations and uncertainty; it does not guarantee spyware detection.
 

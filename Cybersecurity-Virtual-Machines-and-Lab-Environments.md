@@ -159,6 +159,7 @@ Use security tools only against systems you own or have explicit written authori
 - [Whonix and Kicksecure setup notes](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Whonix-Kicksecure-Encrypted-Operating-System-Setup-Guide)
 - [Docker operations and diagnostics](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Docker-Operations-Diagnostics-and-Hardening-Cheat-Sheet)
 - [Homelab virtualization](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Homelab)
+- [Dynamic Malware Analysis](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Dynamic-Malware-Analysis-Sandboxes-and-Debuggers) (isolated analysis VMs and sandboxes)
 
 ---
 

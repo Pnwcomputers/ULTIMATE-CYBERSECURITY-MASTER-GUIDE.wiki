@@ -43,6 +43,10 @@ No scans, transmissions, or network actions were run against any host, and repos
 - Claims that are true for one release can go stale; version-specific statements name the release they were checked against.
 - Third-party PDFs were not modified. Their warnings are kept in `PDF/README.md`.
 
+---
+
+[Reports index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Reports) · [Master Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home)
+
 * * *
 
 📄 **Source:** [`Reports/REVIEW_2026-11-28.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/REVIEW_2026-11-28.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/Reports/REVIEW_2026-11-28.md) | ⬅️ [Back to Reports](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Reports)

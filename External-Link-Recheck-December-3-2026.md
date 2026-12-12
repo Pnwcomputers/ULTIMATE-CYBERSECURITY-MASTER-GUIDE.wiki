@@ -89,7 +89,7 @@ These refused the fetcher on December 3 and remain unverified. Other pages on se
 
 ---
 
-[November 11 Audit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/audits/EXTERNAL-LINK-AUDIT-2026-11-11.md) · [HTTP Link Classification](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/maintenance/HTTP-LINKS-CLASSIFICATION.md) · [Documentation Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Technical-Guides-and-Cheat-Sheets)
+[Audits index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Dated-Audit-Records) · [November 11 Audit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/audits/EXTERNAL-LINK-AUDIT-2026-11-11.md) · [HTTP Link Classification](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/maintenance/HTTP-LINKS-CLASSIFICATION.md) · [Documentation Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Technical-Guides-and-Cheat-Sheets)
 
 * * *
 

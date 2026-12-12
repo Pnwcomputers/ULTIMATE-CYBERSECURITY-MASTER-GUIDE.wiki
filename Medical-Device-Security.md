@@ -51,6 +51,7 @@ For healthcare organizations, the practical benefit is that newer devices come w
 - [HIPAA Security Rule](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HIPAA-Security-Rule-Current-Requirements-and-The-Proposed-Update)
 - [OT, ICS & SCADA Security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OT-ICS-and-SCADA-Security), which covers similar "can't patch, must stay up" constraints
 - [Ransomware Response Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Ransomware-Response-Playbook)
+- [Automotive & CAN Bus Security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Automotive-and-CAN-Bus-Security), the same regulator-driven secure-by-design shift in vehicles
 
 ## Sources
 

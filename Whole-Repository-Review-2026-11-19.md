@@ -1404,6 +1404,10 @@ A targeted review of `Documentation/bruce_firmware.md` found categorical claims 
 
 The PR fixture suite exposed a missing root README link to the existing PCI DSS scoping guide and blank review worksheet. Added a direct link pair under Supporting Guides; the compliance section index already contained both documents. This corrects repository navigation only and does not make a compliance determination.
 
+---
+
+[Reports index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Reports) · [Master Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home)
+
 * * *
 
 📄 **Source:** [`Reports/REVIEW_2026-11-19.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Reports/REVIEW_2026-11-19.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/Reports/REVIEW_2026-11-19.md) | ⬅️ [Back to Reports](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Reports)
