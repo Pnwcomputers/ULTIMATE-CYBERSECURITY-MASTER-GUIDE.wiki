@@ -51,7 +51,7 @@ See [LAN TAP & SPAN Hardware](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECU
 |---|---|---|
 | ARP gateway conflict | `arp` | Distinct claiming MACs, actual gateway config and lease history |
 | ARP replies | `arp.opcode == 2` | Normal replies are common; inspect repetition/source |
-| DHCP service | `dhcp || bootp` | Legitimate relays and redundant DHCP servers |
+| DHCP service | `dhcp \|\| bootp` | Legitimate relays and redundant DHCP servers |
 | IPv6 RAs | `icmpv6.type == 134` | Authorized IPv6 routers and RA Guard |
 | DNS exchange | `dns` | Resolver IP, TTL, DNSSEC and CDN/split-horizon context |
 | DNS answer from suspect IP | `ip.src == 192.0.2.53 && dns` | Replace TEST-NET placeholder with scoped IP |
@@ -128,6 +128,7 @@ The tests should be conducted through regular clients and administrative review,
 - [Wi-Fi Deauth Detection](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wi-Fi-Deauthentication-and-Disassociation-Protocol-Analysis-and-Defensive-Detection)
 - [LAN TAPs & Packet Visibility](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/LAN-TAPs-Passive-and-Active-Network-Taps-SPAN-and-Packet-Visibility)
 - [Wireshark Advanced Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireshark-Advanced-Capture-and-Protocol-Reference)
+- [ARP protocol page](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ARP-Address-Resolution-Protocol) and [IPv6 & Neighbor Discovery protocol page](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/IPv6-ICMPv6-and-Neighbor-Discovery) (packet layouts and display filters)
 - [OWASP Transport Layer Protection](https://cheatsheetseries.owasp.org/cheatsheets/Transport_Layer_Security_Cheat_Sheet.html)
 - [IETF RFC 9190: EAP-TLS 1.3](https://www.rfc-editor.org/rfc/rfc9190.html) and [RFC 9525: Service Identity in TLS](https://www.rfc-editor.org/rfc/rfc9525.html) for validating expected server identities
 - [CISA Network Hardening & Segmentation](https://www.cisa.gov/sites/default/files/2025-01/joint-guidance-enhanced-visibility-hardening-guide-for-comms-infrastructure-508c_0.pdf)

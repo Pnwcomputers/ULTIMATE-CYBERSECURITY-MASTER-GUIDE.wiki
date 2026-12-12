@@ -745,6 +745,8 @@ Tips, caveats, hardware requirements
 - [python.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Python-Pen-Testing-Cheat-Sheet) - Python Scapy scripts generate traffic that Wireshark can inspect and validate
 - [../Mobile/mobile_pentest_sop.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SOP-Mobile-Platform-Penetration-Testing) - Mobile pentest SOP (Wardriving and BadUSB MITM captures analyzed in Wireshark/KeX)
 - [../Mobile/OnePlus_A6003/Nethunter_SOP.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kali-NetHunter-Standard-Operating-Procedures) - NetHunter KeX section runs Wireshark GUI on the phone over VNC
+- [Network-CLI/protocols/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Protocol-Library-Packet-Diagrams-and-Wireshark-Filters) - Protocol library with packet diagrams and per-protocol display filters
+- [Network-CLI/printables/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Printable-Network-References) - Printable US Letter Wireshark display-filter sheet
 
 ---
 

@@ -208,6 +208,7 @@ Before installing: identify link endpoints, scheduled maintenance, service owner
 - [Cisco IOS XE 17: SPAN and port mirroring](https://www.cisco.com/c/en/us/td/docs/switches/lan/c9000/mgmt/management-configuration-guide/span.html)
 - [Network Detection](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Detection-and-Packet-Analysis-Deep-Dive)
 - [Wireshark](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireshark-Advanced-Capture-and-Protocol-Reference) & [Wireshark Capture / Display Filter Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireshark-Master-Filter-List-Display-Capture-and-TShark)
+- [Protocol Library](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Protocol-Library-Packet-Diagrams-and-Wireshark-Filters) (what to look for once the capture exists) & [Network Performance Troubleshooting Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Performance-Troubleshooting-Playbook)
 - [Homelab: Proxmox Security Visibility](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Proxmox-IDS-Security-Onion-confirm-packet-visibility)
 - [IDS/IPS](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/IDS-and-IPS-Deployment-Guides)
 - [Cyberdeck Portable Device Architecture](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Portable-Wireless-and-Field-Device-Operations-for-the-PNWC-Cyberdeck)

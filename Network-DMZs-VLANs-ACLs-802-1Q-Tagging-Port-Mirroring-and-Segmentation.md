@@ -212,6 +212,7 @@ The example capture is not included. Use benign test flows between **two owned e
 - [Wireshark Master Filters](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireshark-Master-Filter-List-Display-Capture-and-TShark)
 - [LAN TAPs, SPAN & Visibility](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/LAN-TAPs-Passive-and-Active-Network-Taps-SPAN-and-Packet-Visibility)
 - [Proxmox Security Monitoring Visibility](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Proxmox-IDS-Security-Onion-confirm-packet-visibility)
+- [VLAN Troubleshooting Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/VLAN-Troubleshooting-Playbook) and the [Ethernet & 802.1Q VLAN protocol page](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Ethernet-II-and-IEEE-802-1Q-VLAN-Tagging) (multivendor read-only checks, tag layout and display filters)
 - [Cisco 802.1Q & VLAN Overview](https://www.cisco.com/c/en/us/solutions/small-business/resource-center/networking/how-to-set-up-vlan.html)
 - [Wireshark VLAN Field Reference](https://www.wireshark.org/docs/dfref/v/vlan.html) and [DHCP display-filter fields](https://www.wireshark.org/docs/dfref/d/dhcp.html)
 - [Cisco SPAN behavior and limits](https://www.cisco.com/c/en/us/td/docs/switches/lan/c9000/mgmt/management-configuration-guide/span.html)

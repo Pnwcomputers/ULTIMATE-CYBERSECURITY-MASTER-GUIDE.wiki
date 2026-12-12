@@ -276,6 +276,17 @@ Choose your goal, follow the linked guides, and return here for the next stage. 
 | 3 | [Firmware & Hardware Compatibility](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/FIRMWARE-and-HARDWARE-COMPATIBILITY-CHART) |
 | 4 | Get hardware tools (Flipper Zero, WiFi Pineapple, HackRF, etc.) |
 | 5 | Practice: Firmware extraction, programming, reverse engineering |
+
+### 🌐 Network Engineer & Troubleshooting Path
+
+| Step | Guide / Activity |
+|---|---|
+| 1 | [Network Device CLI Library](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Device-CLI-Reference-and-Cheat-Sheets); Find your platform, now including Arista EOS, Dell OS10, Cisco Business, SONiC, TP-Link Omada, PAN-OS, Check Point Gaia, SonicOS, Open vSwitch, Proxmox VE, FRRouting and OpenBSD · [Cross-vendor cheat sheet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Device-CLI-Cross-Vendor-Field-Cheat-Sheet) |
+| 2 | [Protocol Library](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Protocol-Library-Packet-Diagrams-and-Wireshark-Filters); Packet diagrams, failure signatures and Wireshark display filters |
+| 3 | [Troubleshooting Playbooks](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Multivendor-Network-Troubleshooting-Playbooks); Ten multivendor playbooks that start with read-only checks |
+| 4 | [Practice Labs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Reproducible-Isolated-Network-Labs); Isolated, text-defined topologies · [Lab platforms compared](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Lab-Platforms-Compared) |
+| 5 | [netkit Toolkit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Netkit-Offline-First-Network-Review-Toolkit); Review saved device output offline before touching a device |
+| 6 | [Printable Sheets](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Printable-Network-References); US Letter references for the bench or the field |
 ---
 
 ## 🏆 What You'll Learn

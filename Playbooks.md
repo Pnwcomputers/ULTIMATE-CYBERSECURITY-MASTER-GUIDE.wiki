@@ -869,6 +869,8 @@ We welcome contributions from security professionals to improve and expand this 
 - [🔍 OSINT Resources](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Open-Source-Intelligence-OSINT)
 - [✅ Security Checklists](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Checklists)
 - [📚 Documentation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Technical-Guides-and-Cheat-Sheets)
+- [🌐 Network Troubleshooting Playbooks](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Multivendor-Network-Troubleshooting-Playbooks)
+- [🧰 netkit Offline Network Review Toolkit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Netkit-Offline-First-Network-Review-Toolkit)
 - [🔒 OPSEC Guidelines](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Operations-Security-OPSEC)
 - [📄 PDF Library](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/PDF-Reference-Library)
 

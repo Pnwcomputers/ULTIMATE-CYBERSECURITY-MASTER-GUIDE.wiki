@@ -936,6 +936,7 @@ Prefer these primary sources over any third-party blog (this one included), and 
 - [../IncidentResponse/network_intrusion.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireless-Intrusion-and-Unauthorized-Network-Access) - PF is the enforcement layer for the wireless/rogue-AP response procedures
 - [../Documentation/wireshark.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireshark-Advanced-Capture-and-Protocol-Reference) - Analyze the pcap that pflog0 produces
 - [../Homelab/](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Homelab) - Where to build and break these configurations before production
+- [../Documentation/Network-CLI/openbsd.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenBSD-Networking-CLI) - OpenBSD networking CLI reference: ifconfig, route, PF inspection and the base routing daemons
 
 ---
 

@@ -238,6 +238,8 @@ Leak tests are useful observations, not a guarantee. Run them only on a device a
 - [TOR.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tor-Browser-and-Tor-Network-Guide) — Tor Browser and daemon guidance
 - [Proxy types and DNS leak limitations](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Proxy-Types-DNS-Leaks-and-Froxy-Research-Reference)
 - [Virtual machines](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cybersecurity-Virtual-Machines-and-Lab-Environments) — isolation options that may suit a task better than a VPN
+- [VPN troubleshooting playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/VPN-Troubleshooting-Playbook) and [MTU & fragmentation playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/MTU-and-Fragmentation-Troubleshooting-Playbook) — tunnels on network devices you administer, not consumer VPN apps
+- [IPsec protocol page](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/IPsec-IKEv2-ESP-and-NAT-Traversal) and [GRE, VXLAN & WireGuard protocol page](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tunnels-GRE-VXLAN-and-WireGuard) — packet layouts, overhead and display filters
 
 ---
 

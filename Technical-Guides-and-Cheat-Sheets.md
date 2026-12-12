@@ -5,7 +5,9 @@
 | Resource | Best for |
 |---|---|
 | [Find every reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Browse-by-Topic) | Complete documentation catalog |
-| [Network device CLI reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Device-CLI-Reference-and-Cheat-Sheets) | OpenWrt, MikroTik, Cisco, UniFi, EdgeOS, pfSense, OPNsense and Junos commands and cheat sheets |
+| [Network device CLI reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Device-CLI-Reference-and-Cheat-Sheets) | OpenWrt, MikroTik, Cisco, UniFi, EdgeOS, pfSense, OPNsense and Junos commands and cheat sheets, plus Arista EOS, Dell OS10, Cisco Business, SONiC, TP-Link Omada, PAN-OS, Check Point Gaia, SonicOS, Open vSwitch, Proxmox VE, FRRouting and OpenBSD |
+| [Network troubleshooting playbooks](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Multivendor-Network-Troubleshooting-Playbooks) · [Protocol library](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Protocol-Library-Packet-Diagrams-and-Wireshark-Filters) | Step-by-step multivendor fault diagnosis; packet diagrams and Wireshark display filters |
+| [netkit toolkit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Netkit-Offline-First-Network-Review-Toolkit) · [Practice labs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Reproducible-Isolated-Network-Labs) · [Printable sheets](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Printable-Network-References) | Offline review of saved device output, isolated text-defined labs and US Letter reference sheets |
 | [CLI field commands](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CLI-Field-Cheat-Sheet-Devhints-Informed-Quick-Reference) | Command-line and operations reference |
 | [Portable device guides](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Portable-Security-Device-Field-Checkouts) | Hardware selection and checkouts |
 | [Check lab evidence](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Lab-SIEM-EDR-and-Hardware-Verification-Matrix) | Scope and verification limitations |
@@ -478,11 +480,16 @@ These are scoped coverage gaps, not nonexistent documents or promises of complet
 
 ### Network CLI · A–F
 
+- [Arista EOS CLI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Arista-EOS-CLI)
+- [Check Point Gaia CLI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Check-Point-Gaia-CLI)
 - [Cisco ASA — Security Appliance CLI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cisco-ASA-Security-Appliance-CLI)
+- [Cisco Business 350 &amp; Catalyst 1300 CLI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cisco-Business-350-and-Catalyst-1300-CLI)
 - [Cisco IOS &amp; IOS XE CLI Instructions &amp; Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cisco-IOS-and-IOS-XE-CLI-Instructions-and-Reference)
 - [Cisco IOS XR — Router CLI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cisco-IOS-XR-Router-CLI)
 - [Cisco Nexus — NX-OS CLI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cisco-Nexus-NX-OS-CLI)
+- [Dell SmartFabric OS10 CLI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Dell-SmartFabric-OS10-CLI)
 - [Fortinet FortiGate — FortiOS CLI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Fortinet-FortiGate-FortiOS-CLI)
+- [FRRouting CLI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/FRRouting-CLI)
 
 ### Network CLI · G–M
 
@@ -499,16 +506,67 @@ These are scoped coverage gaps, not nonexistent documents or promises of complet
 - [Network Configuration Management and Drift Detection](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Configuration-Management-and-Drift-Detection)
 - [Network Device CLI Reference &amp; Cheat Sheets](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Device-CLI-Reference-and-Cheat-Sheets)
 - [Network Device CLI — Cross-Vendor Field Cheat Sheet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Device-CLI-Cross-Vendor-Field-Cheat-Sheet)
+- [Open vSwitch CLI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Open-vSwitch-CLI)
+- [OpenBSD Networking CLI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenBSD-Networking-CLI)
 - [OpenWrt CLI Instructions &amp; Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenWrt-CLI-Instructions-and-Reference)
 - [OPNsense — CLI, PF and API Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OPNsense-CLI-PF-and-API-Reference)
+- [Palo Alto Networks PAN-OS CLI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Palo-Alto-Networks-PAN-OS-CLI)
+- [Proxmox VE Networking CLI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Proxmox-VE-Networking-CLI)
 - [Python Network Automation — Multivendor Operations](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Python-Network-Automation-Multivendor-Operations)
+- [SONiC CLI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SONiC-CLI)
+- [SonicWall SonicOS CLI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SonicWall-SonicOS-CLI)
 
 ### Network CLI · T–Z
 
+- [TP-Link Omada CLI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/TP-Link-Omada-CLI)
 - [Ubiquiti EdgeRouter — EdgeOS CLI Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Ubiquiti-EdgeRouter-EdgeOS-CLI-Reference)
 - [Ubiquiti UniFi — Gateway and Device CLI Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Ubiquiti-UniFi-Gateway-and-Device-CLI-Reference)
 - [VyOS — Routing and Firewall CLI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/VyOS-Routing-and-Firewall-CLI)
 - [Windows Networking — PowerShell and CMD](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Windows-Networking-PowerShell-and-CMD)
+
+### Network CLI / labs
+
+- [Network Lab Platforms Compared](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Lab-Platforms-Compared)
+- [Reproducible Isolated Network Labs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Reproducible-Isolated-Network-Labs)
+
+### Network CLI / printables
+
+- [Printable Network References](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Printable-Network-References)
+
+### Network CLI / protocols
+
+- [ARP — Address Resolution Protocol](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ARP-Address-Resolution-Protocol)
+- [BGP — Border Gateway Protocol](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/BGP-Border-Gateway-Protocol)
+- [DHCP — Dynamic Host Configuration Protocol](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/DHCP-Dynamic-Host-Configuration-Protocol)
+- [DNS — Domain Name System](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/DNS-Domain-Name-System)
+- [Ethernet II &amp; IEEE 802.1Q VLAN Tagging](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Ethernet-II-and-IEEE-802-1Q-VLAN-Tagging)
+- [IPsec — IKEv2, ESP &amp; NAT Traversal](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/IPsec-IKEv2-ESP-and-NAT-Traversal)
+- [IPv4 &amp; ICMP](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/IPv4-and-ICMP)
+- [IPv6, ICMPv6 &amp; Neighbor Discovery](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/IPv6-ICMPv6-and-Neighbor-Discovery)
+- [LLDP, CDP &amp; LACP](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/LLDP-CDP-and-LACP)
+- [OSPF — Open Shortest Path First](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OSPF-Open-Shortest-Path-First)
+- [Protocol Library — Packet Diagrams &amp; Wireshark Filters](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Protocol-Library-Packet-Diagrams-and-Wireshark-Filters)
+- [Spanning Tree — STP, RSTP &amp; MSTP](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Spanning-Tree-STP-RSTP-and-MSTP)
+- [TCP &amp; UDP](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/TCP-and-UDP)
+- [Tunnels — GRE, VXLAN &amp; WireGuard](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tunnels-GRE-VXLAN-and-WireGuard)
+
+### Network CLI / toolkit
+
+- [Netkit — Offline-First Network Review Toolkit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Netkit-Offline-First-Network-Review-Toolkit)
+
+### Network CLI / troubleshooting
+
+- [Connectivity Troubleshooting Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Connectivity-Troubleshooting-Playbook)
+- [DNS &amp; DHCP Troubleshooting Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/DNS-and-DHCP-Troubleshooting-Playbook)
+- [IPv6 Troubleshooting Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/IPv6-Troubleshooting-Playbook)
+- [MTU &amp; Fragmentation Troubleshooting Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/MTU-and-Fragmentation-Troubleshooting-Playbook)
+- [Multivendor Network Troubleshooting Playbooks](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Multivendor-Network-Troubleshooting-Playbooks)
+- [NAT Troubleshooting Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/NAT-Troubleshooting-Playbook)
+- [Network Performance Troubleshooting Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Performance-Troubleshooting-Playbook)
+- [Routing Troubleshooting Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Routing-Troubleshooting-Playbook)
+- [Spanning Tree Troubleshooting Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Spanning-Tree-Troubleshooting-Playbook)
+- [VLAN Troubleshooting Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/VLAN-Troubleshooting-Playbook)
+- [VPN Troubleshooting Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/VPN-Troubleshooting-Playbook)
 
 * * *
 

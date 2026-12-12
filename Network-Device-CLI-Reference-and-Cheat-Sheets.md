@@ -27,8 +27,30 @@ Reviewed: 2026-12-11. Vendor-documentation review; no live device execution.
 | Linux | [Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Linux-Networking-iproute2-nftables-and-Namespaces) | iproute2, nftables and namespaces |
 | Windows | [Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Windows-Networking-PowerShell-and-CMD) | PowerShell and CMD |
 | Configuration management | [Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Configuration-Management-and-Drift-Detection) | NetBox, Oxidized, RANCID and drift |
+| Arista | [Arista EOS CLI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Arista-EOS-CLI) | Switching, configuration sessions and checkpoints |
+| Dell | [Dell SmartFabric OS10 CLI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Dell-SmartFabric-OS10-CLI) | Data-center switching, transaction mode |
+| Cisco Business | [Cisco Business 350 and Catalyst 1300 CLI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cisco-Business-350-and-Catalyst-1300-CLI) | Small-business managed switches; not IOS |
+| SONiC | [SONiC CLI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SONiC-CLI) | Open network operating system, ConfigDB |
+| TP-Link Omada | [Omada CLI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/TP-Link-Omada-CLI) | Standalone and controller-adopted switches, gateways and access points |
+| Palo Alto Networks | [PAN-OS CLI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Palo-Alto-Networks-PAN-OS-CLI) | Firewall candidate and running configuration, policy tests |
+| Check Point | [Gaia CLI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Check-Point-Gaia-CLI) | Clish, expert mode and gateway diagnostics |
+| SonicWall | [SonicOS CLI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SonicWall-SonicOS-CLI) | SonicOS 7 firewall CLI with staged commit |
+| Open vSwitch | [Open vSwitch CLI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Open-vSwitch-CLI) | Bridges, ports, OpenFlow and tracing |
+| Proxmox VE | [Proxmox VE networking CLI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Proxmox-VE-Networking-CLI) | Host bridges, VLAN-aware bridges, SDN and firewall |
+| FRRouting | [FRRouting CLI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/FRRouting-CLI) | vtysh, OSPF, BGP and EVPN on Linux |
+| OpenBSD | [OpenBSD networking CLI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenBSD-Networking-CLI) | ifconfig, route, PF and the base routing daemons |
 | Offline automation lab | [Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Automation-Offline-Drift-Lab) | Python snapshot comparison and tests |
 | All platforms | [Cross-vendor cheat sheet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Device-CLI-Cross-Vendor-Field-Cheat-Sheet) | Fast task-to-command lookup |
+
+## Working material
+
+| Need | Go to | What is there |
+|---|---|---|
+| Diagnose a fault step by step | [Troubleshooting playbooks](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Multivendor-Network-Troubleshooting-Playbooks) | Ten multivendor playbooks: connectivity, VLAN, DNS and DHCP, routing, VPN, NAT, spanning tree, MTU, IPv6, performance |
+| Read a protocol in a capture | [Protocol library](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Protocol-Library-Packet-Diagrams-and-Wireshark-Filters) | Header diagrams, failure signatures and Wireshark display filters for thirteen protocol families |
+| Review saved device output offline | [netkit toolkit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Netkit-Offline-First-Network-Review-Toolkit) | Inventory, backups, interfaces, VLANs, routes, health, topology, firewall review and reports; read-only by default, tested against fixtures |
+| Practise on a disposable network | [Practice labs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Reproducible-Isolated-Network-Labs) | Four isolated, text-defined labs and a [lab platform comparison](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Lab-Platforms-Compared) |
+| Print a reference | [Printable sheets](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Printable-Network-References) | Seven US Letter sheets generated from this library |
 
 ## Safe operational workflow
 
@@ -55,6 +77,18 @@ Reviewed: 2026-12-11. Vendor-documentation review; no live device execution.
 | IOS XR | Candidate commit activates configuration; commit history and confirmed commit. |
 | ASA | Running changes and write memory; FTD has a separate controller. |
 | Linux / Windows | Runtime and persistent settings depend on the OS manager or policy source. |
+| Arista EOS | Running changes and explicit save; configuration sessions stage a change and apply it in one step. |
+| Dell OS10 | Immediate by default; transaction mode stages changes until commit. Saving is a separate step in both. |
+| Cisco Business | Running changes and explicit save. No candidate configuration or rollback timer. |
+| SONiC | `config` commands change ConfigDB at once; nothing is saved to the startup file until an explicit save. |
+| Omada | A standalone device keeps its own configuration; an adopted device takes it from the controller. |
+| PAN-OS | Changes go to a candidate configuration and take effect on commit. |
+| Gaia | Clish changes apply immediately and need an explicit save. Security policy is installed from the management server. |
+| SonicOS | Changes are staged and take effect on an explicit commit. |
+| Open vSwitch | The database is the persistent state, changed atomically per command. OpenFlow entries and `ovs-appctl` settings are runtime-only. |
+| Proxmox VE | Interface changes from the web interface are staged in a separate file until applied. |
+| FRRouting | Running changes and explicit write to the integrated configuration file. |
+| OpenBSD | Runtime commands and boot-time files are separate; a runtime change is not persistent. |
 
 Use SSH with verified host keys, least-privilege accounts, and management VLAN/VPN access. Serial settings depend on hardware; check the vendor manual. Avoid Telnet. Configurations, serial numbers, logs, DHCP leases, VPN details and packet captures may contain secrets or customer identifiers; keep them encrypted and redact before publishing.
 
@@ -63,17 +97,21 @@ Use SSH with verified host keys, least-privilege accounts, and management VLAN/V
     Physical link -> VLAN / bridge -> IP / ARP / IPv6 neighbor
                   -> routing -> firewall / ACL / NAT -> DNS / application
 
+Each stage has a playbook with a decision path, commands by platform and capture filters: see the [troubleshooting playbooks](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Multivendor-Network-Troubleshooting-Playbooks). The [protocol library](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Protocol-Library-Packet-Diagrams-and-Wireshark-Filters) explains what each stage looks like in a capture.
+
 Check both directions. Counters may not represent hardware-offloaded, FastTrack or otherwise bypassed paths. An empty neighbor table or zero rule hits is not proof that a device is absent or a policy works.
 
 ## Automation
 
 Use a known inventory of approved targets. OpenWrt: SSH plus ubus JSON; RouterOS: authenticated API/REST where supported or SSH; IOS XE: NETCONF/RESTCONF with supported YANG models or SSH. Prefer structured output, pinned dependencies, verified host keys and read-only commands. Never interpolate untrusted values into device CLI. Record device version, timestamp, command, exit/transport errors, output completeness and redacted results. A failed or unsupported command means unknown state, not a clean audit. Test changes in a disposable lab, not a production fleet.
 
-See [Python network automation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Python-Network-Automation-Multivendor-Operations) for a dry-run-first example, [configuration management](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Configuration-Management-and-Drift-Detection) for inventory and drift, and [offline automation lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Automation-Offline-Drift-Lab) for executable exercises.
+See [Python network automation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Python-Network-Automation-Multivendor-Operations) for a dry-run-first example, [configuration management](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Configuration-Management-and-Drift-Detection) for inventory and drift, [offline automation lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Automation-Offline-Drift-Lab) for executable exercises, and the [netkit toolkit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Netkit-Offline-First-Network-Review-Toolkit) for reviewing saved output without touching a device.
 
 ## Practice labs
 
 Use disposable pfSense or OPNsense VMs, a licensed/supported Junos virtual lab, an approved spare UniFi or EdgeRouter device, an OpenWrt VM, MikroTik CHR (license and features vary) and Cisco Modeling Labs or Packet Tracer (simulator coverage varies). Build an isolated two-client topology with separate management access. Record initial state, introduce a benign description change, verify it, revert it; then test VLAN membership, routing and approved firewall policy in separate exercises. Never connect an unreviewed lab image to production.
+
+For labs that need no vendor image, the [practice labs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Reproducible-Isolated-Network-Labs) define one small routed network four ways, using Linux namespaces, Kathará, Mininet and Containerlab with FRRouting, with break-and-fix exercises tied to the playbooks. The [lab platform comparison](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Lab-Platforms-Compared) covers GNS3, EVE-NG, Containerlab, Cisco Modeling Labs, Packet Tracer, Mininet and Kathará.
 
 ## Related reading
 
@@ -85,6 +123,12 @@ Use disposable pfSense or OPNsense VMs, a licensed/supported Junos virtual lab, 
 - [Development environments](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CLI-and-Reproducible-Development-Environments)
 - [CLI programming and automation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CLI-Programming-and-Automation)
 - [MITM detection and prevention](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Man-in-the-Middle-Detection-Prevention-and-Packet-Analysis-Playbook)
+- [Wireshark master filters](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireshark-Master-Filter-List-Display-Capture-and-TShark)
+- [DNS hijacking and secure DNS](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/DNS-Hijacking-Secure-DNS-DNSSEC-DoH-DoT-and-Resolver-Defense)
+- [VPN guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/VPN-Security-Guide)
+- [Virtual machines](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cybersecurity-Virtual-Machines-and-Lab-Environments)
+- [Proxmox security monitoring and visibility](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Proxmox-IDS-Security-Onion-confirm-packet-visibility)
+- [OpenBSD PF firewall](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenBSD-PF-Firewall-The-Practical-Guide)
 
 * * *
 

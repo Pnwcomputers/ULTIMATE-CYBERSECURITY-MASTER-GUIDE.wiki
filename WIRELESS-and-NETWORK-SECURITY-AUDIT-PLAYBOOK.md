@@ -984,6 +984,8 @@ For questions or suggestions, contact: [Your Contact Information]
 - [../Tradecraft/metasploit-framework-guide.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Metasploit-Framework-Module-Research-Lab-Workflow-and-Defensive-Validation) - Metasploit module research, lab workflow and defensive validation
 - [../Mobile/mobile_pentest_sop.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SOP-Mobile-Platform-Penetration-Testing) - Mobile platform variant of this SOP (NetHunter as primary attack platform)
 - [../Mobile/OnePlus_A6003/Nethunter_SOP.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kali-NetHunter-Standard-Operating-Procedures) - Per-module NetHunter field procedures
+- [../Documentation/Network-CLI/troubleshooting/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Multivendor-Network-Troubleshooting-Playbooks) - Multivendor network troubleshooting playbooks built on read-only device commands
+- [../Documentation/Network-CLI/toolkit/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Netkit-Offline-First-Network-Review-Toolkit) - netkit, an offline-first toolkit for reviewing saved device output
 
 ---
 
