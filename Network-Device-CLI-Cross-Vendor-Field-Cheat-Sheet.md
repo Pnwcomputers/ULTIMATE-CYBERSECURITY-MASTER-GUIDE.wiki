@@ -62,8 +62,8 @@ See [UniFi](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/
 | [NX-OS](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cisco-Nexus-NX-OS-CLI) | `show version` | `show interface brief` | `show ip route` |
 | [IOS XR](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cisco-IOS-XR-Router-CLI) | `show version` | `show interfaces brief` | `show route` |
 | [ASA](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cisco-ASA-Security-Appliance-CLI) | `show version` | `show interface ip brief` | `show route`; `show access-list` |
-| [Linux](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Linux-Networking-iproute2-nftables-and-Namespaces) | `uname -a` | `ip -br addr` | `ip route show`; `nft list ruleset` |
-| [Windows](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Windows-Networking-PowerShell-and-CMD) | `Get-ComputerInfo` | `Get-NetIPConfiguration` | `Get-NetRoute`; `Get-NetFirewallProfile` |
+| [Linux](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Linux-Networking-iproute2-nftables-and-Namespaces) | `uname -a` | `ip -br addr` | `ip route show table all`; `nft list ruleset` |
+| [Windows](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Windows-Networking-PowerShell-and-CMD) | `Get-ComputerInfo` | `Get-NetIPConfiguration -Detailed` | `Get-NetRoute`; `Get-NetFirewallProfile` |
 | [Arista EOS](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Arista-EOS-CLI) | `show version` | `show interfaces status` | `show ip route`; `show ip access-lists` |
 | [Dell OS10](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Dell-SmartFabric-OS10-CLI) | `show version` | `show interface status` | `show ip route` |
 | [Cisco Business 350 / Catalyst 1300](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cisco-Business-350-and-Catalyst-1300-CLI) | `show version` | `show interfaces status` | `show ip route`; `show access-lists` |
