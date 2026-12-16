@@ -27,6 +27,7 @@ Cabling is the physical layer of security. A mislabeled patch cord, an unshielde
 | [Video, Audio & Peripheral Cabling](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Video-Audio-and-Peripheral-Cabling-HDMI-DisplayPort-Audio-USB-and-Serial) | HDMI and DisplayPort certification tiers, USB-C, HDBaseT, SDI, XLR/TRS/RCA/Speakon, digital audio, USB and serial lengths |
 | [Power, Signal Loss & Amplification](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Power-Signal-Loss-and-Amplification-Run-Lengths-Budgets-Boosters-and-Extenders) | Voltage drop by gauge, PoE budgets, decibels, link budgets, amplifiers, repeaters, extenders and when not to use them |
 | [Installation Environments](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Installation-Environments-Residential-Commercial-and-Server-Rooms) | Residential, commercial and server-room practices: pathways, ratings, separation, labeling, bonding, documentation |
+| [Physical Network Infrastructure](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Physical-Network-Infrastructure-and-Structured-Cabling) | Rack elevations, patch panels, fiber backbone, cable management, UPS and A/B power with acceptance evidence |
 
 ## Quick Reference: Which Cable For Which Job
 

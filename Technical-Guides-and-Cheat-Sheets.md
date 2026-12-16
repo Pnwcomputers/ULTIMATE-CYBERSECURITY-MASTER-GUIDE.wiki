@@ -167,6 +167,7 @@ This directory contains comprehensive technical documentation, operational proce
 | [Network Segmentation, DMZ, ACLs & VLANs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-DMZs-VLANs-ACLs-802-1Q-Tagging-Port-Mirroring-and-Segmentation) | 802.1Q tagging, guest/IoT isolation, NAC, SPAN/RSPAN/ERSPAN, policy matrix | Network guide |
 | [Redundant Network Architecture, WAN Failover & 5G](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Redundant-Network-Architecture-WAN-Failover-and-5G-Backup) | From single-gateway cellular backup to firewall HA, MC-LAG, campus topologies and multivendor deployment | Network guide |
 | [Network Architecture & Configuration Handbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Architecture-and-Configuration-Handbook) | Sixteen illustrated design profiles, IP/VLAN/policy examples, sizing and acceptance tests | Network guide |
+| [Physical Infrastructure, Industry Networks & Templates](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Physical-Network-Infrastructure-and-Structured-Cabling) | [Industry designs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Specialized-Industry-Network-Architectures) · [Downloadable worksheets](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Deployment-Templates-and-Documentation-Pack) | Network guide |
 | [Wireshark Defensive Investigations](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireshark-Defensive-Investigations-Wireless-MITM-DNS-VLANs-and-TAPs) | Deauth, MITM, DNS, VLAN, BLE & TAP case workflows and evidence handling | Capture playbook |
 
 **Existing comprehensive pages retained:** [Pwnagotchi](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Pwnagotchi-Fork-Aware-Setup-and-Capture-Reference), [FancyGotchi](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/FancyGotchi-and-Pwnagotchi-Image-Theme-and-CYD-Project-Boundaries), [Bjorn](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bjorn-An-Autonomous-Network-Service-Attacker-on-the-Raspberry-Pi), [Evil-M5](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-M5Cardputer-and-Evil-M5Project), [Piglet Wardriver](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Piglet-Wardriver-Standalone-and-Mesh-Survey-Setup), [Aircrack-ng](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Advanced-Aircrack-ng-Commands), [Wireshark](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireshark-Advanced-Capture-and-Protocol-Reference) and [802.11 Deauth](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wi-Fi-Deauthentication-and-Disassociation-Protocol-Analysis-and-Defensive-Detection).
@@ -488,7 +489,14 @@ These are scoped coverage gaps, not nonexistent documents or promises of complet
 - [Medium Networks — Architecture &amp; Configuration Profiles](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Medium-Networks-Architecture-and-Configuration-Profiles)
 - [Network Architecture &amp; Configuration Handbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Architecture-and-Configuration-Handbook)
 - [Network Configuration Design Workbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Configuration-Design-Workbook)
+- [Network Deployment Templates &amp; Documentation Pack](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Deployment-Templates-and-Documentation-Pack)
+- [Physical Network Infrastructure &amp; Structured Cabling](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Physical-Network-Infrastructure-and-Structured-Cabling)
 - [Small Networks — Architecture &amp; Configuration Profiles](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Small-Networks-Architecture-and-Configuration-Profiles)
+- [Specialized Industry Network Architectures](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Specialized-Industry-Network-Architectures)
+
+### Network Architecture / templates
+
+- [Network As-Built &amp; Handoff Template](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-As-Built-and-Handoff-Template)
 
 ### Network CLI · A–F
 

@@ -11,6 +11,9 @@ _Reviewed: 2026-12-15. Primary-source documentation review; conceptual diagrams 
 
 **Architecture companion:** [Network Architecture & Configuration Handbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Architecture-and-Configuration-Handbook) expands this design into sixteen small, medium, large and corporate network profiles, with an illustrated configuration workbook.
 
+**Physical deployment:** [Rack, cabling, fiber & power](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Physical-Network-Infrastructure-and-Structured-Cabling) explains physical failure domains; [industry profiles](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Specialized-Industry-Network-Architectures) and [deployment templates](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Deployment-Templates-and-Documentation-Pack) support site-specific planning.
+
+
 
 A resilient network keeps essential services reachable when an internet circuit, router, switch, cable or power source fails. **Redundancy** provides alternatives; **high availability (HA)** is the coordinated design that detects failures and uses those alternatives. Neither is a guarantee of zero downtime.
 

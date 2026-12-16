@@ -4,6 +4,8 @@ _Reviewed: 2026-12-15. Illustrative configuration worksheets and calculations; n
 
 [Architecture handbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Architecture-and-Configuration-Handbook) · [WAN/5G & HA](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Redundant-Network-Architecture-WAN-Failover-and-5G-Backup) · [CLI reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Device-CLI-Reference-and-Cheat-Sheets)
 
+**Editable worksheets:** [Downloadable deployment templates](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Deployment-Templates-and-Documentation-Pack) provide CSV files for address, port, policy, inventory, power, cable, WAN and acceptance records. See [physical infrastructure](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Physical-Network-Infrastructure-and-Structured-Cabling) for rack and cabling drawings.
+
 > [!CAUTION]
 > Do not apply these example addresses or policies blindly. Check overlaps, existing devices, IPv6, services, model capabilities, backups and local recovery. Obtain approval before any production change.
 
