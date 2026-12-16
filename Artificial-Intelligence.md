@@ -36,6 +36,7 @@
 | Section |
 |---|
 | [Practical AI Usage, Project Planning/Management & Provided Data Verification](#practical-ai-usage-project-planning-and-independent-verification) |
+| [AI Development & Model Engineering Roadmap](#ai-development--model-engineering-roadmap) |
 | [AI Engineering & Agent Operations Handbook](#ai-engineering--agent-operations-handbook) |
 | [Recommended Reading Flow](#recommended-reading-flow) |
 | [Overview](#-overview) |
@@ -97,6 +98,10 @@ This directory contains **resources, configurations, guides, and methodologies**
 
 ---
 
+
+## AI Development & Model Engineering Roadmap
+
+**Planned work:** [Track the phased handbook expansion and runtime validation in issue #894](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/issues/894). Begin with the published [Unsloth training guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Unsloth-and-Training-Your-Own-AI-Models) and [Hugging Face guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hugging-Face-Model-Hub-Datasets-and-Secure-AI-Development). The roadmap covers validation of those examples, model foundations, dataset engineering, training and optimization, security evaluation, serving and lifecycle management, and end-to-end defensive IT projects. Planned items are not implemented or validated until their acceptance evidence is recorded in the issue.
 
 ## AI Engineering & Agent Operations Handbook
 
