@@ -2,6 +2,8 @@
 
 _Reviewed: 2026-12-16. Original benign canary exercise plan and scorecard; live purple-team execution NOT_RUN._
 
+**Additional evidence:** [Expanded protocol, detection and forensic labs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Expanded-Protocol-Detection-and-Forensic-Evidence-Labs) provides additional inputs for the same scorecard.
+
 [Packet and detection lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Synthetic-Packet-Capture-and-Complementary-Detection-Lab) · [Canonical purple-team validation playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Purple-Team-Detection-Validation-Atomic-Red-Team-Sigma-and-Wazuh)
 
 ## Goal & Roles

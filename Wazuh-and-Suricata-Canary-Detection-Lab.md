@@ -6,6 +6,8 @@ _Last reviewed: 2026-11-28 (20 of 20 fixtures matched in CI run 46219831976; syn
 
 **Companion extension:** [STN packet and detection lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Synthetic-Packet-Capture-and-Complementary-Detection-Lab) uses this workflow's pinned manager and detection tools with a separate rule file, fixture set and evidence artifact. Existing 20-case results below do not establish the new lab's engine behavior.
 
+**Dependency maintenance:** [Version constraints and retained archives](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Detection-Lab-Dependency-Maintenance) explains the updated workflow, inventory and remaining offline restore requirements.
+
 **Prerequisites:** [Detection Engineering index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Detection-Engineering) · [Wazuh deployment](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wazuh-Deployment-Guide) · [Suricata + Zeek](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Intrusion-Detection-and-Intrusion-Prevention-with-Suricata-and-Zeek) · Python 3.12, Docker and Ubuntu 24.04 for a local engine run.
 
 ## Purpose

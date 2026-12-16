@@ -2,6 +2,8 @@
 
 **Historical evidence case:** [Stalking the Wily Hacker](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Stalking-the-Wily-Hacker-The-Cuckoo-s-Egg-1986-1987) examines independent records, investigator notes, timelines and attribution limits.
 
+**Reproducible synthetic evidence:** [FAT12 recovery and memory-buffer lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Expanded-Protocol-Detection-and-Forensic-Evidence-Labs#digital-forensics-disk-file-recovery-and-memory) includes generated images, marker offsets, hashes and recovery regression tests.
+
 **Further historical evidence studies:** [Operation Sundevil](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Operation-Sundevil-1990) · [Mitnick](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-Kevin-Mitnick-Investigation-1990s) · [Moonlight Maze](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Moonlight-Maze-Late-1990s).
 
 **Development resources:** [Program lifecycle & self-cleanup](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Program-Lifecycle-Self-Cleanup-and-Disposable-Workflows).

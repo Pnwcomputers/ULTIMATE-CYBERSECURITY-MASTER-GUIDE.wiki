@@ -2,6 +2,8 @@
 
 _Reviewed: 2026-12-16. Five offline fixture tests executed; native engine checks are configured in CI but have not yet been observed for this new lab._
 
+**Expanded lab:** [Protocol, detection & forensic evidence](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Expanded-Protocol-Detection-and-Forensic-Evidence-Labs) adds protocol capture subsets, TLS and wireless fixtures, Zeek policy and a second complementary rule suite.
+
 [Companion](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Stealing-the-Network-Cybersecurity-Study-Companion) · [Purple-team exercise](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Purple-Team-From-Assessment-to-Recovery) · [Canonical detection engineering](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Detection-Engineering)
 
 ## Scope & Safety

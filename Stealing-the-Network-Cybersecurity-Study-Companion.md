@@ -18,6 +18,8 @@ Ryan Russell, Johnny Long and Timothy Mullen are credited on the Syngress collec
 | [Foundational books & incident comparisons](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Foundational-Books-and-Historical-Incident-Comparisons) | Five book references, six documented incidents, comparative evidence workflow |
 | [Synthetic packet capture & detection lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Synthetic-Packet-Capture-and-Complementary-Detection-Lab) | Deterministic DNS PCAPs, packet analysis and four complementary detection rules |
 | [Purple team exercise](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Purple-Team-From-Assessment-to-Recovery) | Assessment, visibility, correlation, mitigation, recovery and evidence scorecard |
+| [Expanded protocol, detection & forensic evidence labs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Expanded-Protocol-Detection-and-Forensic-Evidence-Labs) | Protocol captures, Zeek policy, five detection engines and synthetic FAT12 recovery |
+| [Dependency maintenance](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Detection-Lab-Dependency-Maintenance) | Version constraints, dependency inventory, artifact retention and restore requirements |
 
 > [!IMPORTANT]
 > Public publisher descriptions, tables of contents and selected excerpts are the historical evidence available for this companion. Full chapter bodies and DVD contents were not available for review. A chapter title or topic is not proof that a particular tool, technique, configuration or outcome appears in its text. No fictional event is treated as a real incident.

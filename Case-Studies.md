@@ -178,6 +178,8 @@ vendor advisories, court records, and later reporting.
 ### Stealing the Network
 
 - [Authorized Defensive Practice &amp; Response Exercises](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Authorized-Defensive-Practice-and-Response-Exercises)
+- [Detection Lab Dependency Maintenance](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Detection-Lab-Dependency-Maintenance)
+- [Expanded Protocol, Detection &amp; Forensic Evidence Labs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Expanded-Protocol-Detection-and-Forensic-Evidence-Labs)
 - [Foundational Books &amp; Historical Incident Comparisons](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Foundational-Books-and-Historical-Incident-Comparisons)
 - [Historical Tool Verification &amp; Lineage](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Historical-Tool-Verification-and-Lineage)
 - [Historical Tools &amp; Modern Study Equivalents](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Historical-Tools-and-Modern-Study-Equivalents)
