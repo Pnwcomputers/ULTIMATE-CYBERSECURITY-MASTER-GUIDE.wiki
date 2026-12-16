@@ -19,6 +19,7 @@ Ryan Russell, Johnny Long and Timothy Mullen are credited on the Syngress collec
 | [Synthetic packet capture & detection lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Synthetic-Packet-Capture-and-Complementary-Detection-Lab) | Deterministic DNS PCAPs, packet analysis and four complementary detection rules |
 | [Purple team exercise](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Purple-Team-From-Assessment-to-Recovery) | Assessment, visibility, correlation, mitigation, recovery and evidence scorecard |
 | [Expanded protocol, detection & forensic evidence labs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Expanded-Protocol-Detection-and-Forensic-Evidence-Labs) | Protocol captures, Zeek policy, five detection engines and synthetic FAT12 recovery |
+| [Native evidence validation and offline restoration](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Native-Evidence-Validation-and-Offline-Restoration) | Snort 3, malformed and duplicate controls, TSK, genuine memory references and dependency restoration |
 | [Dependency maintenance](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Detection-Lab-Dependency-Maintenance) | Version constraints, dependency inventory, artifact retention and restore requirements |
 
 > [!IMPORTANT]

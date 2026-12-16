@@ -2,6 +2,8 @@
 
 _Reviewed: 2026-12-16. Local forensic fixture tests passed; expanded capture and native engine checks are implemented but not yet observed in CI._
 
+**Further validation:** [Native evidence validation and offline restoration](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Native-Evidence-Validation-and-Offline-Restoration) adds new Snort CI, duplicate/negative checks, TSK recovery and an opt-in genuine memory workflow. Earlier statements below describe the original PR #905 scope.
+
 [Companion index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Stealing-the-Network-Cybersecurity-Study-Companion) · [Original packet lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Synthetic-Packet-Capture-and-Complementary-Detection-Lab) · [Purple team exercise](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Purple-Team-From-Assessment-to-Recovery) · [Dependency maintenance](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Detection-Lab-Dependency-Maintenance)
 
 ## Safety and Scope

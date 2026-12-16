@@ -183,6 +183,7 @@ vendor advisories, court records, and later reporting.
 - [Foundational Books &amp; Historical Incident Comparisons](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Foundational-Books-and-Historical-Incident-Comparisons)
 - [Historical Tool Verification &amp; Lineage](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Historical-Tool-Verification-and-Lineage)
 - [Historical Tools &amp; Modern Study Equivalents](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Historical-Tools-and-Modern-Study-Equivalents)
+- [Native Evidence Validation and Offline Restoration](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Native-Evidence-Validation-and-Offline-Restoration)
 - [Purple Team: From Assessment to Recovery](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Purple-Team-From-Assessment-to-Recovery)
 - [Reproducible Offline Defensive Labs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Reproducible-Offline-Defensive-Labs)
 - [Series &amp; Chapter Reading Matrix](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Series-and-Chapter-Reading-Matrix)
