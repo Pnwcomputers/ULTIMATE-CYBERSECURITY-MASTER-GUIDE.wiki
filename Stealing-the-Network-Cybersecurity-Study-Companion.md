@@ -16,6 +16,8 @@ Ryan Russell, Johnny Long and Timothy Mullen are credited on the Syngress collec
 | [Historical tool verification & lineage](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Historical-Tool-Verification-and-Lineage) | Dated release evidence, direct project renames and functional alternatives |
 | [Reproducible offline labs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Reproducible-Offline-Defensive-Labs) | Twelve executed synthetic policy, identity, inventory, evidence and recovery tests |
 | [Foundational books & incident comparisons](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Foundational-Books-and-Historical-Incident-Comparisons) | Five book references, six documented incidents, comparative evidence workflow |
+| [Synthetic packet capture & detection lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Synthetic-Packet-Capture-and-Complementary-Detection-Lab) | Deterministic DNS PCAPs, packet analysis and four complementary detection rules |
+| [Purple team exercise](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Purple-Team-From-Assessment-to-Recovery) | Assessment, visibility, correlation, mitigation, recovery and evidence scorecard |
 
 > [!IMPORTANT]
 > Public publisher descriptions, tables of contents and selected excerpts are the historical evidence available for this companion. Full chapter bodies and DVD contents were not available for review. A chapter title or topic is not proof that a particular tool, technique, configuration or outcome appears in its text. No fictional event is treated as a real incident.

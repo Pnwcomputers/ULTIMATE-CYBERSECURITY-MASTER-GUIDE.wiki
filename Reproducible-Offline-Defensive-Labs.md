@@ -2,6 +2,8 @@
 
 _Reviewed: 2026-12-16. Executed synthetic model tests; no real network, firewall, identity service or incident was tested._
 
+**Packet and rule supplement:** [Synthetic packet detection lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Synthetic-Packet-Capture-and-Complementary-Detection-Lab) adds actual generated PCAP bytes and engine replay; [purple team exercise](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Purple-Team-From-Assessment-to-Recovery) adds the response and recovery worksheet.
+
 ![Synthetic network policy model: permitted staff-to-app, app-to-data, guest-to-internet and admin-to-management flows; all unlisted flows denied by the model](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/stn-trust-boundaries.svg)
 
 ## Run the Lab

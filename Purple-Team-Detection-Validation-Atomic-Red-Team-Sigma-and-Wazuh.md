@@ -20,6 +20,8 @@ _Last reviewed: 2026-11-02 (references only; no attack simulations run)_
 
 **Canonical reference:** [Detection Engineering Labs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Detection-Engineering) — CI-executed synthetic fixture checks for Sigma validation and conversion, Wazuh logtest, Suricata PCAP replay and YARA-X. This playbook keeps the authorized Atomic Red Team procedure and worksheet; a lab fixture pass does not replace step 5 on an approved VM.
 
+**Benign companion exercise:** [STN packet and purple-team lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Purple-Team-From-Assessment-to-Recovery) provides paired PCAP, file and log fixtures, native rule checks and a mitigation/recovery scorecard without live attack emulation.
+
 ## A repeatable detection experiment
 
 1. Choose one control gap and MITRE ATT&CK technique from a **current**
