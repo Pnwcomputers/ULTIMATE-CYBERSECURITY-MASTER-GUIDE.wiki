@@ -18,6 +18,12 @@ Return to [the main guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURIT
 
 This folder stores diagrams as shared assets. Embed them in the **topic guide where they clarify a specific procedure** rather than repeating the same figure across multiple unrelated README pages. Captions should identify a diagram as conceptual when it does not describe a validated PNWC deployment.
 
+## Historical Security Literature Visuals
+
+| Diagram | Embedded Guide |
+|---|---|
+| [Independent security controls & evidence](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/stealing-network-defense-in-depth.svg) | [Stealing the Network tactics & controls](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tactics-Techniques-and-Defensive-Controls) |
+
 ## Network Architecture & Configuration Visuals
 
 | Diagram | Embedded Guide |
