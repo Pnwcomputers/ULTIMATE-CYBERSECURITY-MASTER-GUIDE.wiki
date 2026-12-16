@@ -6,6 +6,11 @@ _Reviewed: 2026-11-24. The configurations below are vendor-neutral illustrations
 > **Configuration-change safety.** Switching an access port to a trunk, changing a native VLAN or firewall rule, or enabling a SPAN session can interrupt service and expose traffic. Use configuration backups, an out-of-band management path, change control, staged tests and an explicit rollback plan. See [Legal Notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice).
 
 **Vendor CLI companion:** [OpenWrt, MikroTik and Cisco command references](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Device-CLI-Reference-and-Cheat-Sheets) and [cross-vendor cheat sheet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Device-CLI-Cross-Vendor-Field-Cheat-Sheet).
+**Availability companion:** [Redundant network architecture, WAN failover & 5G](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Redundant-Network-Architecture-WAN-Failover-and-5G-Backup) explains how to preserve zone policy across alternate WAN, firewall and switching paths.
+
+**Design companion:** [Network Architecture & Configuration Handbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Architecture-and-Configuration-Handbook) includes worked addressing, role-based policy and deployment profiles.
+
+
 
 ## Purpose & Architecture
 

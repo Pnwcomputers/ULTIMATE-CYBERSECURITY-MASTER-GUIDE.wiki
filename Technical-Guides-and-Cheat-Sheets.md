@@ -165,6 +165,8 @@ This directory contains comprehensive technical documentation, operational proce
 | [MITM Detection & Prevention](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Man-in-the-Middle-Detection-Prevention-and-Packet-Analysis-Playbook) | ARP, DHCP, IPv6 RA, rogue AP, TLS and proxy; Wireshark validation | Defensive playbook |
 | [DNS Hijacking & Secure DNS](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/DNS-Hijacking-Secure-DNS-DNSSEC-DoH-DoT-and-Resolver-Defense) | DNSSEC, DoH, DoT, DoQ, ODoH, protective DNS, incident response | Architecture guide |
 | [Network Segmentation, DMZ, ACLs & VLANs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-DMZs-VLANs-ACLs-802-1Q-Tagging-Port-Mirroring-and-Segmentation) | 802.1Q tagging, guest/IoT isolation, NAC, SPAN/RSPAN/ERSPAN, policy matrix | Network guide |
+| [Redundant Network Architecture, WAN Failover & 5G](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Redundant-Network-Architecture-WAN-Failover-and-5G-Backup) | From single-gateway cellular backup to firewall HA, MC-LAG, campus topologies and multivendor deployment | Network guide |
+| [Network Architecture & Configuration Handbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Architecture-and-Configuration-Handbook) | Sixteen illustrated design profiles, IP/VLAN/policy examples, sizing and acceptance tests | Network guide |
 | [Wireshark Defensive Investigations](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireshark-Defensive-Investigations-Wireless-MITM-DNS-VLANs-and-TAPs) | Deauth, MITM, DNS, VLAN, BLE & TAP case workflows and evidence handling | Capture playbook |
 
 **Existing comprehensive pages retained:** [Pwnagotchi](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Pwnagotchi-Fork-Aware-Setup-and-Capture-Reference), [FancyGotchi](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/FancyGotchi-and-Pwnagotchi-Image-Theme-and-CYD-Project-Boundaries), [Bjorn](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bjorn-An-Autonomous-Network-Service-Attacker-on-the-Raspberry-Pi), [Evil-M5](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-M5Cardputer-and-Evil-M5Project), [Piglet Wardriver](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Piglet-Wardriver-Standalone-and-Mesh-Survey-Setup), [Aircrack-ng](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Advanced-Aircrack-ng-Commands), [Wireshark](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireshark-Advanced-Capture-and-Protocol-Reference) and [802.11 Deauth](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wi-Fi-Deauthentication-and-Disassociation-Protocol-Analysis-and-Defensive-Detection).
@@ -453,6 +455,7 @@ These are scoped coverage gaps, not nonexistent documents or promises of complet
 - [Pwnagotchi Fork-Aware Setup &amp; Capture Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Pwnagotchi-Fork-Aware-Setup-and-Capture-Reference)
 - [Python Pen Testing Cheat Sheet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Python-Pen-Testing-Cheat-Sheet)
 - [Rainbow Tables, Precomputed Lookups &amp; Modern Password-Hash Protection](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Rainbow-Tables-Precomputed-Lookups-and-Modern-Password-Hash-Protection)
+- [Redundant Network Architecture, WAN Failover &amp; 5G Backup](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Redundant-Network-Architecture-WAN-Failover-and-5G-Backup)
 - [SBCs, Portable Security Devices, Firmware &amp; Radio Add-On Compatibility](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SBCs-Portable-Security-Devices-Firmware-and-Radio-Add-On-Compatibility)
 - [📖 Security &amp; Networking Reference Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Security-and-Networking-Reference-Guide)
 - [Security API Catalog and Integration Cookbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Security-API-Catalog-and-Integration-Cookbook)
@@ -477,6 +480,15 @@ These are scoped coverage gaps, not nonexistent documents or promises of complet
 - [Wireshark Field Cheat Sheet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireshark-Field-Cheat-Sheet)
 - [Wireshark Master Filter List — Display, Capture and TShark](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireshark-Master-Filter-List-Display-Capture-and-TShark)
 - [Wordlists, Candidate Generation &amp; Ethical Password Auditing](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wordlists-Candidate-Generation-and-Ethical-Password-Auditing)
+
+### Network Architecture
+
+- [Corporate &amp; Enterprise Networks — Architecture &amp; Configuration Profiles](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Corporate-and-Enterprise-Networks-Architecture-and-Configuration-Profiles)
+- [Large Networks — Architecture &amp; Configuration Profiles](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Large-Networks-Architecture-and-Configuration-Profiles)
+- [Medium Networks — Architecture &amp; Configuration Profiles](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Medium-Networks-Architecture-and-Configuration-Profiles)
+- [Network Architecture &amp; Configuration Handbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Architecture-and-Configuration-Handbook)
+- [Network Configuration Design Workbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Configuration-Design-Workbook)
+- [Small Networks — Architecture &amp; Configuration Profiles](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Small-Networks-Architecture-and-Configuration-Profiles)
 
 ### Network CLI · A–F
 

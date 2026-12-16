@@ -18,6 +18,16 @@ Return to [the main guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURIT
 
 This folder stores diagrams as shared assets. Embed them in the **topic guide where they clarify a specific procedure** rather than repeating the same figure across multiple unrelated README pages. Captions should identify a diagram as conceptual when it does not describe a validated PNWC deployment.
 
+## Network Architecture & Configuration Visuals
+
+| Diagram | Embedded Guide |
+|---|---|
+| [Small network topology examples](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/network-architecture-small.svg) | [Small network profiles](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Small-Networks-Architecture-and-Configuration-Profiles) |
+| [Medium network topology examples](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/network-architecture-medium.svg) | [Medium network profiles](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Medium-Networks-Architecture-and-Configuration-Profiles) |
+| [Large network topology examples](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/network-architecture-large.svg) | [Large network profiles](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Large-Networks-Architecture-and-Configuration-Profiles) |
+| [Corporate network topology examples](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/network-architecture-corporate.svg) | [Corporate network profiles](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Corporate-and-Enterprise-Networks-Architecture-and-Configuration-Profiles) |
+| [Design & deployment workflow](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/network-architecture-workflow.svg) | [Configuration workbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Configuration-Design-Workbook) |
+
 ## Portable Device & Privacy Diagrams
 
 | Guide | Diagram | Focus |
