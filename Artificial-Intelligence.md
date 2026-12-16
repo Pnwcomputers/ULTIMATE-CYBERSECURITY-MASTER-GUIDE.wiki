@@ -107,6 +107,8 @@ These detailed chapters turn a working AI chat or self-hosted model into a **mea
 | Learning Stage | Detailed Guide | What You Will Build or Verify |
 |---|---|---|
 | **1. Foundations** | [Context Engineering & Memory Management](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Context-Engineering-and-Memory-Management-for-AI-Agents) | Trusted source hierarchy, durable notes, retrieval budgets, safe context compaction, session resume and memory-poisoning defenses |
+| **1. Foundations** | [Hugging Face Hub & Model Security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hugging-Face-Model-Hub-Datasets-and-Secure-AI-Development) | Model and dataset discovery, safe downloads, licenses, tokens, local inference and publication |
+| **1. Foundations** | [Unsloth & Training Your Own AI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Unsloth-and-Training-Your-Own-AI-Models) | SFT, LoRA/QLoRA, dataset preparation, local training lab, evaluation and deployment |
 | **1. Foundations** | [RAG & Knowledge Engineering](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Retrieval-Augmented-Generation-RAG-and-Knowledge-Engineering) | Authorized ingestion, semantic/keyword retrieval, versioned chunks, ACL-aware search, citation checking and freshness testing |
 | **2. Agent Execution** | [MCP, Tool Integration & Secure Permissions](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/MCP-Tool-Integration-and-Secure-Agent-Permissions) | Tool/server contracts, OAuth and credentials, approval gates, least privilege, denied-call tests and safe integrations |
 | **2. Agent Execution** | [Structured Outputs & Data Contracts](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Structured-AI-Outputs-JSON-Schema-and-Workflow-Contracts) | JSON Schema, typed tool requests, versioned payloads, independent server-side authorization and readback |
@@ -154,6 +156,8 @@ These detailed chapters turn a working AI chat or self-hosted model into a **mea
 
 | File/Folder | Description |
 |-------------|-------------|
+| **[hugging-face-guide.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hugging-Face-Model-Hub-Datasets-and-Secure-AI-Development)** | Model/dataset registry, secure acquisition, local inference and responsible publishing |
+| **[unsloth-model-training.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Unsloth-and-Training-Your-Own-AI-Models)** | Fine-tune a local language model, evaluate and export an adapter |
 | **[offline-llm.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Build-a-Local-LLM-System-with-Dolphin-Ollama-and-AnythingLLM)** | Create a completely offline LLM system - hardware selection, model deployment, air-gapped setup, and operational security for sensitive environments |
 | **[ai_prompts.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Practical-AI-Prompting-Techniques-Evaluation-and-Limits)** | Master resource and cheat sheet for high-performance AI prompting - templates, patterns, and techniques for security and IT workflows |
 | **[AnythingLLM/](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AnythingLLM-Agentflow-Documentation)** | Generative AI configuration and AgentFlows for automating incident response, OSINT data collection, and security audits using a self-hosted AnythingLLM instance |
@@ -409,6 +413,7 @@ Provider model availability, context limits, quotas, pricing and data-use terms 
 
 ### Guides &amp; Reference · G–M
 
+- [Hugging Face: Model Hub, Datasets &amp; Secure AI Development](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hugging-Face-Model-Hub-Datasets-and-Secure-AI-Development)
 - [LLM and Agent Security Evaluations with Promptfoo](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/LLM-and-Agent-Security-Evaluations-with-Promptfoo)
 - [MCP, Tool Integration &amp; Secure Agent Permissions](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/MCP-Tool-Integration-and-Secure-Agent-Permissions)
 - [Multi-Agent Orchestration, Delegation &amp; Conflict Resolution](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Multi-Agent-Orchestration-Delegation-and-Conflict-Resolution)
@@ -422,6 +427,10 @@ Provider model availability, context limits, quotas, pricing and data-use terms 
 - [Project and Agent Workflows: Goals, Milestones, Lanes and Resuming Work](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Project-and-Agent-Workflows-Goals-Milestones-Lanes-and-Resuming-Work)
 - [Retrieval-Augmented Generation (RAG) &amp; Knowledge Engineering](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Retrieval-Augmented-Generation-RAG-and-Knowledge-Engineering)
 - [Structured AI Outputs, JSON Schema &amp; Workflow Contracts](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Structured-AI-Outputs-JSON-Schema-and-Workflow-Contracts)
+
+### Guides &amp; Reference · T–Z
+
+- [Unsloth &amp; Training Your Own AI Models](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Unsloth-and-Training-Your-Own-AI-Models)
 
 ### Anything LLM
 

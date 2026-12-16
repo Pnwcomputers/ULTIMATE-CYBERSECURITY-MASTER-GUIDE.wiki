@@ -145,6 +145,8 @@ Prompt instructions alone cannot reliably enforce security. Use OS and repositor
 A useful first agent exercise is the [offline lifecycle lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Offline-Programming-Lifecycle-Lab): ask an agent to explain the invariant, review the code, run the existing tests and propose one additional test without changing behavior. Keep edits in a reviewed worktree and verify the actual test output.
 
 ## Related Guides
+- [Unsloth model training](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Unsloth-and-Training-Your-Own-AI-Models) — fine-tuning versus retrieval, evaluation and export
+- [Hugging Face model acquisition and safety](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hugging-Face-Model-Hub-Datasets-and-Secure-AI-Development) — inspect artifacts before using them in local coding workflows
 
 - [Issue-to-release workflow](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Efficient-Development-Testing-and-Release-Workflow)
 - [AI verification and audits](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Fact-Checking-Independent-Verification-and-AI-Agent-Audits)
