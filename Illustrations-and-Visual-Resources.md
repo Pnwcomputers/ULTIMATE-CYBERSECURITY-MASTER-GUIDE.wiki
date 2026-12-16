@@ -23,6 +23,8 @@ This folder stores diagrams as shared assets. Embed them in the **topic guide wh
 | Diagram | Embedded Guide |
 |---|---|
 | [Independent security controls & evidence](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/stealing-network-defense-in-depth.svg) | [Stealing the Network tactics & controls](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tactics-Techniques-and-Defensive-Controls) |
+| [Explicit trust-boundary policy model](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/stn-trust-boundaries.svg) | [Reproducible offline labs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Reproducible-Offline-Defensive-Labs) |
+| [Comparative evidence workflow](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/stn-evidence-comparison.svg) | [Foundational reading & incidents](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Foundational-Books-and-Historical-Incident-Comparisons) |
 
 ## Network Architecture & Configuration Visuals
 

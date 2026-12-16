@@ -178,7 +178,10 @@ vendor advisories, court records, and later reporting.
 ### Stealing the Network
 
 - [Authorized Defensive Practice &amp; Response Exercises](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Authorized-Defensive-Practice-and-Response-Exercises)
+- [Foundational Books &amp; Historical Incident Comparisons](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Foundational-Books-and-Historical-Incident-Comparisons)
+- [Historical Tool Verification &amp; Lineage](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Historical-Tool-Verification-and-Lineage)
 - [Historical Tools &amp; Modern Study Equivalents](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Historical-Tools-and-Modern-Study-Equivalents)
+- [Reproducible Offline Defensive Labs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Reproducible-Offline-Defensive-Labs)
 - [Series &amp; Chapter Reading Matrix](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Series-and-Chapter-Reading-Matrix)
 - [Stealing the Network — Cybersecurity Study Companion](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Stealing-the-Network-Cybersecurity-Study-Companion)
 - [Tactics, Techniques &amp; Defensive Controls](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tactics-Techniques-and-Defensive-Controls)

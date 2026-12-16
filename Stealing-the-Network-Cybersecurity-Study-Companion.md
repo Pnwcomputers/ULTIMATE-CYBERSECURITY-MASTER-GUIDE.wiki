@@ -13,6 +13,9 @@ Ryan Russell, Johnny Long and Timothy Mullen are credited on the Syngress collec
 | [Tactics, techniques and defensive controls](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tactics-Techniques-and-Defensive-Controls) | Modern ATT&CK crosswalk, architecture, identity, physical and network risks |
 | [Security principles revisited](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-Laws-of-Security-Modern-Interpretation) | Interpret the historical appendix against contemporary security engineering |
 | [Authorized practice and response labs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Authorized-Defensive-Practice-and-Response-Exercises) | Offline exercises, telemetry, containment, recovery and evidence |
+| [Historical tool verification & lineage](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Historical-Tool-Verification-and-Lineage) | Dated release evidence, direct project renames and functional alternatives |
+| [Reproducible offline labs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Reproducible-Offline-Defensive-Labs) | Twelve executed synthetic policy, identity, inventory, evidence and recovery tests |
+| [Foundational books & incident comparisons](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Foundational-Books-and-Historical-Incident-Comparisons) | Five book references, six documented incidents, comparative evidence workflow |
 
 > [!IMPORTANT]
 > Public publisher descriptions, tables of contents and selected excerpts are the historical evidence available for this companion. Full chapter bodies and DVD contents were not available for review. A chapter title or topic is not proof that a particular tool, technique, configuration or outcome appears in its text. No fictional event is treated as a real incident.

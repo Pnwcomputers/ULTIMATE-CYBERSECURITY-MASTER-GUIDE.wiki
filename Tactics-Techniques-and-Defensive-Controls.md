@@ -2,6 +2,8 @@
 
 _Reviewed: 2026-12-15. Independent contemporary interpretation, not a verified chapter-by-chapter attack reconstruction._
 
+**Control verification:** [Explicit trust-boundary model and reproducible tests](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Reproducible-Offline-Defensive-Labs) and [comparative incident evidence](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Foundational-Books-and-Historical-Incident-Comparisons) provide independent exercises and illustrations.
+
 ## A Framework for Reading Fiction Critically
 
 ![Conceptual defense-in-depth model linking exposed information, configuration weaknesses and trust-boundary failures to independent preventive and detective controls and recovery evidence](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/stealing-network-defense-in-depth.svg)

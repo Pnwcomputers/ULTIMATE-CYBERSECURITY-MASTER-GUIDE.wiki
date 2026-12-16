@@ -2,6 +2,8 @@
 
 _Last reviewed: 2026-12-11_
 
+**Offline companion:** [Stealing the Network defensive model tests](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Reproducible-Offline-Defensive-Labs) provides dependency-free synthetic policy, drift and evidence assertions. These are separate from the live isolated networking labs below.
+
 [Network CLI library](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Device-CLI-Reference-and-Cheat-Sheets) · [Troubleshooting playbooks](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Multivendor-Network-Troubleshooting-Playbooks) · [Protocol library](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Protocol-Library-Packet-Diagrams-and-Wireshark-Filters) · [Lab platforms compared](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Lab-Platforms-Compared)
 
 Small topologies defined entirely in text files, so the same lab can be rebuilt, broken and repaired as often as needed. Each lab uses documentation-range addresses and has no connection to a real network.

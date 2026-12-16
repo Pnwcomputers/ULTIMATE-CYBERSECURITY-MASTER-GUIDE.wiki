@@ -2,6 +2,8 @@
 
 _Reviewed: 2026-12-15. Historical source evidence and contemporary study suggestions are separate._
 
+**Evidence supplement:** [Historical tool verification & lineage](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Historical-Tool-Verification-and-Lineage) verifies Paketto/Scanrand release history and distinguishes Nmap, Ethereal/Wireshark and Bro/Zeek relationships from book occurrences.
+
 ## Historical Evidence
 
 | Item | Evidence | Interpretation |
