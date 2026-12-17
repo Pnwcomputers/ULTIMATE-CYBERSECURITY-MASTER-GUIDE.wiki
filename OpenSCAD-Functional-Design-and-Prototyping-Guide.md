@@ -6,6 +6,10 @@
 
 # 🧩 OpenSCAD Functional Design & Prototyping Guide
 
+<!-- section-navigation -->
+[Parent Section](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CAD) · [Master Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) · [Start Here](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Start-Here-Your-Complete-Cybersecurity-Guide-Collection) · [Documentation Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Browse-by-Topic) · [Legal Notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice)
+<!-- /section-navigation -->
+
 _Last reviewed: 2026-11-14_
 
 <div align="center">
@@ -143,7 +147,10 @@ cd CAD/OpenSCAD/examples/gps-cradle
 - [OpenSCAD Cheat Sheet](https://openscad.org/cheatsheet/) · [OpenSCAD User Manual](https://en.wikibooks.org/wiki/OpenSCAD_User_Manual)
 
 ---
-[⬅️ Back to Master Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) | [🎯 Role Navigation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Start-Here-Your-Complete-Cybersecurity-Guide-Collection) | [Legal Notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice)
+
+<!-- section-footer -->
+[Parent Section](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CAD) | [Master Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) | [Start Here](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Start-Here-Your-Complete-Cybersecurity-Guide-Collection) | [Documentation Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Browse-by-Topic) | [Legal Notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice)
+<!-- /section-footer -->
 
 * * *
 

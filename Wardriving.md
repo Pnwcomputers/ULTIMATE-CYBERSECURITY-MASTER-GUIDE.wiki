@@ -7,6 +7,23 @@
 [Portable Device Checkouts](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Portable-Security-Device-Field-Checkouts) · [Flipper Firmware Comparison](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Flipper-Zero-Firmware-and-App-Compatibility) · [SD Card Data & Resources](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Portable-Device-SD-Card-Data-and-Resources)
 # Wardriving & Wireless Surveying
 
+<!-- section-navigation -->
+[Networking Hub](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Networking) · [Master Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) · [Start Here](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Start-Here-Your-Complete-Cybersecurity-Guide-Collection) · [Documentation Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Browse-by-Topic) · [Legal Notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice)
+<!-- /section-navigation -->
+
+<div align="center">
+
+**Authorized wireless surveying, radio visibility and device guidance**
+
+*Part of the [ULTIMATE CYBERSECURITY MASTER GUIDE](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home)*
+
+![Section](https://img.shields.io/badge/Section-Wardriving-blue?style=for-the-badge)
+![Type](https://img.shields.io/badge/Type-Reference-green?style=for-the-badge)
+
+</div>
+
+---
+
 _Last reviewed: 2026-11-19 (documentation and internal-link review; no field collection or firmware testing performed)_
 
 > [!CAUTION]
@@ -515,8 +532,11 @@ _Core platform guides last verified on 2026-10-22; additional upstream repositor
 
 **Radio/packet source lists:** [PCAP Tools](https://github.com/caesar0301/awesome-pcaptools) and [the cross-domain index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Curated-GitHub-cybersecurity-collections-source-map-and-integration-decisions) complement controlled surveys; PCAP analysis alone does not authorize live RF operations.
 
+---
 
-[Master Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) | [Start Here](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Start-Here-Your-Complete-Cybersecurity-Guide-Collection) | [Legal Notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice)
+<!-- section-footer -->
+[Networking Hub](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Networking) | [Master Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) | [Start Here](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Start-Here-Your-Complete-Cybersecurity-Guide-Collection) | [Documentation Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Browse-by-Topic) | [Legal Notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice)
+<!-- /section-footer -->
 
 ---
 

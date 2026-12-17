@@ -4,6 +4,10 @@
 
 <a id="-s1pdiff--touchstone-sweep-analysis-and-baseline-comparison"></a>
 
+<!-- section-navigation -->
+[Parent Section](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/NanoVNA-Vector-Network-Analysis-Antennas-Feedlines-and-RF-Measurement) · [Master Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) · [Start Here](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Start-Here-Your-Complete-Cybersecurity-Guide-Collection) · [Documentation Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Browse-by-Topic) · [Legal Notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice)
+<!-- /section-navigation -->
+
 <div align="center">
 
 **Command-line analysis and comparison of one-port NanoVNA sweep records**
@@ -270,6 +274,12 @@ Nonfinite measurements, duplicate frequencies, invalid reference impedance, and
 malformed data rows are rejected with exit code 3. Unordered unique frequencies
 are sorted before interpolation. JSON uses `null` for unbounded derived RF
 quantities (such as open-circuit VSWR), never `Infinity` or `NaN`.
+
+---
+
+<!-- section-footer -->
+[Parent Section](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/NanoVNA-Vector-Network-Analysis-Antennas-Feedlines-and-RF-Measurement) | [Master Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) | [Start Here](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Start-Here-Your-Complete-Cybersecurity-Guide-Collection) | [Documentation Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Browse-by-Topic) | [Legal Notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice)
+<!-- /section-footer -->
 
 * * *
 

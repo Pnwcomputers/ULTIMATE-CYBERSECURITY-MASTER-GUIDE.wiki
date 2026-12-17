@@ -2,6 +2,23 @@
 
 <a id="diagram-and-image-asset-index"></a>
 
+<!-- section-navigation -->
+[Master Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) · [Start Here](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Start-Here-Your-Complete-Cybersecurity-Guide-Collection) · [Documentation Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Browse-by-Topic) · [Legal Notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice)
+<!-- /section-navigation -->
+
+<div align="center">
+
+**Diagrams, illustrations and visual placement references**
+
+*Part of the [ULTIMATE CYBERSECURITY MASTER GUIDE](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home)*
+
+![Section](https://img.shields.io/badge/Section-assets-blue?style=for-the-badge)
+![Type](https://img.shields.io/badge/Type-Reference-green?style=for-the-badge)
+
+</div>
+
+---
+
 **Start here**
 
 | Resource | Best for |
@@ -30,6 +47,7 @@ This folder stores diagrams as shared assets. Embed them in the **topic guide wh
 
 | Diagram | Embedded Guide |
 |---|---|
+| [Networking reference map](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/networking-reference-map.svg) | [Networking hub](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Networking) |
 | [Small network topology examples](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/network-architecture-small.svg) | [Small network profiles](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Small-Networks-Architecture-and-Configuration-Profiles) |
 | [Medium network topology examples](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/network-architecture-medium.svg) | [Medium network profiles](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Medium-Networks-Architecture-and-Configuration-Profiles) |
 | [Large network topology examples](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/network-architecture-large.svg) | [Large network profiles](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Large-Networks-Architecture-and-Configuration-Profiles) |
@@ -1415,6 +1433,12 @@ These three original SVG diagrams support the [Rust For Cybersecurity](https://g
 | [Rust security ecosystem map](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/rust-security-ecosystem-map.svg) | [Rust For Cybersecurity](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Rust-For-Cybersecurity) | Language guarantees, toolchain and crate ecosystem feeding defensive tools, platforms, assessment tools and adversary malware |
 | [Ownership & borrowing rules](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/rust-ownership-borrowing-rules.svg) | [Rust fundamentals](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Rust-Fundamentals-For-Security#ownership-borrowing--lifetimes) | Six compiler-enforced rules, the bug class each prevents, and what Rust does not prevent |
 | [Crate supply-chain controls](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/rust-crate-supply-chain-controls.svg) | [Cargo, crates & supply chain](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cargo-Crates-and-Supply-Chain-Security#supply-chain-controls) | Choose, pin, check, trust and ship stages, build-time code execution and real crates.io incidents |
+
+---
+
+<!-- section-footer -->
+[Master Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) | [Start Here](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Start-Here-Your-Complete-Cybersecurity-Guide-Collection) | [Documentation Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Browse-by-Topic) | [Legal Notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice)
+<!-- /section-footer -->
 
 ---
 
