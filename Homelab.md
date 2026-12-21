@@ -43,6 +43,7 @@ Help practitioners build a carefully segmented, recoverable lab that reduces the
 |---|---|
 | [LAN TAPs & SPAN](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/LAN-TAPs-Passive-and-Active-Network-Taps-SPAN-and-Packet-Visibility) | Passive 10/100 Throwing Star, active gigabit/fiber, breakout/aggregation, Snort/Zeek visibility |
 | [Proxmox Security Sensor Visibility](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Proxmox-IDS-Security-Onion-confirm-packet-visibility) | Traffic actually available through vSwitch, switch SPAN or physical TAP |
+| [Raspberry Pi Network Monitoring Terminal](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Raspberry-Pi-Network-Monitoring-Terminal-Mirror-Port-Sensor-Jump-Box-and-NOC-Display) | Pi 4 mirror-port sensor: Suricata, Zeek, ntopng, Homepage dashboard and NOC kiosk |
 | [SBC & Radio Add-On Compatibility](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SBCs-Portable-Security-Devices-Firmware-and-Radio-Add-On-Compatibility) | Pi/uConsole/x86 USB Wi-Fi/BLE, GPS, CC1101/NFC, HATs and power |
 | [Passive Bluetooth Sniffing](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Passive-Bluetooth-and-BLE-Scanning-Packet-Sniffing-and-Privacy) | BlueZ HCI versus Nordic over-the-air BLE capture |
 
@@ -129,6 +130,7 @@ The routing, switching, and boundary protection of the lab.
 |-------------|------------|-------------|
 | **[PNWC Cyberdeck Public Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/PNWC-Cyberdeck)** | Portable Field Assessment | Hardware roles, segmented topology, staged procedures and evidence handling (private portal not included). |
 | **[Lab Setup & Maintenance](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Penetration-Testing-Home-Lab-Guide)** | Architecture | Core procedures for architecting, deploying, and maintaining homelab environments. |
+| **[Raspberry Pi Network Monitoring Terminal](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Raspberry-Pi-Network-Monitoring-Terminal-Mirror-Port-Sensor-Jump-Box-and-NOC-Display)** | Passive Sensor & NOC | Build order, pitfalls and reboot test for a Pi mirror-port IDS/NSM sensor, jump box and kiosk display. |
 | **[Windows Security Workstation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Windows-Security-Workstation-Bare-Metal-and-VM-Toolkit)** | Bare Metal & VM Tooling | Which Windows security tools belong on the host and which belong in VMs, with winget installers for each half. |
 | **[Provisioning Workflows](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/tree/main/Homelab/workflows)** | Automation | Step-by-step guides for deployment workflows (Ansible/Terraform) and automation playbooks. |
 | **[Wireless Lab Security Assessment](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Comprehensive-Wireless-Lab-Security-Assessment-Master-Playbook)** | Authorized Testing | Master playbook with [RaspyJack Pi deployment & six labs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Comprehensive-Wireless-Lab-Security-Assessment-Master-Playbook#raspyjack--raspberry-pi-portable-assessment-workflow), network isolation and defensive validation. |
@@ -277,6 +279,7 @@ To contribute to the Homelab section:
 
 ## Related Files
 - [HomeLab_Setup.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Penetration-Testing-Home-Lab-Guide) - Reference guide: capacity planning, network boundaries, hypervisors, and example lab exercises
+- [raspberry-pi-network-monitoring-terminal.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Raspberry-Pi-Network-Monitoring-Terminal-Mirror-Port-Sensor-Jump-Box-and-NOC-Display) - Raspberry Pi mirror-port sensor, jump box, dashboard and NOC display build
 - [../Documentation/virtualmachines.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cybersecurity-Virtual-Machines-and-Lab-Environments) - VM catalog and related deployment notes; confirm current status and scope before use
 - [../IncidentResponse/](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Incident-Response) - Incident response guides and related monitoring references
 - [../Documentation/wireshark.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireshark-Advanced-Capture-and-Protocol-Reference) - Wireshark for monitoring the lab's network traffic
@@ -319,6 +322,7 @@ To contribute to the Homelab section:
 
 - [Penetration Testing Home Lab Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Penetration-Testing-Home-Lab-Guide)
 - [Proxmox IDS / Security Onion: confirm packet visibility](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Proxmox-IDS-Security-Onion-confirm-packet-visibility)
+- [📡 Raspberry Pi Network Monitoring Terminal: Mirror-Port Sensor, Jump Box &amp; NOC Display](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Raspberry-Pi-Network-Monitoring-Terminal-Mirror-Port-Sensor-Jump-Box-and-NOC-Display)
 - [🪟 Windows Security Workstation: Bare Metal &amp; VM Toolkit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Windows-Security-Workstation-Bare-Metal-and-VM-Toolkit)
 
 ### workflows

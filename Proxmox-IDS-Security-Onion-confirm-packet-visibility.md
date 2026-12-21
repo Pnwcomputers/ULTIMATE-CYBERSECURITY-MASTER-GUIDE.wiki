@@ -42,6 +42,7 @@ For version-specific setup, read the [Proxmox network configuration](https://pve
 
 - [Proxmox VE networking CLI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Proxmox-VE-Networking-CLI): host bridges, VLAN-aware bridges, SDN and firewall inspection
 - [Open vSwitch CLI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Open-vSwitch-CLI): bridges, ports, OpenFlow and tracing
+- [Raspberry Pi Network Monitoring Terminal](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Raspberry-Pi-Network-Monitoring-Terminal-Mirror-Port-Sensor-Jump-Box-and-NOC-Display): a physical SPAN sensor build with measured drops, coverage gaps and a reboot test
 
 [Additional curated sources](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Curated-GitHub-cybersecurity-collections-source-map-and-integration-decisions) · [WIDS lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kismet-Wazuh-Hands-on-Wireless-Intrusion-Detection-Lab) · [Main README](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home).
 
