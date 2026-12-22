@@ -361,6 +361,15 @@ sudo python3 py/bench_menu.py
 
 Pick tests from menus, run them one at a time, in sequence or together, run the whole-system stress, and export a findings report (Markdown and printable HTML). See [`py/README.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/PNWC-Hardware-Testing-Scripts-Manjaro-Linux-Intel-CPU#bench_menupy-v10---menu-console) for the desktop shortcut.
 
+### Data Recovery Console
+
+```bash
+bash recovery/install_recovery_tools.sh      # once
+sudo python3 recovery/recovery_menu.py
+```
+
+Separate console for recovering data from customer drives: write-protects and images the drive, then recovers files from the image. See [`recovery/README.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/PNWC-Recovery-Console).
+
 ### Staged Bench Run (Unattended)
 
 ```bash
@@ -559,6 +568,10 @@ These hardware testing guides and scripts are provided for:
 ### py
 
 - [🖥️ PNWC Hardware Testing Scripts (Manjaro Linux - Intel CPU)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/PNWC-Hardware-Testing-Scripts-Manjaro-Linux-Intel-CPU)
+
+### recovery
+
+- [💾 PNWC Recovery Console](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/PNWC-Recovery-Console)
 
 * * *
 
