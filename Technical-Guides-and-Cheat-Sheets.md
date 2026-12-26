@@ -237,6 +237,7 @@ This directory contains comprehensive technical documentation, operational proce
 | [ArchLinux_CheatSheet.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Arch-Linux-Command-Cheat-Sheet-and-Reference) | Reviewed Arch-specific deep reference: pacman, AUR helpers (yay/paru/pamac), makepkg/PKGBUILD, kernel/module management, systemd, mirrors, security tooling setup | Cheat Sheet |
 | [blackarch.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/BlackArch-Linux-Reference) | BlackArch repository setup (strap.sh), keyring management, tool category installation, mirror configuration, and system maintenance | Guide |
 | [virtualmachines.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cybersecurity-Virtual-Machines-and-Lab-Environments) | Virtual machine setup and management guide | Guide |
+| [vulnerable-lab-targets.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Deliberately-Vulnerable-Systems-and-Practice-Ranges-Turnkey-DIY-and-Logging) | Deliberately vulnerable systems & practice ranges — turnkey (Vulhub, Ludus, GOAD) and DIY (DVWA, Juice Shop, Metasploitable), isolation and log collection | Guide |
 
 ### Physical Security
 | File | Description | Size/Type |
@@ -432,6 +433,7 @@ These are scoped coverage gaps, not nonexistent documents or promises of complet
 - [Curated Technical Documentation and Documentation-Authoring Resources](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Curated-Technical-Documentation-and-Documentation-Authoring-Resources)
 - [Cybersecurity Virtual Machines and Lab Environments](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cybersecurity-Virtual-Machines-and-Lab-Environments)
 - [Cypherpunk Symposium security-pentesting-toolkit: curated integration](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cypherpunk-Symposium-security-pentesting-toolkit-curated-integration)
+- [Deliberately Vulnerable Systems &amp; Practice Ranges — Turnkey, DIY &amp; Logging](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Deliberately-Vulnerable-Systems-and-Practice-Ranges-Turnkey-DIY-and-Logging)
 - [Device-First Firmware List](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Device-First-Firmware-List)
 - [DNS Hijacking, Secure DNS, DNSSEC, DoH, DoT &amp; Resolver Defense](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/DNS-Hijacking-Secure-DNS-DNSSEC-DoH-DoT-and-Resolver-Defense)
 - [ESP Terminator: Multi-Device Flasher &amp; Firmware Selection](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ESP-Terminator-Multi-Device-Flasher-and-Firmware-Selection)

@@ -97,7 +97,7 @@ The core computational layer of the lab.
 |----------|-------------|------------------|
 | **Hypervisors** | Guides for configuring bare-metal and hosted hypervisors. | Proxmox VE, ESXi, VMware Workstation, VirtualBox |
 | **Attack Boxes** | Setup scripts and configurations for offensive platforms. | Kali Linux, Parrot OS, BlackArch, CommandoVM |
-| **Target Machines** | Resources for deploying intentionally vulnerable endpoints. | Metasploitable, Windows AD Ranges, DVWA, Juice Shop |
+| **Target Machines** | Resources for deploying intentionally vulnerable endpoints. See [Deliberately vulnerable systems & practice ranges](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Deliberately-Vulnerable-Systems-and-Practice-Ranges-Turnkey-DIY-and-Logging). | Metasploitable, Windows AD Ranges, DVWA, Juice Shop |
 
 ### 📡 Hardware & RF
 Physical tools, edge devices, and radio frequency hardware.

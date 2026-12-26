@@ -22,6 +22,7 @@ Assumes working knowledge and hands-on practice.
 
 | Guide | Roles |
 |---|---|
+| [Deliberately Vulnerable Systems & Practice Ranges — Turnkey, DIY & Logging](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Deliberately-Vulnerable-Systems-and-Practice-Ranges-Turnkey-DIY-and-Logging) | Penetration Testing & Assessment, Blue Team & Incident Response, IT Operations & Homelab |
 | [SOP: Mobile Platform Penetration Testing](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SOP-Mobile-Platform-Penetration-Testing) | Penetration Testing & Assessment |
 | [GitHub Security Playbooks & DevSecOps Resources](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/GitHub-Security-Playbooks-and-DevSecOps-Resources) | Blue Team & Incident Response, Red Team, Purple Team |
 | [HackRF RF Audit: Engagement Run Sheet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HackRF-RF-Audit-Engagement-Run-Sheet) | Hardware, RF & Field Devices, Penetration Testing & Assessment |

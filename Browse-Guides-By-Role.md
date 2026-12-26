@@ -20,6 +20,7 @@ Detection, monitoring, hardening, investigation and recovery.
 | [Identity Incident Response](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Identity-Incident-Response) | Verified: Source |
 | [Docker Operations, Diagnostics and Hardening Cheat Sheet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Docker-Operations-Diagnostics-and-Hardening-Cheat-Sheet) | Verified: Source |
 | [Localhost, 127.0.0.1 & 0.0.0.0 — Loopback vs. the Unspecified Address](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Localhost-127-0-0-1-and-0-0-0-0-Loopback-vs-the-Unspecified-Address) | Beginner · Verified: Source |
+| [Deliberately Vulnerable Systems & Practice Ranges — Turnkey, DIY & Logging](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Deliberately-Vulnerable-Systems-and-Practice-Ranges-Turnkey-DIY-and-Logging) | Intermediate · Verified: Source |
 | [Identity & DNS Recovery](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Identity-and-DNS-Recovery) | Verified: Source |
 | [Incident Response Playbook (Enhanced)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Incident-Response-Playbook-Enhanced) | Advanced |
 | [Incident Response Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Incident-Response-Playbook) | Beginner |
@@ -61,6 +62,7 @@ Scoped assessments, web and mobile testing, checklists and reporting.
 | [Mobile Security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Mobile) | Section index: `Mobile/` |
 | [Tradecraft](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tradecraft) | Section index: `Tradecraft/` |
 | [Web Application Security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Web-App-Security) | Section index: `WebAppSecurity/` |
+| [Deliberately Vulnerable Systems & Practice Ranges — Turnkey, DIY & Logging](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Deliberately-Vulnerable-Systems-and-Practice-Ranges-Turnkey-DIY-and-Logging) | Intermediate · Verified: Source |
 | [SOP: Mobile Platform Penetration Testing](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SOP-Mobile-Platform-Penetration-Testing) | Intermediate |
 | [Client Assessment Findings: DefectDojo and Retesting Workflow](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Client-Assessment-Findings-DefectDojo-and-Retesting-Workflow) | `PlayBooks/` |
 | [PNWC Staged Security Assessment: Integration Blueprint](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/PNWC-Staged-Security-Assessment-Integration-Blueprint) | `PlayBooks/` |
@@ -148,6 +150,7 @@ Workstations, servers, hardware testing and lab infrastructure.
 | [Hardware Testing & Benchmarking](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hardware-Testing) | Section index: `HardwareTesting/` |
 | [Cybersecurity Homelab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Homelab) | Section index: `Homelab/` |
 | [Identity Incident Response](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Identity-Incident-Response) | Verified: Source |
+| [Deliberately Vulnerable Systems & Practice Ranges — Turnkey, DIY & Logging](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Deliberately-Vulnerable-Systems-and-Practice-Ranges-Turnkey-DIY-and-Logging) | Intermediate · Verified: Source |
 
 ## Development & Automation
 

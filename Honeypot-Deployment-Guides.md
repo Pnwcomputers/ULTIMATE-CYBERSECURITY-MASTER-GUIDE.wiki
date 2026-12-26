@@ -243,6 +243,7 @@ Contributions from blue teamers and deception-technology practitioners are welco
 - [📊 SIEM Deployment Guides](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SIEM-Deployment-Guides)
 - [📥 Log Aggregation primer](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Log-Aggregation-and-Visibility-Guide)
 - [🚷 Unauthorized Access Investigation playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Unauthorized-Access-Investigation-Playbook)
+- [🎯 Deliberately vulnerable systems & practice ranges](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Deliberately-Vulnerable-Systems-and-Practice-Ranges-Turnkey-DIY-and-Logging) — the *target* counterpart to these decoys
 - [🏠 Main Repository](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home)
 
 ---
