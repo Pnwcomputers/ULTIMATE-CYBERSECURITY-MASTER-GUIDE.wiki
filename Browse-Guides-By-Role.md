@@ -19,6 +19,7 @@ Detection, monitoring, hardening, investigation and recovery.
 | [Reverse Engineering](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Reverse-Engineering) | Section index: `ReverseEngineering/` |
 | [Identity Incident Response](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Identity-Incident-Response) | Verified: Source |
 | [Docker Operations, Diagnostics and Hardening Cheat Sheet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Docker-Operations-Diagnostics-and-Hardening-Cheat-Sheet) | Verified: Source |
+| [Localhost, 127.0.0.1 & 0.0.0.0 — Loopback vs. the Unspecified Address](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Localhost-127-0-0-1-and-0-0-0-0-Loopback-vs-the-Unspecified-Address) | Beginner · Verified: Source |
 | [Identity & DNS Recovery](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Identity-and-DNS-Recovery) | Verified: Source |
 | [Incident Response Playbook (Enhanced)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Incident-Response-Playbook-Enhanced) | Advanced |
 | [Incident Response Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Incident-Response-Playbook) | Beginner |
@@ -105,6 +106,7 @@ Device command references, architecture, cabling and troubleshooting.
 | [Network Architecture & Configuration Handbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Architecture-and-Configuration-Handbook) | Section index: `Documentation/Network-Architecture/` |
 | [Network Device CLI Reference & Cheat Sheets](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Device-CLI-Reference-and-Cheat-Sheets) | Section index: `Documentation/Network-CLI/` |
 | [Networking & Network Engineering](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Networking) | Section index: `Networking/` |
+| [Localhost, 127.0.0.1 & 0.0.0.0 — Loopback vs. the Unspecified Address](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Localhost-127-0-0-1-and-0-0-0-0-Loopback-vs-the-Unspecified-Address) | Beginner · Verified: Source |
 | [Corporate & Enterprise Networks — Architecture & Configuration Profiles](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Corporate-and-Enterprise-Networks-Architecture-and-Configuration-Profiles) | Verified: Source |
 | [Large Networks — Architecture & Configuration Profiles](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Large-Networks-Architecture-and-Configuration-Profiles) | Verified: Source |
 | [Medium Networks — Architecture & Configuration Profiles](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Medium-Networks-Architecture-and-Configuration-Profiles) | Verified: Source |

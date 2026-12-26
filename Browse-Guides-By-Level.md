@@ -10,6 +10,7 @@ Usable without prior background in the topic.
 
 | Guide | Roles |
 |---|---|
+| [Localhost, 127.0.0.1 & 0.0.0.0 — Loopback vs. the Unspecified Address](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Localhost-127-0-0-1-and-0-0-0-0-Loopback-vs-the-Unspecified-Address) | Network Engineering, Blue Team & Incident Response |
 | [Incident Response Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Incident-Response-Playbook) | Blue Team & Incident Response |
 | [Purple Team Playbook (Simple)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Purple-Team-Playbook-Simple) | Purple Team |
 | [SOP: Phishing Email Analysis](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SOP-Phishing-Email-Analysis) | Blue Team & Incident Response |
