@@ -14,7 +14,7 @@ Welcome to the official wiki of the **Ultimate Cybersecurity Master Guide** by P
 
 ## Introduction
 
-This wiki turns the repository into a browsable reference: **681 guides** across **37 topics**, each on its own page. Pages are rebuilt automatically from the `main` branch after a successful publish. The complete file catalog also links to repository records, downloads, scripts, and configuration files.
+This wiki turns the repository into a browsable reference: **688 guides** across **38 topics**, each on its own page. Pages are rebuilt automatically from the `main` branch after a successful publish. The complete file catalog also links to repository records, downloads, scripts, and configuration files.
 
 ---
 
@@ -103,9 +103,10 @@ This wiki turns the repository into a browsable reference: **681 guides** across
 | [Cabling](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cabling) | 7 |
 | [CAD](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CAD) | 11 |
 | [Hardening](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hardening) | 11 |
+| [Guide Metadata &amp; Filters](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Guide-Metadata-and-Filters) | 6 |
 | [Networking](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Networking) | 1 |
 | [Programming](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Programming) | 35 |
-| [Repo Reports](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Repo-Reports) | 6 |
+| [Repo Reports](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Repo-Reports) | 7 |
 
 ---
 

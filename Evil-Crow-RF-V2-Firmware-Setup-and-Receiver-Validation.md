@@ -92,7 +92,7 @@ flowchart LR
 | [SDR Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Software-Defined-Radio) | Radio/platform selection |
 | [Sub-GHz](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SubGhz-RF-Exploration-and-Protocol-Engineering-Guide) | Narrowband protocols and radio-module boundaries |
 | [Bruce](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bruce-Firmware-A-Multi-Radio-Offensive-Platform-for-ESP32-Hardware) | Separate ESP32 toolkit with external CC1101/NRF modules |
-| [HackRF Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HACKRF-RF-SPECTRUM-and-WIRELESS-SECURITY-AUDIT-PLAYBOOK-Play-Books) | Independent spectrum/IQ evidence and RF bench validation |
+| [HackRF Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HackRF-RF-Audit-Engagement-Run-Sheet) | Independent spectrum/IQ evidence and RF bench validation |
 | [Firmware Catalog](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ESP32-and-Related-Security-Firmware-Master-Catalog) | Primary projects, activity notes and install routes |
 
 ## Review Scope

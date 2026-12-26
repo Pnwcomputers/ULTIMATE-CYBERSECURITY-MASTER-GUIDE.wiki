@@ -537,7 +537,7 @@ Use the [NOAA station listing](https://www.weather.gov/nwr/station_listing), rel
 | [SDR index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Software-Defined-Radio) | Section navigation and hardware ecosystem |
 | [SDR fundamentals](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Software-Defined-Radio-SDR) | IQ, demodulation, antennas, and receiver theory |
 | [HackRF guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HACKRF-RF-SPECTRUM-and-WIRELESS-SECURITY-AUDIT-PLAYBOOK) | Survey, capture, interference analysis, and reporting |
-| [HackRF Audit Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HACKRF-RF-SPECTRUM-and-WIRELESS-SECURITY-AUDIT-PLAYBOOK-Play-Books) | End-to-end engagement procedure |
+| [HackRF Audit Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HackRF-RF-Audit-Engagement-Run-Sheet) | End-to-end engagement procedure |
 | [Sub-GHz guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SubGhz-RF-Exploration-and-Protocol-Engineering-Guide) | Device captures and proprietary protocol investigation |
 | [RFID guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/RFID-and-NFC-Access-Control-Exploration-and-Card-Engineering-Guide) | LF/HF reader and tag workflows |
 | [Advanced SDR guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SDR-Hacking-Advanced-Reversing-and-Exploiting-Wireless-Communications) | Deeper waveform and protocol research in an authorized lab |

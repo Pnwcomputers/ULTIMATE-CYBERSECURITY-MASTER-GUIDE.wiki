@@ -360,7 +360,7 @@ Installer checks and unresolved link limitations are recorded in the
 | [Wardriving Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wardriving) | Field workflow, Biscuit, Scout Lite, GPS & privacy |
 | [USB HID Lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/USB-Rubber-Ducky-Script-Compilation-Guide) | Safe HID demonstration & script compatibility boundaries |
 | [SDR Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Software-Defined-Radio) | SDR/RF learning paths & radio-specific guides |
-| [HackRF Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HACKRF-RF-SPECTRUM-and-WIRELESS-SECURITY-AUDIT-PLAYBOOK-Play-Books) | RF survey planning, IQ evidence & bench validation |
+| [HackRF Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HACKRF-RF-SPECTRUM-and-WIRELESS-SECURITY-AUDIT-PLAYBOOK) | RF survey planning, IQ evidence & bench validation |
 | [RFID](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/RFID-and-NFC-Access-Control-Exploration-and-Card-Engineering-Guide) | Dedicated RFID/NFC workflow |
 | [ESP32-S3 Honeypots](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ESP32-S3-Honeypots-ShadowSentry-S3-and-HoneyMire) | Existing defensive sensor/decoy lab; separate from offensive firmware |
 

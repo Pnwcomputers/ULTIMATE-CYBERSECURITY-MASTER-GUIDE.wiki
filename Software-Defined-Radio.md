@@ -62,7 +62,7 @@ Move from an RF question to a documented result: identify the relevant band and 
 - Selecting a receiver, protocol sniffer, RFID reader, or analysis tool.
 - Looking up frequency ranges, exact channel centers, and regional differences.
 - Investigating interference or analyzing devices within an authorized assessment.
-- Planning an end-to-end engagement with the [HackRF Audit Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HACKRF-RF-SPECTRUM-and-WIRELESS-SECURITY-AUDIT-PLAYBOOK-Play-Books).
+- Planning an end-to-end engagement with the [HackRF Audit Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HackRF-RF-Audit-Engagement-Run-Sheet).
 
 > **Operating scope:** Start with public broadcasts, provided recordings, or devices within your authorized scope. Transmissions, private communications, and credential interactions require additional checks. See [Safe Workflows](#safe-workflows) and [Security and Legal Boundaries](#security-and-legal-boundaries).
 
@@ -98,7 +98,7 @@ Move from an RF question to a documented result: identify the relevant band and 
 | **[Target Frequencies & Protocols MASTER LIST](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Target-Frequencies-and-Protocols-MASTER-LIST)** | 🟢 Reference / All Levels | Regional bands, exact channel tables, signal characteristics, hardware limits, decoder selection, and survey documentation. |
 | **[NanoVNA Field Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/NanoVNA-Vector-Network-Analysis-Antennas-Feedlines-and-RF-Measurement)** | 🟢 Foundational → 🟡 Practical / Bench | Twelve chapters on H/H4 setup, calibration, antenna testing and tuning, cable/filter measurements, worked examples, and sweep comparison tools. |
 
-> **Companion playbook:** [HackRFAuditPlayBook.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HACKRF-RF-SPECTRUM-and-WIRELESS-SECURITY-AUDIT-PLAYBOOK-Play-Books) provides the engagement procedure in the PlayBooks section. Related HackRF material also exists in [hackrf.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HACKRF-RF-SPECTRUM-and-WIRELESS-SECURITY-AUDIT-PLAYBOOK); contributors should keep shared procedures and references consistent.
+> **Companion playbook:** [HackRFAuditPlayBook.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HackRF-RF-Audit-Engagement-Run-Sheet) is the engagement run sheet. [hackrf.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HACKRF-RF-SPECTRUM-and-WIRELESS-SECURITY-AUDIT-PLAYBOOK) is the canonical procedure; make technical changes there.
 
 ## Choose A Starting Point
 
@@ -107,7 +107,7 @@ Move from an RF question to a documented result: identify the relevant band and 
 | Check or tune an antenna, cable, or filter | [NanoVNA Field Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/NanoVNA-Vector-Network-Analysis-Antennas-Feedlines-and-RF-Measurement) | [Calibration](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/nanovna-03-Calibration-and-Reference-Planes), then [antenna testing](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/nanovna-04-Antenna-Testing-and-Diagnostics). |
 | Learn SDR from the beginning | [sdr.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Software-Defined-Radio-SDR) | A known broadcast receive-chain check. |
 | Identify a frequency or choose a decoder | [Master list](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Target-Frequencies-and-Protocols-MASTER-LIST) | The relevant protocol guide and exact device documentation. |
-| Survey a site or investigate interference | [hackrf.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HACKRF-RF-SPECTRUM-and-WIRELESS-SECURITY-AUDIT-PLAYBOOK) | [HackRF Audit Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HACKRF-RF-SPECTRUM-and-WIRELESS-SECURITY-AUDIT-PLAYBOOK-Play-Books). |
+| Survey a site or investigate interference | [hackrf.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HACKRF-RF-SPECTRUM-and-WIRELESS-SECURITY-AUDIT-PLAYBOOK) | [HackRF Audit Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HackRF-RF-Audit-Engagement-Run-Sheet). |
 | Analyze an owned remote or wireless sensor | [subghz.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SubGhz-RF-Exploration-and-Protocol-Engineering-Guide) | IQ/pulse analysis and supported device decoders. |
 | Identify an authorized card or tag | [rfid.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/RFID-and-NFC-Access-Control-Exploration-and-Card-Engineering-Guide) | A reader and antenna appropriate to that frequency and protocol. |
 | Research an unfamiliar waveform or implementation | [sdr_hacking.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SDR-Hacking-Advanced-Reversing-and-Exploiting-Wireless-Communications) | Controlled experiments and reproducible evidence. |
@@ -211,7 +211,7 @@ Record the sample rate, center frequency, signed/unsigned representation, bit de
 | **[RollJam research](https://samy.pl/rolljam/)** | Case study in weaknesses affecting some rolling-code implementations | Not a universal rolling-code bypass or a routine field-test procedure. |
 | **[FCC jammer guidance](https://www.fcc.gov/enforcement/areas/jammers)** | Regulatory reference on prohibited jammer use | This is guidance, not a software tool or an assessment workflow. |
 
-Use the host-tool documentation and the [controlled bench procedure](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HACKRF-RF-SPECTRUM-and-WIRELESS-SECURITY-AUDIT-PLAYBOOK-Play-Books) to distinguish firmware components from the commands used for capture and testing.
+Use the host-tool documentation and the [controlled bench procedure](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HACKRF-RF-SPECTRUM-and-WIRELESS-SECURITY-AUDIT-PLAYBOOK#section-8-controlled-bench-security-tests) to distinguish firmware components from the commands used for capture and testing.
 
 <a id="4-nfc-and-rfid-analysis"></a>
 ### 4. NFC & RFID Analysis
@@ -399,7 +399,7 @@ Contributions should be reproducible, properly sourced, and suitable for educati
 | [Main repository](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) | Top-level navigation. |
 | [START HERE](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Start-Here-Your-Complete-Cybersecurity-Guide-Collection) | General learning and navigation guidance. |
 | [Cybersecurity Master Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-Ultimate-Cybersecurity-Master-Guide) | Broader security reference. |
-| [HackRF Audit Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HACKRF-RF-SPECTRUM-and-WIRELESS-SECURITY-AUDIT-PLAYBOOK-Play-Books) | Field/bench engagement procedure. |
+| [HackRF Audit Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HackRF-RF-Audit-Engagement-Run-Sheet) | Field/bench engagement procedure. |
 | [Network Audit Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/WIRELESS-and-NETWORK-SECURITY-AUDIT-PLAYBOOK) | Network assessment context. |
 | [Hardware Hacking](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hardware-Hacking) | Embedded systems, interfaces, and hardware investigation. |
 | [Space Security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Space-Security) | Satellite and navigation-security context. |

@@ -105,7 +105,7 @@ These playbooks serve as:
 |----------|-------------|------------|
 | **[PNWC Cyberdeck Public Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/PNWC-Cyberdeck)** | Portable hardware and seven-stage authorized network review workflow; no private app published | Reference |
 | **[NetworkAuditPlayBook.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/WIRELESS-and-NETWORK-SECURITY-AUDIT-PLAYBOOK)** | Comprehensive network security audit and penetration testing playbook | Intermediate |
-| **[HackRFAuditPlayBook.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HACKRF-RF-SPECTRUM-and-WIRELESS-SECURITY-AUDIT-PLAYBOOK-Play-Books)** | RF survey engagement, evidence collection, and controlled bench validation; pair with the [SDR index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Software-Defined-Radio) | Intermediate |
+| **[HackRFAuditPlayBook.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HackRF-RF-Audit-Engagement-Run-Sheet)** | RF survey engagement run sheet: scope, phases, evidence and deliverables; full procedures are in the [HackRF guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HACKRF-RF-SPECTRUM-and-WIRELESS-SECURITY-AUDIT-PLAYBOOK) | Intermediate |
 | **[../Mobile/mobile_pentest_sop.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SOP-Mobile-Platform-Penetration-Testing)** | Full engagement SOP for pentesting with Kali NetHunter on OnePlus 6: pre-engagement, passive/active recon, Evil AP, HID, BadUSB, Metasploit, evidence handling, reporting | Intermediate |
 
 ### Development & Operations Security
@@ -997,7 +997,7 @@ This folder includes playbooks, workflows, and templates. Use the table of conte
 - [Cybersecurity Operational Playbooks](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cybersecurity-Operational-Playbooks)
 - [Ethical CTF, research and professional assessment training pathways](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Ethical-CTF-research-and-professional-assessment-training-pathways)
 - [GitHub Security Playbooks &amp; DevSecOps Resources](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/GitHub-Security-Playbooks-and-DevSecOps-Resources)
-- [HACKRF RF SPECTRUM &amp; WIRELESS SECURITY AUDIT PLAYBOOK](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HACKRF-RF-SPECTRUM-and-WIRELESS-SECURITY-AUDIT-PLAYBOOK-Play-Books)
+- [HackRF RF Audit: Engagement Run Sheet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HackRF-RF-Audit-Engagement-Run-Sheet)
 - [Incident Response Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Incident-Response-Playbook)
 - [Incident Response Playbook (Enhanced)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Incident-Response-Playbook-Enhanced)
 - [PNWC Staged Security Assessment: Integration Blueprint](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/PNWC-Staged-Security-Assessment-Integration-Blueprint)

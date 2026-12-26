@@ -30,7 +30,7 @@ guide to establish a receiver baseline before any separately authorized transmit
 | [Evil Crow RF V2](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Evil-Crow-RF-V2-Firmware-Setup-and-Receiver-Validation) | Dual CC1101 plus NRF24L01 protocol tool; default and custom firmware need independent build/asset checks. |
 | [Bruce](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bruce-Firmware-A-Multi-Radio-Offensive-Platform-for-ESP32-Hardware) | External CC1101/NRF module workflow; verify board wiring and actual module. |
 | [ESP32 Bit Pirate](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ESP32-Bit-Pirate-Protocol-Bench-Setup) | Multi-protocol S3 bench platform; RF modes require documented external hardware. |
-| [HackRF / Mayhem](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HACKRF-RF-SPECTRUM-and-WIRELESS-SECURITY-AUDIT-PLAYBOOK-Play-Books) | Separate half-duplex SDR/IQ ecosystem, not an ESP32 image or CC1101 replacement. |
+| [HackRF / Mayhem](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HACKRF-RF-SPECTRUM-and-WIRELESS-SECURITY-AUDIT-PLAYBOOK#section-9-portapack--mayhem-field-workflow) | Separate half-duplex SDR/IQ ecosystem, not an ESP32 image or CC1101 replacement. |
 
 ## 🎯 Purpose
 
