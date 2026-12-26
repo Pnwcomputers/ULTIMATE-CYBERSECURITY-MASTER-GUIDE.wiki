@@ -400,6 +400,17 @@ These are editable SVG reference diagrams embedded within the relevant chapter. 
 | [Orchestrator Logical Interval & Publish Gate](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/data-orchestrator-interval-dependency-publish-gates.svg) | [Data Workflow Orchestration](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Workflow-Orchestration) | DAG dependencies, source versions, ready/blocked states and consumer acceptance |
 | [API Ingestion Cursor, Retry & Reconciliation](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/api-file-ingest-cursor-retry-reconciliation.svg) | [API & File Ingestion](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/API-and-File-Ingestion) | Authenticated source contract, cursor semantics, rate-limit handling and exact batch evidence |
 
+## Agent Loop, Graph & Self-Improvement Visuals
+
+Original conceptual figures; source links and evidence limits appear in the guide captions.
+
+| Visual | Embedded Guide | Concepts |
+|---|---|---|
+| [Agent loop anatomy & contract](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/ai-agent-loop-anatomy-and-contract.svg) | [Agent Loops, Graphs & Self-Improving Systems](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Agent-Loops-Graphs-and-Self-Improving-Systems#1-what-a-loop-is) | Trigger, context, action, verification, stop check, escalation and the six-part loop contract |
+| [Four loop types](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/ai-loop-types-trigger-and-stop.svg) | [Agent Loops, Graphs & Self-Improving Systems](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Agent-Loops-Graphs-and-Self-Improving-Systems#3-the-four-loop-types) | Turn-based, goal-based, time-based and proactive loops by trigger and stop condition |
+| [Loop to graph](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/ai-loop-to-graph-correction-and-learning-edges.svg) | [Agent Loops, Graphs & Self-Improving Systems](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Agent-Loops-Graphs-and-Self-Improving-Systems#5-when-a-loop-becomes-a-graph) | Fan-out workers, independent verification, correction edge, learning edge and human gate |
+| [Self-improving lesson layers](https://raw.githubusercontent.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/main/assets/diagrams/ai-self-improving-lesson-layers.svg) | [Agent Loops, Graphs & Self-Improving Systems](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Agent-Loops-Graphs-and-Self-Improving-Systems#6-self-improving-systems) | Where a lesson belongs: project memory, skill, hook, test or evaluation fixture, with reviewed changes |
+
 ## Wireless Frames, BLE Sniffing, AD, Android, Social OSINT & CM5 Recovery
 
 | Image | Embedded Guide | Source-Checked Content |

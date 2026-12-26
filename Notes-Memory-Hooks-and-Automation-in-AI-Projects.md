@@ -328,6 +328,7 @@ For a complete, measurable phase plan, see [Milestones & Acceptance Criteria](ht
 | Guide | Why It Matters |
 |---|---|
 | [Milestones & Acceptance Criteria](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Project-Milestones-Acceptance-Criteria-and-Evidence-Driven-Progress) | Define verifiable stage transitions, gates and checkpoints |
+| [Agent Loops, Graphs & Self-Improving Systems](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Agent-Loops-Graphs-and-Self-Improving-Systems) | Turn hooks, schedules and skills into bounded loops with stop conditions |
 | [Project & Agent Workflows](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Project-and-Agent-Workflows-Goals-Milestones-Lanes-and-Resuming-Work) | Coordinate agents, owners, handoffs and evidence |
 | [Practical AI Usage](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Practical-AI-Usage-and-Interaction-Guide) | Compose bounded instructions and prompts |
 | [Verification & AI Audits](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Fact-Checking-Independent-Verification-and-AI-Agent-Audits) | Challenge unsupported claims and validate tool actions |
