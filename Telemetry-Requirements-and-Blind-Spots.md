@@ -76,6 +76,8 @@ The "sensor offline" and "missing field" rows match the test table in [Detection
 - [README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Detection-Engineering) - Detection Engineering index
 - [../Endpoint-Visibility/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Endpoint-Visibility-Edr-Telemetry) - host telemetry sources
 - [../IDS%26IPS/suricata+zeek.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Intrusion-Detection-and-Intrusion-Prevention-with-Suricata-and-Zeek) - Suricata and Zeek deployment
+- [Persistence Checklist](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Persistence)
+- [Evasion Engineering — Defensive Analysis](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Evasion-Engineering-Defensive-Analysis)
 
 ---
 

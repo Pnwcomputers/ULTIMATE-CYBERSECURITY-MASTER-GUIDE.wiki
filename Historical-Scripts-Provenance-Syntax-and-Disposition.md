@@ -80,6 +80,10 @@ The manifest is maintained at [archive_manifest.json](https://github.com/Pnwcomp
 4. Record interpreter/runtime versions, no-network defaults, rollback and review date in a scoped PR. Keep the original archive untouched unless there is a documented preservation reason to change it.
 5. Add the new maintained path to the appropriate canonical index only after CI and human review.
 
+## See Also
+
+- [Script & Program Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Script-and-Program-Index)
+
 ---
 
 [Archive Overview](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Historical-Script-Collection) · [Scripts Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Scripts) · [Verification Protocol](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Repo-Reports/maintenance/REPOSITORY-VERIFICATION-PROTOCOL.md)

@@ -29,6 +29,10 @@ After integration, the same checks covered 539 Markdown pages, 7,236 contextual 
 
 Keep text-only checklists and templates text-only when a diagram would merely restate the fields. Prioritize diagrams when they expose a missing step or distinguish cases that a reader might otherwise confuse.
 
+## See Also
+
+- [Visual Reference Notes and Original Captions](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Visual-Reference-Notes-and-Original-Captions)
+
 * * *
 
 📄 **Source:** [`Documentation/guide-navigation-and-visual-expansion.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Documentation/guide-navigation-and-visual-expansion.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/Documentation/guide-navigation-and-visual-expansion.md) | ⬅️ [Back to Technical Guides &amp; Cheat Sheets](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Technical-Guides-and-Cheat-Sheets)

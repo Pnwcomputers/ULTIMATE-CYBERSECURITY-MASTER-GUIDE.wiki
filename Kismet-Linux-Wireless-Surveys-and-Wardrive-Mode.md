@@ -123,6 +123,8 @@ For fixed-channel Kismet wireless IDS use, including **DEAUTHFLOOD**, **BCASTDIS
 
 [Field workflow](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wardriving-Field-Procedure-and-Acceptance-Checklist) · [Data handling](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wardriving-Data-Handling-Privacy-Exports-and-WiGLE) · [SDR](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Software-Defined-Radio) · [Network Audit Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/WIRELESS-and-NETWORK-SECURITY-AUDIT-PLAYBOOK)
 
+- [Unified Network Visibility: Wazuh, Snort 3, nzyme, NetAlertX, Kismet & Wireshark](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Unified-Network-Visibility-Wazuh-Snort-3-nzyme-NetAlertX-Kismet-and-Wireshark)
+
 ---
 
 [Back to Wardriving](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wardriving) | [Master Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) | [Legal Notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice)

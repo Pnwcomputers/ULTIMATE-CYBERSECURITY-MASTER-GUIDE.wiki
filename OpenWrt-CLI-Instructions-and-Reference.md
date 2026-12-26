@@ -77,6 +77,14 @@ Replace PACKAGE with an approved package name. Do not bulk-upgrade packages as a
 
 Documentation checked 2026-12-11; some wiki pages blocked direct retrieval, so upstream source and release announcement were used where possible. Commands have not been executed against a router.
 
+## See Also
+
+- [RouterSploit: Embedded Device Security & Controlled Router Assessments](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/RouterSploit-Embedded-Device-Security-and-Controlled-Router-Assessments)
+- [MikroTik RouterOS v7 CLI Instructions & Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/MikroTik-RouterOS-v7-CLI-Instructions-and-Reference)
+- [Linux Networking — iproute2, nftables and Namespaces](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Linux-Networking-iproute2-nftables-and-Namespaces)
+- [OPNsense — CLI, PF and API Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OPNsense-CLI-PF-and-API-Reference)
+- [Network Device CLI — Cross-Vendor Field Cheat Sheet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Device-CLI-Cross-Vendor-Field-Cheat-Sheet)
+
 * * *
 
 📄 **Source:** [`Documentation/Network-CLI/openwrt.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Documentation/Network-CLI/openwrt.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/Documentation/Network-CLI/openwrt.md) | ⬅️ [Back to Technical Guides &amp; Cheat Sheets](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Technical-Guides-and-Cheat-Sheets)

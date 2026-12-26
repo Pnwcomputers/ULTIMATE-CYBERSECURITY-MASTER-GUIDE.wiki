@@ -79,6 +79,10 @@ Codex and Claude Code document subagent features; exact configuration and availa
 
 [Existing agent orchestration](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Multi-Agent-Orchestration-Delegation-and-Conflict-Resolution) · [Project lanes](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Project-and-Agent-Workflows-Goals-Milestones-Lanes-and-Resuming-Work) · [MCP permissions](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/MCP-Tool-Integration-and-Secure-Agent-Permissions) · [Threat modeling](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Agent-Threat-Modeling-Guardrails-and-Defense-in-Depth) · [Project playbooks](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Applied-Engineering-Playbooks-Security-IT-Automation-Firmware-and-Repositories)
 
+## See Also
+
+- [Agent Loops, Graphs & Self-Improving Systems](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Agent-Loops-Graphs-and-Self-Improving-Systems)
+
 * * *
 
 📄 **Source:** [`Programming/Handbook/multi-agent-development.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Programming/Handbook/multi-agent-development.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/Programming/Handbook/multi-agent-development.md) | ⬅️ [Back to Programming](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Programming)

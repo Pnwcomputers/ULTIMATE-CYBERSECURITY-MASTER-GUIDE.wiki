@@ -237,6 +237,7 @@ The lab runs the redirect, state, PKCE, code reuse, six ID token and refresh rot
 - [README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Web-App-Security) - Web Application Security index
 - [labs/secure-api/impl/fixed_api.py](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/WebAppSecurity/labs/secure-api/impl/fixed_api.py) - `oauth_login`, `oauth_callback`, `validate_id_token`
 - [labs/secure-api/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Secure-API-Lab-Vulnerable-vs-Fixed) - Lab cases and CI evidence
+- [Zero Trust Architecture](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Zero-Trust-Architecture)
 
 ---
 [⬅️ Web Application Security index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Web-App-Security) | [Master Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) | [🎯 Role Navigation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Start-Here-Your-Complete-Cybersecurity-Guide-Collection) | [Legal Notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice)

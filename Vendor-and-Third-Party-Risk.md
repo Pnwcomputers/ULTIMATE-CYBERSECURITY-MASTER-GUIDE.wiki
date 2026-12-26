@@ -75,6 +75,8 @@ For each vendor record: owner, data shared, access type (none / user / admin / n
 - [Small-Business Security Program](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Small-Business-Security-Program)
 - [Compliance Frameworks](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Security-Control-Frameworks)
 - [Identity Lifecycle & Privileged Access](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Identity-Lifecycle-and-Privileged-Access)
+- [CMMC (Cybersecurity Maturity Model Certification)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/CMMC-Cybersecurity-Maturity-Model-Certification)
+- [HIPAA Security Rule: Current Requirements & The Proposed Update](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HIPAA-Security-Rule-Current-Requirements-and-The-Proposed-Update)
 
 ## Sources
 

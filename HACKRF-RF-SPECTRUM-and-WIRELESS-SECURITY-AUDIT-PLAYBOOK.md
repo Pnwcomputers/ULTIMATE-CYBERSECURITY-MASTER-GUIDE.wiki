@@ -1038,6 +1038,7 @@ Retest result:
 - [../SDR/subghz.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SubGhz-RF-Exploration-and-Protocol-Engineering-Guide) — Sub-GHz lab manual: capture workflows, protocol matrix, logging template.
 - [../SDR/sdr_hacking.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SDR-Hacking-Advanced-Reversing-and-Exploiting-Wireless-Communications) — Advanced SDR hacking: SIGINT, protocol reversing, TEMPEST, EM side-channel.
 - [../SDR/rfid.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/RFID-and-NFC-Access-Control-Exploration-and-Card-Engineering-Guide) — LF/HF RFID/NFC lab manual.
+- [GreatFET One (with Add-On Boards)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/GreatFET-One-with-Add-On-Boards)
 
 ## SECTION 14: REPOSITORY CROSS-REFERENCE & CONSISTENCY REVIEW
 

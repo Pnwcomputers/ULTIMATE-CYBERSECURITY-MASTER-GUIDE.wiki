@@ -1129,6 +1129,8 @@ This consolidation preserves the requested two-script organization while resolvi
 - [UserLAnd overview](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Userland-Linux-On-Android) - General subsection guide and navigation.
 - [Mobile Security section](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Mobile) - Parent mobile-security resources.
 - [ULTIMATE CYBERSECURITY MASTER GUIDE](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) - Repository root.
+- [SOP: Mobile Platform Penetration Testing](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SOP-Mobile-Platform-Penetration-Testing)
+- [Wireless & Network Security Audit Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/WIRELESS-and-NETWORK-SECURITY-AUDIT-PLAYBOOK)
 
 * * *
 

@@ -55,6 +55,8 @@ _★ General reference, OWASP restructures individual test IDs periodically, so 
 - [README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Checklists) - Checklists section index
 - [../Mobile/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Mobile) - Mobile security section (Android/iOS pentesting, NetHunter platform)
 - [../Mobile/mobile_pentest_sop.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SOP-Mobile-Platform-Penetration-Testing) - Engagement-level SOP for mobile platform pentesting
+- [Mobile Verification Toolkit (MVT): Authorized Forensic Triage](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Mobile-Verification-Toolkit-MVT-Authorized-Forensic-Triage)
+- [Web Application Penetration Testing Methodology](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Web-Application-Penetration-Testing-Methodology)
 
 * * *
 

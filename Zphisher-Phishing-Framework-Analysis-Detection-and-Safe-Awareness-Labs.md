@@ -63,6 +63,11 @@ Document source message, timestamps, normalized URL/hostname, screenshots with s
 - [Incident Response](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Incident-Response) — containment & recovery
 - [Zphisher Upstream](https://github.com/htr-tech/zphisher) — source for **threat analysis**, not a deployment recommendation
 - [CISA Phishing Guidance](https://www.cisa.gov/secure-our-world/recognize-and-report-phishing)
+- [Initial Access Checklist](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Initial-Access)
+- [Seeker: Browser Geolocation Abuse, Privacy & Detection](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Seeker-Browser-Geolocation-Abuse-Privacy-and-Detection)
+- [Security Awareness & Phishing Simulation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Security-Awareness-and-Phishing-Simulation)
+- [Email Authentication & BEC Defense](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Email-Authentication-and-BEC-Defense)
+- [Deepfake & Voice-Clone Defense](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Deepfake-and-Voice-Clone-Defense)
 
 ---
 

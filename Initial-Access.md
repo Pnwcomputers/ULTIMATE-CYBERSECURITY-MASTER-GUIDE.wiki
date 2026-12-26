@@ -53,6 +53,8 @@ flowchart LR
 </div>
 ## Related Files
 - [README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Checklists) - Checklists section index
+- [Zphisher: Phishing Framework Analysis, Detection & Safe Awareness Labs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Zphisher-Phishing-Framework-Analysis-Detection-and-Safe-Awareness-Labs)
+- [THC Hydra: Authentication Security & Controlled Credential Auditing](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/THC-Hydra-Authentication-Security-and-Controlled-Credential-Auditing)
 
 * * *
 

@@ -88,6 +88,8 @@ Recent attacks on water, energy and other sectors have mostly used basic weaknes
 - [Wireshark Master Filters](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireshark-Master-Filter-List-Display-Capture-and-TShark) (includes Modbus filters)
 - [Vendor & Third-Party Risk](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Vendor-and-Third-Party-Risk), for integrator and vendor remote access
 - [Automotive & CAN Bus Security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Automotive-and-CAN-Bus-Security), another safety-critical embedded network without built-in authentication
+- [Medical Device Security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Medical-Device-Security)
+- [Specialized Industry Network Architectures](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Specialized-Industry-Network-Architectures)
 
 ## Sources
 

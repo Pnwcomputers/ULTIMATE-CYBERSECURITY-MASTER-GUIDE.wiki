@@ -76,6 +76,7 @@ These commands are documented in the [Programming Hub](https://github.com/Pnwcom
 ## Related Guides
 
 - [Program Lifecycle & Self-Cleanup](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Program-Lifecycle-Self-Cleanup-and-Disposable-Workflows)
+- [GitHub Security Playbooks & DevSecOps Resources](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/GitHub-Security-Playbooks-and-DevSecOps-Resources)
 
 - [Container security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Container-Security)
 - [Supply-chain assessment](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Software-Supply-Chain-Assessment-and-SBOM-Workflow)

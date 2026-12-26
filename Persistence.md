@@ -84,6 +84,8 @@ _Windows persistence techniques mapped to MITRE ATT&CK, covering registry, servi
 </div>
 ## Related Files
 - [README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Checklists) - Checklists section index
+- [Living Off the Land - LOLBins, LOLBAs, LOLScripts](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Living-Off-the-Land-LOLBins-LOLBAs-LOLScripts)
+- [Telemetry Requirements & Blind Spots](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Telemetry-Requirements-and-Blind-Spots)
 
 * * *
 

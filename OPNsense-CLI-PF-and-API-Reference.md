@@ -77,6 +77,10 @@ Lab: create a disabled test rule on an isolated VM through the GUI, confirm the 
 
 See [pfSense](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Netgate-pfSense-CE-and-Plus-CLI-Reference) for its distinct management workflow.
 
+## See Also
+
+- [OpenWrt CLI Instructions & Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenWrt-CLI-Instructions-and-Reference)
+
 * * *
 
 📄 **Source:** [`Documentation/Network-CLI/opnsense.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Documentation/Network-CLI/opnsense.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/Documentation/Network-CLI/opnsense.md) | ⬅️ [Back to Technical Guides &amp; Cheat Sheets](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Technical-Guides-and-Cheat-Sheets)

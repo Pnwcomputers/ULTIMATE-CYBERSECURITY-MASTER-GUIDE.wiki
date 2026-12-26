@@ -158,6 +158,8 @@ Get-InboxRule -Mailbox user@example.com |
 - [M365 SCuBA Assessment](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Microsoft-365-and-Entra-Configuration-Assessment-with-CISA-ScubaGear)
 - [Cloud Identity](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cloud-Identity-Security)
 - [Microsoft Exchange checklist](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Microsoft-Exchange), historical on-premises Exchange attack paths for defensive review
+- [Zphisher: Phishing Framework Analysis, Detection & Safe Awareness Labs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Zphisher-Phishing-Framework-Analysis-Detection-and-Safe-Awareness-Labs)
+- [Deepfake & Voice-Clone Defense](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Deepfake-and-Voice-Clone-Defense)
 
 ## Sources
 

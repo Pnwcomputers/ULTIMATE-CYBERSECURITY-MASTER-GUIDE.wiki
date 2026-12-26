@@ -77,6 +77,8 @@ Most small businesses already own the building blocks through Microsoft 365 or G
 - [Cloud Identity](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cloud-Identity-Security)
 - [Token Theft & Session Revocation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Token-Theft-and-Session-Revocation)
 - [Unified Network Visibility Architecture](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Unified-Network-Visibility-Wazuh-Snort-3-nzyme-NetAlertX-Kismet-and-Wireshark)
+- [OAuth 2.0 & OpenID Connect Implementation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OAuth-2-0-and-OpenID-Connect-Implementation)
+- [Hardware Security Keys, FIDO2, Passkeys, and Certification Levels](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hardware-Security-Keys-FIDO2-Passkeys-and-Certification-Levels)
 
 ## Sources
 

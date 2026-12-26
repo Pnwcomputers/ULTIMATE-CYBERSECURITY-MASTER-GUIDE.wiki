@@ -140,6 +140,7 @@ Selected multi-protocol devices also support **OpenPGP** or **PIV**, with their 
 ## See also
 
 - [EUCLEAK 2024 Case Study](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/EUCLEAK-ECDSA-Side-Channel-Exposure-in-Infineon-Secure-Elements-2024) - Physical ECDSA side channel, affected token versions and vendor guidance
+- [Zero Trust Architecture](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Zero-Trust-Architecture)
 
 - [SoloKeys and Solo 2 setup](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SoloKeys-and-Solo-2-FIDO2-Passkeys-and-Multi-Protocol-Keys)
 - [Encrypted storage and key protection](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Encrypted-Drives-Removable-Storage-and-Key-Protection)

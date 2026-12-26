@@ -86,6 +86,8 @@ scope, and see [LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY
 ---
 ## Related Files
 - [README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Playbooks) - PlayBooks section index
+- [Cybersecurity Operational Playbooks](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cybersecurity-Operational-Playbooks)
+- [Debugging, Testing, Secure Delivery & Maintenance](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Debugging-Testing-Secure-Delivery-and-Maintenance)
 
 * * *
 

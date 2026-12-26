@@ -72,6 +72,7 @@ Restrict your investigation to a legitimate case. Redact addresses, private phon
 - [OSINT Social Media](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Social-Media-OSINT) — corroboration approaches
 - [Investigator Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OSINT-Investigator-Playbook-Case-Management-and-Evidence-Collection) — case records & provenance
 - [Sherlock Project](https://github.com/sherlock-project/sherlock) & [Official Installation](https://sherlockproject.xyz/installation)
+- [Bellingcat Toolkit and OSINT Source Verification](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Bellingcat-Toolkit-and-OSINT-Source-Verification)
 
 ---
 

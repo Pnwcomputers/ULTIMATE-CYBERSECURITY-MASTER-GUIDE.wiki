@@ -73,6 +73,7 @@ The GreatFET One is the next-generation GoodFET, designed by Great Scott Gadgets
 - [JTAGulator.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/JTAGulator) - Discovers pin assignments; GreatFET then interfaces via the identified JTAG/I2C pins
 - [LA1010.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/InnoMaker-LA1010-USB-Logic-Analyzer) - Logic analyzer to verify GreatFET's I2C/SPI transactions on the wire
 - [Chapter2.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Chapter-2-Electrical-Fundamentals) - Electrical fundamentals: I2C addressing, SPI modes, and bus topology explained
+- [HackRF RF Spectrum & Wireless Audit Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HACKRF-RF-SPECTRUM-and-WIRELESS-SECURITY-AUDIT-PLAYBOOK)
 
 * * *
 

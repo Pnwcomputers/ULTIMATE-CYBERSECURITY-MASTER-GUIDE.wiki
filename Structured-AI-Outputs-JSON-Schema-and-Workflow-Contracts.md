@@ -160,7 +160,7 @@ Each fixture should assert an explicit decision: accept draft, reject, require r
 
 ## Related Guides & Primary Sources
 
-[MCP Tools](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/MCP-Tool-Integration-and-Secure-Agent-Permissions) · [Evaluations](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Evaluation-Regression-Testing-and-Quality-Gates) · [Reliability](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Agent-Reliability-Idempotency-and-Failure-Recovery) · [Security Operations](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Augmented-Security-Operations-Authorized-Auditable-Workflows)
+[MCP Tools](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/MCP-Tool-Integration-and-Secure-Agent-Permissions) · [Evaluations](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Evaluation-Regression-Testing-and-Quality-Gates) · [Reliability](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Agent-Reliability-Idempotency-and-Failure-Recovery) · [Security Operations](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Augmented-Security-Operations-Authorized-Auditable-Workflows) · [Agent Loops, Graphs & Self-Improving Systems](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Agent-Loops-Graphs-and-Self-Improving-Systems)
 
 References: [JSON Schema Specification](https://json-schema.org/specification) · [MCP Tools](https://modelcontextprotocol.io/specification/2026-07-28/server/tools) · [OpenAI Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs).
 

@@ -655,6 +655,16 @@ Community articles on "graph engineering" informed the vocabulary in Section 5 o
 - [AI Evaluation, Regression Testing & Quality Gates](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Evaluation-Regression-Testing-and-Quality-Gates)
 - [Multi-agent development handbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Multi-Agent-Software-Development-Workflows)
 - [GLOSSARY.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Glossary)
+- [Project and Agent Workflows: Goals, Milestones, Lanes and Resuming Work](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Project-and-Agent-Workflows-Goals-Milestones-Lanes-and-Resuming-Work)
+- [Structured AI Outputs, JSON Schema & Workflow Contracts](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Structured-AI-Outputs-JSON-Schema-and-Workflow-Contracts)
+- [AI Agent Observability, Tracing, Audit Trails & SIEM Integration](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Agent-Observability-Tracing-Audit-Trails-and-SIEM-Integration)
+- [Hermes Agent Learning, Model Routing & Weight Training](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hermes-Agent-Learning-Model-Routing-and-Weight-Training)
+- [Specification-Driven & Test-Driven AI Development](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Specification-Driven-and-Test-Driven-AI-Development)
+- [Reusable AI Skills, Prompts & Project Instructions](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Reusable-AI-Skills-Prompts-and-Project-Instructions)
+- [AI-Assisted & Self-Hosted Coding Workflows](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Assisted-and-Self-Hosted-Coding-Workflows)
+- [Detection Testing & Fixtures](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Detection-Testing-and-Fixtures)
+- [Workflow Orchestration](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Workflow-Orchestration)
+- [Repository Maintenance, Worker Roles & Automation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Repo-Reports/maintenance/REPOSITORY-MAINTENANCE-OPERATIONS.md)
 
 ---
 

@@ -203,6 +203,10 @@ Response sequence: nzyme alert → nzyme Disconnection Activity and network-moni
 
 _Examples not yet deployed or tested against your nzyme-node/Wazuh manager. Use actual observed event types for the installed nzyme release._
 
+## See Also
+
+- [Review: Honeypots, Wireless IDS, Wazuh and Repository Integrity](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/HoneyPot/REVIEW-2026-10-31.md)
+
 ---
 
 [IDS/IPS Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/IDS-and-IPS-Deployment-Guides) | [Incident Response](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Incident-Response) | [Main README](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) | [Legal](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice)

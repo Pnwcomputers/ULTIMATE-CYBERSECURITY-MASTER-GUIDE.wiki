@@ -149,6 +149,8 @@ Detection behavior depends on product, policy, operating-system version, and sen
 - [Network Detection](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Detection-and-Packet-Analysis-Deep-Dive)
 - [Incident Response](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Incident-Response)
 - [Active Directory Security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Active-Directory-Attacks-and-Defense-Deep-Dive)
+- [Process Lineage Detection Validation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Process-Lineage-Detection-Validation)
+- [Telemetry Requirements & Blind Spots](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Telemetry-Requirements-and-Blind-Spots)
 
 * * *
 

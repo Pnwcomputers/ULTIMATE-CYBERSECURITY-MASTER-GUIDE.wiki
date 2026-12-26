@@ -1073,6 +1073,7 @@ Memory forensics on acquired dump?
 - [lolbins-lolbas.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Living-Off-the-Land-LOLBins-LOLBAs-LOLScripts) - LOLBins used to bypass application control
 - [../Checklists/Defense-Evasion.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Process-Lineage-Detection-Validation) - Defense evasion technique checklist
 - [../AI/offensive_ai.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Offensive-AI) - AI-augmented evasion research
+- [Evasion Engineering — Defensive Analysis](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Evasion-Engineering-Defensive-Analysis)
 
 * * *
 

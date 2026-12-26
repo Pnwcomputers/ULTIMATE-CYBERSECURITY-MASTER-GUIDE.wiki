@@ -265,6 +265,7 @@ Use [AI Evaluation & Regression Testing](https://github.com/Pnwcomputers/ULTIMAT
 - [Agent Threat Modeling & Security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Agent-Threat-Modeling-Guardrails-and-Defense-in-Depth)
 - [Hermes Agent Official Documentation](https://hermesagent.com/docs)
 - [Hermes Agent Official Source Repository](https://github.com/NousResearch/hermes-agent)
+- [Agent Loops, Graphs & Self-Improving Systems](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Agent-Loops-Graphs-and-Self-Improving-Systems)
 
 ---
 

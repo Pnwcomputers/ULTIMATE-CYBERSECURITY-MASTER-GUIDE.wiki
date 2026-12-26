@@ -87,6 +87,14 @@ Use supported IOS XE NETCONF/RESTCONF and YANG models where appropriate; CLI ove
 
 Documentation checked 2026-12-11; examples not executed against Cisco hardware.
 
+## See Also
+
+- [Cisco Nexus — NX-OS CLI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cisco-Nexus-NX-OS-CLI)
+- [Cisco IOS XR — Router CLI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cisco-IOS-XR-Router-CLI)
+- [Cisco ASA — Security Appliance CLI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cisco-ASA-Security-Appliance-CLI)
+- [Network Configuration Management and Drift Detection](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Configuration-Management-and-Drift-Detection)
+- [Network Device CLI — Cross-Vendor Field Cheat Sheet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Device-CLI-Cross-Vendor-Field-Cheat-Sheet)
+
 * * *
 
 📄 **Source:** [`Documentation/Network-CLI/cisco-ios-xe.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Documentation/Network-CLI/cisco-ios-xe.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/Documentation/Network-CLI/cisco-ios-xe.md) | ⬅️ [Back to Technical Guides &amp; Cheat Sheets](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Technical-Guides-and-Cheat-Sheets)

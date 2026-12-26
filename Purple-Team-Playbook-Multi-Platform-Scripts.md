@@ -194,6 +194,9 @@ scope, and see [LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY
 ---
 ## Related Files
 - [README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Playbooks) - PlayBooks section index
+- [Purple Team Playbook (Simple)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Purple-Team-Playbook-Simple)
+- [Purple Team Playbook (Detailed)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Purple-Team-Playbook-Detailed)
+- [Purple Team Detection Validation: Atomic Red Team, Sigma and Wazuh](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Purple-Team-Detection-Validation-Atomic-Red-Team-Sigma-and-Wazuh)
 
 * * *
 

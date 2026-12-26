@@ -82,6 +82,10 @@ source protection or case-specific evidence requirements.
 
 This update supplies a procedure and citations, not scraping, new provider accounts or acquired case data.
 
+## See Also
+
+- [Sherlock: Username OSINT, Verification & Ethical Investigation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Sherlock-Username-OSINT-Verification-and-Ethical-Investigation)
+
 ---
 
 [OSINT hub](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Open-Source-Intelligence-OSINT) · [Main guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) · [Legal terms](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice)

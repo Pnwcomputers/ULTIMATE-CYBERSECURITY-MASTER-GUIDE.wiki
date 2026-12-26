@@ -39,6 +39,10 @@ Use the [offline drift lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURI
 - [Oxidized project](https://github.com/ytti/oxidized)
 - [RANCID project](https://www.shrubbery.net/rancid/)
 
+## See Also
+
+- [Cisco IOS & IOS XE CLI Instructions & Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cisco-IOS-and-IOS-XE-CLI-Instructions-and-Reference)
+
 * * *
 
 📄 **Source:** [`Documentation/Network-CLI/configuration-management.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Documentation/Network-CLI/configuration-management.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/Documentation/Network-CLI/configuration-management.md) | ⬅️ [Back to Technical Guides &amp; Cheat Sheets](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Technical-Guides-and-Cheat-Sheets)

@@ -343,6 +343,7 @@ A release should document exact target, artifact/version, authorization, rollout
 |---|---|
 | [Notes, Memory, Hooks & Automation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Notes-Memory-Hooks-and-Automation-in-AI-Projects) | Context records, real hook setup, scheduled jobs and validation |
 | [Project & Agent Workflows](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Project-and-Agent-Workflows-Goals-Milestones-Lanes-and-Resuming-Work) | Agent lanes, progress tracking and resume mechanics |
+| [Agent Loops, Graphs & Self-Improving Systems](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Agent-Loops-Graphs-and-Self-Improving-Systems) | Turn acceptance criteria into loop stop conditions, budgets and human gates |
 | [Practical AI Usage](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Practical-AI-Usage-and-Interaction-Guide) | Bounded, verifiable prompts |
 | [Verification & AI Audits](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Fact-Checking-Independent-Verification-and-AI-Agent-Audits) | Independent fact-checks and tool verification |
 | [Workspaces & Assistants](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AI-Projects-Notebooks-GPTs-Plugins-and-Reusable-Assistants) | Project file and workspace structure |

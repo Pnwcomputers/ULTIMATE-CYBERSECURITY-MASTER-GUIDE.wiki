@@ -1181,6 +1181,7 @@ foreach ($event in $events) {
 - [active-directory.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Active-Directory-Attacks-and-Defense-Deep-Dive) - AD lateral movement patterns visible at network layer
 - [../Documentation/wireshark.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireshark-Advanced-Capture-and-Protocol-Reference) - Wireshark deep-dive reference
 - [../IncidentResponse/network_intrusion.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wireless-Intrusion-and-Unauthorized-Network-Access) - Network intrusion response procedures
+- [VoIP Checklist](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/VoIP-Checklist)
 
 * * *
 

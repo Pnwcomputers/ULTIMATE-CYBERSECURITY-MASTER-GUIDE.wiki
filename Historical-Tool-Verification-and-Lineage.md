@@ -35,6 +35,10 @@ Record source URL, publisher/author, source date, review date, locator, exact cl
 
 [Companion index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Stealing-the-Network-Cybersecurity-Study-Companion)
 
+## See Also
+
+- [Detection Lab Dependency Maintenance](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Detection-Lab-Dependency-Maintenance)
+
 * * *
 
 📄 **Source:** [`CaseStudies/Stealing-the-Network/historical-tool-verification.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/CaseStudies/Stealing-the-Network/historical-tool-verification.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/CaseStudies/Stealing-the-Network/historical-tool-verification.md) | ⬅️ [Back to Case Studies](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Case-Studies)

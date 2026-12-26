@@ -381,6 +381,8 @@ For a correction, include the section, a synthetic reproducer, your runtime vers
 - [🗄️ Data Storage & File Formats](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Data-Storage-and-File-Formats)
 - [📥 API & File Ingestion](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/API-and-File-Ingestion)
 - [🌊 Streaming & Change Data Capture](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Streaming-and-Change-Data-Capture)
+- [Agent Loops, Graphs & Self-Improving Systems](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Agent-Loops-Graphs-and-Self-Improving-Systems)
+- [Secure Data Pipelines & Security Automation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Secure-Data-Pipelines-and-Security-Automation)
 - [Phase 2 Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Phase-2-Storage-and-Integration)
 - [Phase 1 Fundamentals](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Data-Engineering-Fundamentals)
 - [Data Engineering Overview](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Data-Engineering)

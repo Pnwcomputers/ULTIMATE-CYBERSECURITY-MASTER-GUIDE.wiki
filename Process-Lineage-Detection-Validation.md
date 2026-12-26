@@ -43,6 +43,7 @@ _A defensive checklist for reviewing process-lineage telemetry and detection cov
 </div>
 ## Related Files
 - [README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Checklists) - Checklists section index
+- [Evasion Engineering — Defensive Analysis](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Evasion-Engineering-Defensive-Analysis)
 
 * * *
 

@@ -42,6 +42,11 @@ Do not disable verification, weaken the negative controls, or use unauthenticate
 
 See [expanded evidence labs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Expanded-Protocol-Detection-and-Forensic-Evidence-Labs) and [canonical detection engineering](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Detection-Engineering).
 
+## See Also
+
+- [Historical Tool Verification & Lineage](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Historical-Tool-Verification-and-Lineage)
+- [Stealing the Network — Cybersecurity Study Companion](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Stealing-the-Network-Cybersecurity-Study-Companion)
+
 * * *
 
 📄 **Source:** [`CaseStudies/Stealing-the-Network/dependency-maintenance.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/CaseStudies/Stealing-the-Network/dependency-maintenance.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/CaseStudies/Stealing-the-Network/dependency-maintenance.md) | ⬅️ [Back to Case Studies](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Case-Studies)

@@ -1645,6 +1645,7 @@ Law Enforcement Contact: _______________
 *These playbooks should be customized for your specific environment and regularly updated based on lessons learned and evolving threats.*
 ## Related Files
 - [README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Playbooks) - PlayBooks section index
+- [GitHub Security Playbooks & DevSecOps Resources](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/GitHub-Security-Playbooks-and-DevSecOps-Resources)
 
 * * *
 

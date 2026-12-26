@@ -30,6 +30,10 @@ Lab: compare expected lab AP count with the registered and active AP tables. An 
 - [Active APs](https://arubanetworking.hpe.com/techdocs/ArubaOS/oxygen/AOS-8%20Command%20Line%20Interface%20Guide/s/show-ap-active.html)
 - [Managed devices](https://arubanetworking.hpe.com/techdocs/ArubaOS/oxygen/AOS-8%20Command%20Line%20Interface%20Guide/s/show-switches.html)
 
+## See Also
+
+- [HPE Aruba Networking AOS-CX — Switch CLI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HPE-Aruba-Networking-AOS-CX-Switch-CLI)
+
 * * *
 
 📄 **Source:** [`Documentation/Network-CLI/aruba-aos8.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Documentation/Network-CLI/aruba-aos8.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/Documentation/Network-CLI/aruba-aos8.md) | ⬅️ [Back to Technical Guides &amp; Cheat Sheets](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Technical-Guides-and-Cheat-Sheets)

@@ -76,6 +76,13 @@ These print version and interface names without modifying settings. RouterOS scr
 
 Documentation checked 2026-12-11; examples not executed against RouterOS.
 
+## See Also
+
+- [RouterSploit: Embedded Device Security & Controlled Router Assessments](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/RouterSploit-Embedded-Device-Security-and-Controlled-Router-Assessments)
+- [OpenWrt CLI Instructions & Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenWrt-CLI-Instructions-and-Reference)
+- [VyOS — Routing and Firewall CLI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/VyOS-Routing-and-Firewall-CLI)
+- [Network Device CLI — Cross-Vendor Field Cheat Sheet](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Device-CLI-Cross-Vendor-Field-Cheat-Sheet)
+
 * * *
 
 📄 **Source:** [`Documentation/Network-CLI/mikrotik-routeros.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Documentation/Network-CLI/mikrotik-routeros.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/Documentation/Network-CLI/mikrotik-routeros.md) | ⬅️ [Back to Technical Guides &amp; Cheat Sheets](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Technical-Guides-and-Cheat-Sheets)

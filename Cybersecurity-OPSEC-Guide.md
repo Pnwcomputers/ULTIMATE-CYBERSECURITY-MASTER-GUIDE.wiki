@@ -327,6 +327,7 @@ This revision checks documentation and explains trust boundaries. It does not ce
 - [../Cryptography/security-keys-passkeys.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hardware-Security-Keys-FIDO2-Passkeys-and-Certification-Levels) - FIDO2/passkey account safeguards
 - [../Mobile/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Mobile) - Mobile security section (mobile OPSEC, device hardening)
 - [../Mobile/mobile_pentest_sop.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SOP-Mobile-Platform-Penetration-Testing) - Mobile pentest SOP (MAC randomization, covert operation procedures)
+- [Seeker: Browser Geolocation Abuse, Privacy & Detection](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Seeker-Browser-Geolocation-Abuse-Privacy-and-Detection)
 
 * * *
 

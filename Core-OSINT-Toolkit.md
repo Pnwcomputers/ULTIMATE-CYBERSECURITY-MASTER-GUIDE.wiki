@@ -192,6 +192,8 @@ Third-party services mainline SpiderFoot (`smicallef/spiderfoot`) can query on a
 - [OSINT_CHEATSHEET.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Comprehensive-OSINT-Investigator-Cheat-Sheet) - Quick command reference for these tools
 - [Playbook/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OSINT-Investigator-Playbook-Case-Management-and-Evidence-Collection) - Playbook that orchestrates these tools
 - [argus_osint.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Argus-Recon-Toolkit-Installation-Guide) - Argus toolkit installation
+- [Core OSINT Toolkit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Core-OSINT-Toolkit-Playbook)
+- [Sherlock: Username OSINT, Verification & Ethical Investigation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Sherlock-Username-OSINT-Verification-and-Ethical-Investigation)
 
 ---
 

@@ -35,6 +35,10 @@ Lab: review the current commit history and stage a description on a confirmed sp
 
 - [Cisco 8000 configuration management command reference](https://www.cisco.com/c/en/us/td/docs/iosxr/cisco8000/system-management/b-system-management/m-conf-mgmt-commands.html)
 
+## See Also
+
+- [Cisco IOS & IOS XE CLI Instructions & Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cisco-IOS-and-IOS-XE-CLI-Instructions-and-Reference)
+
 * * *
 
 📄 **Source:** [`Documentation/Network-CLI/cisco-ios-xr.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Documentation/Network-CLI/cisco-ios-xr.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/Documentation/Network-CLI/cisco-ios-xr.md) | ⬅️ [Back to Technical Guides &amp; Cheat Sheets](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Technical-Guides-and-Cheat-Sheets)

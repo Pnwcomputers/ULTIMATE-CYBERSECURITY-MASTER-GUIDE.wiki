@@ -94,6 +94,8 @@
 
 ## 🎯 Purpose
 
+**Historical toolkit review:** [Cypherpunk security-pentesting-toolkit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cypherpunk-Symposium-security-pentesting-toolkit-curated-integration) covers what an older tool collection still teaches and which entries are dated.
+
 **Curated third-party GitHub resources:** [Awesome-Hacking + h4cker + Awesome-Hacking-Resources](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Curated-GitHub-cybersecurity-collections-source-map-and-integration-decisions) with topic routing, license notes and safe adoption decisions.
 Index and navigation hub for all documentation in the `Documentation/` directory - covering wireless security tools, privacy/anonymity, programming references, system administration, and hardware platform guides.
 

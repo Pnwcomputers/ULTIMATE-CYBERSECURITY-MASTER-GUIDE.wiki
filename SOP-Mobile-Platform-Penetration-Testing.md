@@ -362,6 +362,8 @@ Use the least intrusive source that answers the assessment question. Confirm the
 - [../Tradecraft/active-directory.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Active-Directory-Attacks-and-Defense-Deep-Dive) - Active Directory hardening, monitoring, and detection
 - [../Tradecraft/c2-frameworks.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/C2-Frameworks-Deep-Dive) - command-and-control detection and response
 - [../OPSEC/OPSEC_guide.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cybersecurity-OPSEC-Guide) - OPSEC practices for field operations
+- [Android Application Checklist](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Android-Mobile-Application)
+- [Alpine Linux Network Auditing Toolkit Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Alpine-Linux-Network-Auditing-Toolkit-Guide)
 
 ---
 

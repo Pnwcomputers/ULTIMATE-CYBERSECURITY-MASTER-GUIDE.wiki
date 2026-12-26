@@ -990,6 +990,9 @@ For questions or suggestions, contact: [Your Contact Information]
 - [../Mobile/OnePlus_A6003/Nethunter_SOP.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Kali-NetHunter-Standard-Operating-Procedures) - Per-module NetHunter field procedures
 - [../Documentation/Network-CLI/troubleshooting/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Multivendor-Network-Troubleshooting-Playbooks) - Multivendor network troubleshooting playbooks built on read-only device commands
 - [../Documentation/Network-CLI/toolkit/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Netkit-Offline-First-Network-Review-Toolkit) - netkit, an offline-first toolkit for reviewing saved device output
+- [VoIP Checklist](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/VoIP-Checklist)
+- [Alpine Linux Network Auditing Toolkit Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Alpine-Linux-Network-Auditing-Toolkit-Guide)
+- [RouterSploit: Embedded Device Security & Controlled Router Assessments](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/RouterSploit-Embedded-Device-Security-and-Controlled-Router-Assessments)
 
 ---
 

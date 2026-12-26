@@ -92,6 +92,7 @@ On a real vehicle, start with **read-only** logging through the OBD-II port with
 - [Hardware Threat Modeling (Chapter 1)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Chapter-1-Threat-Modeling-for-Hardware-Security)
 - [SDR Security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Software-Defined-Radio) (key fobs and RF)
 - [Tesla Model S key-fob case study](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tesla-Model-S-Key-Fob-Cryptanalysis-2018)
+- [Medical Device Security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Medical-Device-Security)
 
 ## Sources
 

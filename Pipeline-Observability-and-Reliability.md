@@ -387,6 +387,7 @@ Update verification claims only for checks performed. Keep secrets and customer 
 - [🧪 Pipeline Testing & CI/CD](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Pipeline-Testing-and-CI-CD)
 - [🔐 Data Governance, Lineage & Access](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Data-Governance-Lineage-and-Access)
 - [♻️ Backup, Replay & Disaster Recovery](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Backup-Replay-and-Disaster-Recovery)
+- [Secure Data Pipelines & Security Automation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Secure-Data-Pipelines-and-Security-Automation)
 - [Phase 3 Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Phase-3-Operations-and-Governance)
 - [Phase 2 Storage & Integration](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Phase-2-Storage-and-Integration)
 - [Data Engineering Overview](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Data-Engineering)

@@ -61,6 +61,11 @@ Full-text review of all chapters remains open. Verify each historical tool occur
 
 [Companion index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Stealing-the-Network-Cybersecurity-Study-Companion) · [Case Studies](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Case-Studies)
 
+## See Also
+
+- [Tactics, Techniques & Defensive Controls](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Tactics-Techniques-and-Defensive-Controls)
+- [Foundational Books & Historical Incident Comparisons](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Foundational-Books-and-Historical-Incident-Comparisons)
+
 * * *
 
 📄 **Source:** [`CaseStudies/Stealing-the-Network/chapter-reading-matrix.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/CaseStudies/Stealing-the-Network/chapter-reading-matrix.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/CaseStudies/Stealing-the-Network/chapter-reading-matrix.md) | ⬅️ [Back to Case Studies](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Case-Studies)

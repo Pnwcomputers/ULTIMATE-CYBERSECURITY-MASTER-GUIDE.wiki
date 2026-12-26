@@ -1172,6 +1172,9 @@ The guide cites official documentation beside the relevant instructions. These s
 
 ## 🔗 Quick Links & Related Guides
 
+- [ETL & ELT Pipeline Design](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/ETL-and-ELT-Pipeline-Design)
+- [Workflow Orchestration](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Workflow-Orchestration)
+- [Pipeline Observability & Reliability](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Pipeline-Observability-and-Reliability)
 - [Repository glossary](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Glossary) for broader terminology.
 - [Cryptography resources](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cryptography) for related foundations.
 - [Homelab resources](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Homelab) for environment-building ideas.

@@ -52,6 +52,10 @@ Verify the namespace name is unused first. These commands change lab state; if i
 - [bridge(8)](https://man7.org/linux/man-pages/man8/bridge.8.html)
 - [nftables manual](https://netfilter.org/projects/nftables/manpage.html)
 
+## See Also
+
+- [OpenWrt CLI Instructions & Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenWrt-CLI-Instructions-and-Reference)
+
 * * *
 
 📄 **Source:** [`Documentation/Network-CLI/linux-networking.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Documentation/Network-CLI/linux-networking.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/Documentation/Network-CLI/linux-networking.md) | ⬅️ [Back to Technical Guides &amp; Cheat Sheets](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Technical-Guides-and-Cheat-Sheets)

@@ -65,6 +65,11 @@ References: [ATT&CK introduction](https://attack.mitre.org/resources/enterprise-
 
 [Companion index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Stealing-the-Network-Cybersecurity-Study-Companion)
 
+## See Also
+
+- [Series & Chapter Reading Matrix](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Series-and-Chapter-Reading-Matrix)
+- [The Laws of Security — Modern Interpretation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-Laws-of-Security-Modern-Interpretation)
+
 * * *
 
 📄 **Source:** [`CaseStudies/Stealing-the-Network/tactics-and-controls.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/CaseStudies/Stealing-the-Network/tactics-and-controls.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/CaseStudies/Stealing-the-Network/tactics-and-controls.md) | ⬅️ [Back to Case Studies](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Case-Studies)

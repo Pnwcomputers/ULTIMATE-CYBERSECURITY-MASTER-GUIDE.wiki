@@ -108,6 +108,11 @@ Do not join an nzyme BSSID to a NetAlertX client MAC and announce "same device" 
 - [VLAN, ACL, DMZ & SPAN](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-DMZs-VLANs-ACLs-802-1Q-Tagging-Port-Mirroring-and-Segmentation) & [LAN TAPs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/LAN-TAPs-Passive-and-Active-Network-Taps-SPAN-and-Packet-Visibility)
 - [Counter-Surveillance](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Counter-Surveillance-Rogue-Wireless-Devices-and-Defensive-Field-Tactics) & [DNS Security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/DNS-Hijacking-Secure-DNS-DNSSEC-DoH-DoT-and-Resolver-Defense)
 
+## See Also
+
+- [Intrusion Detection & Intrusion Prevention with Suricata & Zeek](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Intrusion-Detection-and-Intrusion-Prevention-with-Suricata-and-Zeek)
+- [Proxmox IDS / Security Onion: confirm packet visibility](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Proxmox-IDS-Security-Onion-confirm-packet-visibility)
+
 ---
 
 [IDS/IPS Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/IDS-and-IPS-Deployment-Guides) | [Incident Response](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Incident-Response) | [Legal Notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice)

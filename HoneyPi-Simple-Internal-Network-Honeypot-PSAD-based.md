@@ -201,6 +201,7 @@ There's no shame in swapping tools mid-troubleshooting — the real build histor
 - [Honeypots/opencanary.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Open-Source-Honeypot-Deployment-with-OpenCanary) - The actively-maintained fallback if this project doesn't cooperate on a modern OS
 - [Honeypots/cowrie.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Cowrie-High-Fidelity-SSH-Telnet-Honeypot) - For deep SSH/Telnet session capture instead of simple connection logging
 - [IncidentResponse/network_intrusion.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/network_intrusion.md) - Investigation procedure once this honeypot's internal placement catches something
+- [DIY Minimal HTTP Honeypot: Raspberry Pi, VM and Mini PC](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/DIY-Minimal-HTTP-Honeypot-Raspberry-Pi-VM-and-Mini-PC)
 
 ---
 

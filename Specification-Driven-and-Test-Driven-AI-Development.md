@@ -88,6 +88,10 @@ Firmware: specify locked/read-only/read-write transitions and invalid transition
 
 **Lab verification (2026-12-08):** Python 3.13.5: the stub implementation failed exactly two of four test methods (sorting and duplicates); the corrected implementation passed all four.
 
+## See Also
+
+- [Agent Loops, Graphs & Self-Improving Systems](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Agent-Loops-Graphs-and-Self-Improving-Systems)
+
 * * *
 
 📄 **Source:** [`Programming/Handbook/spec-and-test-driven-ai.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Programming/Handbook/spec-and-test-driven-ai.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/Programming/Handbook/spec-and-test-driven-ai.md) | ⬅️ [Back to Programming](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Programming)

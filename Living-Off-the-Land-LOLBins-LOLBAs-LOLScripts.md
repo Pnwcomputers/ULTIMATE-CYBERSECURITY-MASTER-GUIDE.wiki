@@ -276,6 +276,7 @@ Add-MpPreference -AttackSurfaceReductionRules_Ids "d1e49aac-8f56-4280-b9ba-993a6
 - [active-directory.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Active-Directory-Attacks-and-Defense-Deep-Dive) - LOLBins used in AD lateral movement
 - [../Checklists/Defense-Evasion.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Process-Lineage-Detection-Validation) - Defense evasion checklist including LOLBin techniques
 - [../Checklists/AppLocker.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/AppLocker-Policy-Validation) - AppLocker bypass checklist (complementary to this file)
+- [Persistence Checklist](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Persistence)
 
 * * *
 

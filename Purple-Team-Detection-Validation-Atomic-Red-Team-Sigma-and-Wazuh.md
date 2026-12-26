@@ -93,6 +93,11 @@ _Last reviewed: 2026-11-02 (references only; no attack simulations run)_
 **Integration status:** methodology and links only; no rules or tests were
 automatically imported, run or deployed on PNWC/client systems.
 
+## See Also
+
+- [Purple Team Playbook (Simple)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Purple-Team-Playbook-Simple)
+- [Purple Team Playbook - Multi-Platform Scripts](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Purple-Team-Playbook-Multi-Platform-Scripts)
+
 ---
 
 [Playbooks](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Playbooks) · [Main README](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) · [Legal notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice)

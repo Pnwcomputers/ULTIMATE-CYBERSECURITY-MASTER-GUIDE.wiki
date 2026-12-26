@@ -283,6 +283,7 @@ For forwarding Cowrie's output elsewhere, the project ships ready-made integrati
 - [Honeypots/opencanary.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Open-Source-Honeypot-Deployment-with-OpenCanary) - The lower-interaction honeypot this guide is a step up from
 - [Honeypots/tpot.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/T-Pot-The-All-In-One-Multi-Honeypot-Platform) - T-Pot bundles Cowrie as one of its 20+ honeypots, if you want it alongside many others
 - [IncidentResponse/SIEM/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/SIEM/README.md) - Forward Cowrie's session logs into a SIEM using the project's own output plugins
+- [Fail2Ban: Log-Triggered Automatic Banning](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Fail2Ban-Log-Triggered-Automatic-Banning)
 
 ---
 

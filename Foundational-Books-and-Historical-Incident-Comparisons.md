@@ -44,6 +44,11 @@ Use [NIST SP 800-61 Rev. 3](https://csrc.nist.gov/pubs/sp/800/61/r3/final) as co
 
 [Companion index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Stealing-the-Network-Cybersecurity-Study-Companion)
 
+## See Also
+
+- [Series & Chapter Reading Matrix](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Series-and-Chapter-Reading-Matrix)
+- [The Laws of Security — Modern Interpretation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/The-Laws-of-Security-Modern-Interpretation)
+
 * * *
 
 📄 **Source:** [`CaseStudies/Stealing-the-Network/foundational-reading-and-incidents.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/CaseStudies/Stealing-the-Network/foundational-reading-and-incidents.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/CaseStudies/Stealing-the-Network/foundational-reading-and-incidents.md) | ⬅️ [Back to Case Studies](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Case-Studies)

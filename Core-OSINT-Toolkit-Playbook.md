@@ -72,6 +72,11 @@ The diagram describes the checker’s reporting limits: a missing key, error, or
 * [**BlockCypher**](https://www.blockcypher.com/): Multi-chain Crypto Data
 * [**AbuseIPDB**](https://www.abuseipdb.com/): IP Reputation & Blacklist Reporting
 
+## See Also
+
+- [OSINT Investigation Procedures Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OSINT-Investigation-Procedures-Guide)
+- [Core OSINT Toolkit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Core-OSINT-Toolkit)
+
 * * *
 
 📄 **Source:** [`OSINT/Playbook/tools_api.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/OSINT/Playbook/tools_api.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/OSINT/Playbook/tools_api.md) | ⬅️ [Back to Open Source Intelligence (OSINT)](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Open-Source-Intelligence-OSINT)

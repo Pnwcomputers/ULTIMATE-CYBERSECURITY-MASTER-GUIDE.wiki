@@ -89,6 +89,7 @@ Check console/database version, workspace boundaries, module metadata, Ruby depe
 - [Network Audit Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/WIRELESS-and-NETWORK-SECURITY-AUDIT-PLAYBOOK) & [Purple Team Validation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Purple-Team-Detection-Validation-Atomic-Red-Team-Sigma-and-Wazuh)
 - [Metasploit Framework Source](https://github.com/rapid7/metasploit-framework)
 - [Rapid7 Metasploit Documentation](https://docs.metasploit.com/) & [Using Metasploit](https://docs.metasploit.com/docs/using-metasploit/basics/using-metasploit.html)
+- [RouterSploit: Embedded Device Security & Controlled Router Assessments](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/RouterSploit-Embedded-Device-Security-and-Controlled-Router-Assessments)
 
 ---
 

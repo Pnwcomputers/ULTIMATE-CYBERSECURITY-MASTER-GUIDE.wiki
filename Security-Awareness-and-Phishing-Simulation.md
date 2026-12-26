@@ -73,6 +73,8 @@ Open-source option for a lab: GoPhish. Commercial platforms bundle training cont
 - [Phishing Analysis SOP](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SOP-Phishing-Email-Analysis)
 - [Deepfake & Voice-Clone Defense](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Deepfake-and-Voice-Clone-Defense)
 - [Security Training Lab Pathways](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Ethical-CTF-research-and-professional-assessment-training-pathways)
+- [Seeker: Browser Geolocation Abuse, Privacy & Detection](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Seeker-Browser-Geolocation-Abuse-Privacy-and-Detection)
+- [Zphisher: Phishing Framework Analysis, Detection & Safe Awareness Labs](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Zphisher-Phishing-Framework-Analysis-Detection-and-Safe-Awareness-Labs)
 
 ## Sources
 

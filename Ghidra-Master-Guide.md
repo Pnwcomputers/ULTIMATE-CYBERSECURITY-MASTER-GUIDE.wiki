@@ -1438,6 +1438,10 @@ GhidraClass exercise, or a public corpus with a clear license).
 - [Homelab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Homelab)
 - [HardwareHacking](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hardware-Hacking)
 - [IncidentResponse](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Incident-Response)
+- [Dynamic Malware Analysis: Sandboxes & Debuggers](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Dynamic-Malware-Analysis-Sandboxes-and-Debuggers)
+- [REMnux — Malware Analysis, Reverse Engineering & DFIR Workstation Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/REMnux-Malware-Analysis-Reverse-Engineering-and-DFIR-Workstation-Guide)
+- [YARA-X Rule Authoring and Malware Triage Lab](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/YARA-X-Rule-Authoring-and-Malware-Triage-Lab)
+- [vx-underground: Malware Research Library](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/vx-underground-Malware-Research-Library)
 
 ---
 [Back to Master Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) | [Role Navigation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Start-Here-Your-Complete-Cybersecurity-Guide-Collection) | [Legal Notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice)

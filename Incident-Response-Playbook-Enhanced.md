@@ -239,6 +239,9 @@ scope, and see [LEGAL.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY
 ---
 ## Related Files
 - [README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Playbooks) - PlayBooks section index
+- [Incident Response Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Incident-Response-Playbook)
+- [Ransomware Response Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Ransomware-Response-Playbook)
+- [SOP: Phishing Email Analysis](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/SOP-Phishing-Email-Analysis)
 
 * * *
 

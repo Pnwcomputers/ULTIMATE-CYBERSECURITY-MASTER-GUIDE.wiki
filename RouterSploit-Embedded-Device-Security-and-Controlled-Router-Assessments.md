@@ -90,6 +90,10 @@ Use supported firmware, disable UPnP/remote administration where unnecessary, is
 - [Network Detection](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Detection-and-Packet-Analysis-Deep-Dive) — router traffic & IDS visibility
 - [Hardware Hacking Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Hardware-Hacking) — embedded devices
 - [RouterSploit Upstream](https://github.com/threat9/routersploit) & [Kali Tool Reference](https://www.kali.org/tools/routersploit/)
+- [Metasploit Framework: Module Research, Lab Workflow & Defensive Validation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Metasploit-Framework-Module-Research-Lab-Workflow-and-Defensive-Validation)
+- [OpenWrt CLI Instructions & Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OpenWrt-CLI-Instructions-and-Reference)
+- [MikroTik RouterOS v7 CLI Instructions & Reference](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/MikroTik-RouterOS-v7-CLI-Instructions-and-Reference)
+- [Wireless & Network Security Audit Playbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/WIRELESS-and-NETWORK-SECURITY-AUDIT-PLAYBOOK)
 
 ---
 

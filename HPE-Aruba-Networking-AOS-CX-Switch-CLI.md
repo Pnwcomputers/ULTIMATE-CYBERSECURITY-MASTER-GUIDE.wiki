@@ -40,6 +40,10 @@ AOS-CX checkpoints support restoration of known configurations. In an isolated l
 - [6300/6400 checkpoint command reference](https://arubanetworking.hpe.com/techdocs/AOS-CX/10.18.xxxx/HTML/CLI_6300-6400/checkpoint-commands/checkpoint-commands.html)
 - [6300/6400 rollback](https://arubanetworking.hpe.com/techdocs/AOS-CX/10.18.xxxx/HTML/CLI_6300-6400/checkpoint-commands/checkpoint-rollback.html)
 
+## See Also
+
+- [HPE Aruba Networking AOS-8 — Wireless Controller CLI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/HPE-Aruba-Networking-AOS-8-Wireless-Controller-CLI)
+
 * * *
 
 📄 **Source:** [`Documentation/Network-CLI/aruba-aos-cx.md`](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/Documentation/Network-CLI/aruba-aos-cx.md) | ✏️ [Suggest an edit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/edit/main/Documentation/Network-CLI/aruba-aos-cx.md) | ⬅️ [Back to Technical Guides &amp; Cheat Sheets](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Technical-Guides-and-Cheat-Sheets)

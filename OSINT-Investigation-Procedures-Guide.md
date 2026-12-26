@@ -617,6 +617,7 @@ Submit at: https://www.ic3.gov/
 - [../OSINT_CHEATSHEET.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Comprehensive-OSINT-Investigator-Cheat-Sheet) - Quick command reference during investigation
 - [../scripts/Domain_IP_Recon.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Domain-IP-Recon-Investigation-Script) - Automated domain investigation
 - [../scripts/Email_OSINT.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Email-OSINT-Investigation-Script) - Automated email investigation
+- [Core OSINT Toolkit](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Core-OSINT-Toolkit-Playbook)
 
 * * *
 

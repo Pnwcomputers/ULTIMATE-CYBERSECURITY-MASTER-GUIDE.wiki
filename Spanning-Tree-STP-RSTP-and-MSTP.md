@@ -88,6 +88,11 @@ A port normally only shows BPDUs that reach it. On an edge port you should see B
 - [Cisco: Understand Rapid Spanning Tree Protocol](https://www.cisco.com/c/en/us/support/docs/lan-switching/spanning-tree-protocol/24062-146.html)
 - [Wireshark STP display filter reference](https://www.wireshark.org/docs/dfref/s/stp.html)
 
+## See Also
+
+- [Ethernet II & IEEE 802.1Q VLAN Tagging](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Ethernet-II-and-IEEE-802-1Q-VLAN-Tagging)
+- [LLDP, CDP & LACP](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/LLDP-CDP-and-LACP)
+
 ---
 [⬅️ Back to Master Index](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home) | [🎯 Role Navigation](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Start-Here-Your-Complete-Cybersecurity-Guide-Collection) | [Legal Notice](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Legal-and-Responsible-Use-Notice)
 

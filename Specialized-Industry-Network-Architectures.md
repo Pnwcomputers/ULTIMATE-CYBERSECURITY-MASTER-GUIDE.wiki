@@ -171,6 +171,10 @@ Sources: [Ubiquiti UISP design center](https://help.uisp.com/hc/en-us/articles/2
 
 See [physical infrastructure](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Physical-Network-Infrastructure-and-Structured-Cabling), [configuration workbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Configuration-Design-Workbook), [WAN/5G failover](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Redundant-Network-Architecture-WAN-Failover-and-5G-Backup), [multivendor CLI](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Device-CLI-Reference-and-Cheat-Sheets) and [deployment templates](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Deployment-Templates-and-Documentation-Pack).
 
+## See Also
+
+- [OT, ICS & SCADA Security](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/OT-ICS-and-SCADA-Security)
+
 ---
 
 [Architecture handbook](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Network-Architecture-and-Configuration-Handbook) · [Master Guide](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Home)

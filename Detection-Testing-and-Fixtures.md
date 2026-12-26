@@ -126,6 +126,7 @@ Put new unit tests in `tools/tests/`. Tests placed only under `IncidentResponse/
 - [README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Detection-Engineering) - Detection Engineering index
 - [labs/wazuh-suricata/README.md](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Wazuh-and-Suricata-Canary-Detection-Lab) - layout, local run steps and observed results
 - [labs/wazuh-suricata/manifest.json](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/blob/main/IncidentResponse/DetectionEngineering/labs/wazuh-suricata/manifest.json) - expectation manifest
+- [Agent Loops, Graphs & Self-Improving Systems](https://github.com/Pnwcomputers/ULTIMATE-CYBERSECURITY-MASTER-GUIDE/wiki/Agent-Loops-Graphs-and-Self-Improving-Systems)
 
 ---
 
